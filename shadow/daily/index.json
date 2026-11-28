@@ -674,5 +674,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 27,
+    "date": "2026-11-28",
+    "levels": {
+      "1": {
+        "title": "Snug as a Bug",
+        "topic": "on a cold, windy evening Pat sits under a big red rug (blanket), the cat and the pup hop in, Mom and Dad squeeze in too, and the whole family hugs and gets snug (family, winter, pets, feelings)",
+        "genre": "Rhyme"
+      },
+      "2": {
+        "title": "Squeak, Squeak, Squeak!",
+        "topic": "a boy's new shoes squeak with every step in the quiet classroom and the class giggles, he feels embarrassed, then at music time the teacher asks if his shoes can play a beat and everyone claps along (school, feelings, music, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Why Do We Need Sleep?",
+        "topic": "what happens while we sleep: the brain sorts and keeps what we learned, muscles rest and repair, much growing happens, sleep helps fight germs; too little sleep makes it hard to pay attention and can make you grumpy; children need about nine to twelve hours, and screens off early plus a regular bedtime help (human body, health, science)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Reading to Pepper",
+        "topic": "a girl who loves stories but is afraid to read aloud joins a Saturday library program where children read to a calm therapy dog named Pepper; the dog never laughs at mistakes, she practices all winter, and at the spring class reading show she imagines Pepper at her feet and reads clearly to the end (reading, community, feelings, courage, animals)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
