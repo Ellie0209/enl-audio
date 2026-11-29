@@ -700,5 +700,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 28,
+    "date": "2026-11-29",
+    "levels": {
+      "1": {
+        "title": "The Fun Run",
+        "topic": "at the school fun run Ben runs fast in the sun, trips on a rock and falls, is not sad, gets up and keeps running, and gets to the end where he gets a red pin (school, sports, trying again, feelings)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "The Very Long Scarf",
+        "topic": "Grandma teaches Lily to knit, Lily knits a green scarf for Dad after school and after dinner until it grows very long, it wraps around Dad three times with enough left over for Buster the dog, and everyone laughs that it is a family scarf (family, winter, crafts, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "How Do Fish Breathe?",
+        "topic": "how fish breathe underwater: water holds tiny bits of oxygen, fish gulp water through the mouth and push it over their gills and out through slits on the sides of the head, the gills take in the oxygen; whales and dolphins have lungs instead and breathe air through a blowhole (animals, ocean, human body, science)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Glide, Wobble, Glide",
+        "topic": "on her first visit to an outdoor ice rink with Grandpa, Sora keeps falling and wants to give up; Grandpa teaches her how to get back up safely and to march like a penguin with bent knees, she falls again and again but gets up faster, and finally glides for a moment and asks to come back next week (winter, family, sports, perseverance, feelings)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
