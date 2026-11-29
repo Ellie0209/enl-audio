@@ -1,0 +1,432 @@
+{
+  "day": 28,
+  "date": "2026-11-29",
+  "scripts": {
+    "1": {
+      "title": "The Fun Run",
+      "title_kr": "신나는 달리기 대회",
+      "genre": "Story",
+      "topic": "at the school fun run Ben runs fast in the sun, trips on a rock and falls, is not sad, gets up and keeps running, and gets to the end where he gets a red pin (school, sports, trying again, feelings)",
+      "lines": [
+        "It is the *fun* *run*! | *Ben* *gets* *set*. ↘",
+        "*Run*, Ben, *run*! | He *runs* *fast* in the *sun*. ↘",
+        "*Oops*! | Ben *trips* on a *rock*. | *Thud*! ↘",
+        "Is he *sad*? ↗ | *No*! | Ben *gets* *up*. ↘",
+        "He *runs* and *runs*. | He *can* *do* it! ↘",
+        "Ben *gets* to the *end*. | He *gets* a *red* *pin*! ↘"
+      ],
+      "targets": [
+        "fun",
+        "run",
+        "set",
+        "fast",
+        "sun",
+        "trips",
+        "rock",
+        "end",
+        "pin"
+      ],
+      "vocab": [
+        [
+          "fun run",
+          "(학교) 달리기 행사, 즐거운 달리기 대회"
+        ],
+        [
+          "get set",
+          "준비하다 (출발 준비!)"
+        ],
+        [
+          "fast",
+          "빠르게"
+        ],
+        [
+          "sun",
+          "해, 햇빛"
+        ],
+        [
+          "oops",
+          "앗, 이런"
+        ],
+        [
+          "trip",
+          "(발이) 걸려 넘어지다"
+        ],
+        [
+          "rock",
+          "돌"
+        ],
+        [
+          "thud",
+          "쿵 (넘어지는 소리)"
+        ],
+        [
+          "get up",
+          "일어나다"
+        ],
+        [
+          "end",
+          "끝, 결승선"
+        ],
+        [
+          "pin",
+          "배지, 핀"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short u",
+          "fun, run, sun, up, thud",
+          "입을 살짝 벌리고 짧게 '어': fun '펀', run '런'. '푼', '룬'처럼 '우'로 읽지 않아요."
+        ],
+        [
+          "Short e",
+          "Ben, gets, set, end, red",
+          "입을 옆으로 살짝 벌리고 짧게 '에': set '셋', red '레드'. '이'와 헷갈리지 않아요."
+        ],
+        [
+          "tr- blend",
+          "trips",
+          "t와 r을 붙여 한 번에 '츄립스'에 가깝게. '트-립스'처럼 '으'를 크게 넣지 않아요."
+        ]
+      ],
+      "expression": "Start with an excited, ready-to-go voice on “It is the fun run!”, cheer “Run, Ben, run!” like you are watching the race, make “Oops!” and “Thud!” short and surprised, let “Is he sad?” rise like a real question, answer “No!” strongly, read “He can do it!” with a proud, cheering voice, and end happily on “He gets a red pin!”",
+      "practice": [
+        "Ben gets set.",
+        "Run, Ben, run!",
+        "Ben trips on a rock.",
+        "Is he sad? No!",
+        "He gets a red pin!"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "The Very Long Scarf",
+      "title_kr": "아주아주 긴 목도리",
+      "genre": "Story",
+      "topic": "Grandma teaches Lily to knit, Lily knits a green scarf for Dad after school and after dinner until it grows very long, it wraps around Dad three times with enough left over for Buster the dog, and everyone laughs that it is a family scarf (family, winter, crafts, humor)",
+      "lines": [
+        "*Grandma* *showed* *Lily* | how to *knit*. ↘",
+        "Lily *picked* *green* *yarn* | and *started* a *scarf* for *Dad*. ↘",
+        "She *knitted* after *school*. | She *knitted* after *dinner*. ↘",
+        "The *scarf* *grew* *longer* | and *longer* | and *longer*! ↘",
+        "“Is it *done* *yet*?” ↗ | *asked* *Grandma*. | “*Not* *yet*!” *said* Lily. ↘",
+        "At *last*, | Lily *wrapped* the *scarf* | *around* Dad's *neck*. ↘",
+        "It *went* around *once*, | *twice*, | *three* *times*! ↘",
+        "There was *still* *more* *scarf*, | so Dad *wrapped* up *Buster* the *dog*, *too*! ↘",
+        "*Everyone* *laughed*. | “It's a *family* *scarf*!” | said *Dad*. ↘"
+      ],
+      "targets": [
+        "showed",
+        "knit",
+        "yarn",
+        "started",
+        "knitted",
+        "longer",
+        "asked",
+        "wrapped",
+        "laughed"
+      ],
+      "vocab": [
+        [
+          "showed",
+          "보여 주었다, 가르쳐 주었다"
+        ],
+        [
+          "knit",
+          "뜨개질하다"
+        ],
+        [
+          "yarn",
+          "털실"
+        ],
+        [
+          "started",
+          "시작했다"
+        ],
+        [
+          "scarf",
+          "목도리"
+        ],
+        [
+          "grew",
+          "자랐다, 커졌다 (grow의 과거)"
+        ],
+        [
+          "longer",
+          "더 긴"
+        ],
+        [
+          "at last",
+          "마침내"
+        ],
+        [
+          "wrapped",
+          "감쌌다, 둘렀다"
+        ],
+        [
+          "neck",
+          "목"
+        ],
+        [
+          "once, twice, three times",
+          "한 번, 두 번, 세 번"
+        ],
+        [
+          "laughed",
+          "웃었다"
+        ]
+      ],
+      "sounds": [
+        [
+          "Silent k (kn)",
+          "knit, knitted",
+          "kn에서 k는 소리 내지 않아요: knit '닛', knitted '니티드'. '크닛'으로 읽지 않아요."
+        ],
+        [
+          "-ed three ways",
+          "started, knitted / picked, asked, wrapped, laughed / showed",
+          "t·d 뒤는 '이드' (started '스타-티드'), k·p·f 소리 뒤는 짧은 't' (picked '픽트', wrapped '랩트', laughed '래프트'), 그 밖에는 'd' (showed '쇼우드')."
+        ],
+        [
+          "ar sound",
+          "yarn, started, scarf",
+          "입을 크게 벌려 '아-'를 하고 혀를 뒤로 살짝 말아 r: yarn '야-른', scarf '스카-프'."
+        ]
+      ],
+      "expression": "Begin in a warm, cozy storyteller voice, read “She knitted after school. / She knitted after dinner.” with a steady, busy rhythm, stretch each “longer” a little more each time, let Grandma's “Is it done yet?” rise kindly and make Lily's “Not yet!” cheerful, count “once, twice, three times!” with growing surprise, sound amazed on “Buster the dog, too!”, and end with a big laugh on “It's a family scarf!”",
+      "practice": [
+        "Grandma showed Lily how to knit.",
+        "She knitted after school.",
+        "The scarf grew longer and longer",
+        "Is it done yet?",
+        "It's a family scarf!"
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "How Do Fish Breathe?",
+      "title_kr": "물고기는 어떻게 숨을 쉴까요?",
+      "genre": "Nonfiction",
+      "topic": "how fish breathe underwater: water holds tiny bits of oxygen, fish gulp water through the mouth and push it over their gills and out through slits on the sides of the head, the gills take in the oxygen; whales and dolphins have lungs instead and breathe air through a blowhole (animals, ocean, human body, science)",
+      "lines": [
+        "*You* and *I* *breathe* *air*. | We *use* our *noses* and *lungs*. ↘",
+        "But *fish* *live* *underwater*. | *How* do *they* *breathe*? ↘",
+        "*Water* has *tiny* *bits* of *oxygen* | *mixed* *into* it. ↘",
+        "Fish have *special* *body* *parts* | *called* *gills*. ↘",
+        "A fish *gulps* *water* | *through* its *mouth*. ↘",
+        "Then the water *flows* *over* the *gills* | and *out* through *small* *slits* | on the *sides* of its *head*. ↘",
+        "As the water *passes* *by*, | the gills *take* *in* the *oxygen*. ↘",
+        "That is *why* a fish *opens* and *closes* its *mouth* | *all* *day* *long*. ↘",
+        "*Not* *every* *water* *animal* has *gills*. ↘",
+        "*Whales* and *dolphins* have *lungs*, | *just* like *us*. ↘",
+        "They *swim* *up* to *breathe* *air* | through a *blowhole* on *top* of their *heads*. ↘",
+        "So *next* *time* you *see* a fish, | *watch* its *gills* *move*! ↘"
+      ],
+      "targets": [
+        "breathe",
+        "underwater",
+        "tiny",
+        "oxygen",
+        "special",
+        "gills",
+        "mouth",
+        "through",
+        "blowhole"
+      ],
+      "vocab": [
+        [
+          "breathe",
+          "숨 쉬다"
+        ],
+        [
+          "lungs",
+          "폐, 허파"
+        ],
+        [
+          "underwater",
+          "물속에서"
+        ],
+        [
+          "tiny",
+          "아주 작은"
+        ],
+        [
+          "oxygen",
+          "산소"
+        ],
+        [
+          "special",
+          "특별한"
+        ],
+        [
+          "gills",
+          "아가미"
+        ],
+        [
+          "gulp",
+          "꿀꺽 삼키다, 들이켜다"
+        ],
+        [
+          "flow",
+          "흐르다"
+        ],
+        [
+          "slits",
+          "가늘고 긴 틈"
+        ],
+        [
+          "whales and dolphins",
+          "고래와 돌고래"
+        ],
+        [
+          "blowhole",
+          "(고래의) 숨구멍"
+        ]
+      ],
+      "sounds": [
+        [
+          "Voiced th",
+          "breathe, they, that, the",
+          "혀끝을 윗니와 아랫니 사이에 살짝 대고 목을 울리며: breathe '브리-ð', they 'ð에이'. 'ㄷ'이나 'ㅈ'으로 바꾸지 않아요. (breath는 바람만 내는 th)"
+        ],
+        [
+          "Long o (o-e / ow)",
+          "noses, closes, flows, blowhole",
+          "'오'에서 '우'로 미끄러지듯 '오우': nose '노우즈', flow '플로우'. 짧게 '오'만 하지 않아요."
+        ],
+        [
+          "Short i",
+          "fish, gills, slits, bits, mixed",
+          "짧고 가볍게 '이': fish '피쉬', gills '길즈'. 길게 '이-' 하면 다른 말처럼 들려요."
+        ]
+      ],
+      "expression": "Read like a curious science guide: start clearly and simply, ask “How do they breathe?” with real wonder, slow down and explain the gills step by step with a small pause at each /, sound like you are sharing a secret on “That is why a fish opens and closes its mouth,” add a little surprise on “Not every water animal has gills,” and end with an inviting, excited voice on “watch its gills move!”",
+      "practice": [
+        "How do they breathe?",
+        "tiny bits of oxygen",
+        "Fish have special body parts called gills.",
+        "through a blowhole on top of their heads",
+        "watch its gills move!"
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Glide, Wobble, Glide",
+      "title_kr": "미끄러지고, 비틀비틀, 또 미끄러지고",
+      "genre": "Realistic fiction",
+      "topic": "on her first visit to an outdoor ice rink with Grandpa, Sora keeps falling and wants to give up; Grandpa teaches her how to get back up safely and to march like a penguin with bent knees, she falls again and again but gets up faster, and finally glides for a moment and asks to come back next week (winter, family, sports, perseverance, feelings)",
+      "lines": [
+        "On the *first* *Saturday* of *December*, | *Grandpa* *took* *Sora* *skating* | at the *outdoor* *rink* in the *park*. ↘",
+        "Sora *laced* up her *rented* *skates* | and *stepped* *onto* the *ice*. ↘",
+        "*Instantly*, | her *feet* *slid* in *opposite* *directions*, | and she *landed* with a *bump*. ↘",
+        "*Older* *kids* *zoomed* *past*, | *spinning* and *gliding* | as if it were *easy*. ↘",
+        "“I'll *never* *learn* this,” | Sora *grumbled*, | *brushing* *ice* off her *jacket*. ↘",
+        "Grandpa *chuckled*. | “*Everyone* *falls* at *first*. | The *trick* is *learning* how to get *back* *up*.” ↘",
+        "He *showed* her how to *kneel* on *one* *knee*, | *put* *both* *hands* on the *ice*, | and *push* *up* *slowly*. ↘",
+        "*Next*, | he *taught* her to *bend* her *knees* | and *march* like a *penguin*. ↘",
+        "*Step*, | *step*, | *wobble*. | *Step*, | *step*, | *wobble*. ↘",
+        "Sora *fell* *again* and *again*, | but *each* *time*, | she *got* *up* a *little* *faster*. ↘",
+        "*Then* *something* *changed*. | *Instead* of *marching*, | her *skates* *began* to *slide* *forward*. ↘",
+        "She was *gliding*! | *Only* for a *moment*, | but she was *really* *gliding*! ↘",
+        "“*Grandpa*, | *look*!” | she *shouted*, | her *cheeks* *pink* from the *cold*. ↘",
+        "Grandpa *clapped* his *gloved* *hands*. | “*Next* *week*, | *maybe* you can *teach* me a *spin*!” ↘",
+        "Sora *laughed*. | She *couldn't* *wait* to *come* *back*. ↘"
+      ],
+      "targets": [
+        "instantly",
+        "opposite",
+        "directions",
+        "zoomed",
+        "grumbled",
+        "chuckled",
+        "kneel",
+        "wobble",
+        "gliding"
+      ],
+      "vocab": [
+        [
+          "outdoor rink",
+          "야외 스케이트장"
+        ],
+        [
+          "laced up",
+          "(신발) 끈을 묶었다"
+        ],
+        [
+          "rented",
+          "빌린, 대여한"
+        ],
+        [
+          "instantly",
+          "즉시, 곧바로"
+        ],
+        [
+          "opposite directions",
+          "서로 반대 방향"
+        ],
+        [
+          "zoomed past",
+          "쌩 하고 지나갔다"
+        ],
+        [
+          "as if",
+          "마치 ~인 것처럼"
+        ],
+        [
+          "grumbled",
+          "투덜거렸다"
+        ],
+        [
+          "chuckled",
+          "껄껄(빙그레) 웃었다"
+        ],
+        [
+          "kneel",
+          "무릎을 꿇다"
+        ],
+        [
+          "march",
+          "행진하다, 발을 들어 걷다"
+        ],
+        [
+          "wobble",
+          "비틀거리다, 흔들리다"
+        ],
+        [
+          "glide",
+          "미끄러지듯 나아가다"
+        ],
+        [
+          "gloved hands",
+          "장갑 낀 손"
+        ]
+      ],
+      "sounds": [
+        [
+          "Silent k (kn)",
+          "kneel, knee, knees",
+          "kn의 k는 소리 내지 않아요: kneel '니-을', knee '니-'. '크니'로 읽지 않아요."
+        ],
+        [
+          "Consonant + le",
+          "wobble, grumbled, chuckled, little",
+          "끝의 -le는 짧게 '을': wobble '와블', little '리를'. '와블레'처럼 '레'로 읽지 않아요."
+        ],
+        [
+          "gl- / sl- blends",
+          "glide, gliding, gloved, slid, slide, slowly",
+          "g·s와 l을 붙여 한 번에: glide '글라이드', slide '슬라이드'. '그-라이드', '스-라이드'처럼 끊지 않아요."
+        ]
+      ],
+      "expression": "Begin in a calm storyteller voice, speed up and sound surprised on “her feet slid in opposite directions,” make “bump” land with a thud, sound frustrated and low on “I'll never learn this,” give Grandpa a warm, chuckling voice, read “Step, step, wobble” slowly with a wobbly rhythm, build excitement through “Then something changed,” burst with joy on “She was gliding!”, shout “Grandpa, look!” happily, make Grandpa's last line playful, and end with a satisfied, happy voice on “She couldn't wait to come back.”",
+      "practice": [
+        "her feet slid in opposite directions",
+        "I'll never learn this",
+        "The trick is learning how to get back up.",
+        "Step, step, wobble.",
+        "She was really gliding!"
+      ],
+      "events": []
+    }
+  }
+}
