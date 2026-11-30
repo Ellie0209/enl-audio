@@ -1,0 +1,437 @@
+{
+  "day": 29,
+  "date": "2026-11-30",
+  "scripts": {
+    "1": {
+      "title": "Odd Socks!",
+      "title_kr": "짝짝이 양말!",
+      "genre": "Story",
+      "topic": "a child helps Mom match socks after the wash: a red sock with a red sock, a dot sock with a dot sock, but one dot sock is missing until they find it on the cat, tug it back and get every sock matched (family, helping, colors, humor)",
+      "lines": [
+        "*Mom* *dumps* the *socks* | on the *bed*. ↘",
+        "A *red* *sock* | and a *red* *sock*. | *Yes*! ↘",
+        "A *dot* *sock* | and a *black* *sock*? ↗ | *No*! ↘",
+        "*Where* is the *dot* sock? | It is on the *cat*! ↘",
+        "*Tug*, *tug*! | We *get* the *dot* *sock* *back*. ↘",
+        "*Now* the *socks* *match*. | We *did* it! ↘"
+      ],
+      "targets": [
+        "dumps",
+        "socks",
+        "bed",
+        "red",
+        "yes",
+        "dot",
+        "black",
+        "cat",
+        "tug"
+      ],
+      "vocab": [
+        [
+          "dump",
+          "(한꺼번에) 쏟다, 붓다"
+        ],
+        [
+          "socks",
+          "양말"
+        ],
+        [
+          "bed",
+          "침대"
+        ],
+        [
+          "red",
+          "빨간"
+        ],
+        [
+          "dot",
+          "점, 물방울무늬"
+        ],
+        [
+          "black",
+          "검은"
+        ],
+        [
+          "tug",
+          "잡아당기다"
+        ],
+        [
+          "back",
+          "다시, 되돌려"
+        ],
+        [
+          "match",
+          "짝이 맞다"
+        ],
+        [
+          "We did it!",
+          "해냈다!"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short o",
+          "socks, dot, on, Mom",
+          "입을 크게 벌리고 짧게 '아'에 가까운 '오': sock '싹', dot '닷'. '쏙', '도트'처럼 읽지 않아요."
+        ],
+        [
+          "Short u",
+          "dumps, tug",
+          "입을 살짝 벌리고 짧게 '어': tug '터그', dumps '덤프스'. '투그'처럼 '우'로 읽지 않아요."
+        ],
+        [
+          "-ck ending",
+          "sock, black, back",
+          "ck는 끝에서 짧은 'k' 한 소리: sock '싹', black '블랙'. 뒤에 '크'를 크게 붙이지 않아요."
+        ]
+      ],
+      "expression": "Start in a busy, helpful voice on “Mom dumps the socks on the bed,” say each “Yes!” happily and “No!” with a little head shake, let “a black sock?” rise like you are checking, sound surprised and giggly on “It is on the cat!”, pull hard with your voice on “Tug, tug!”, and end proud on “We did it!”",
+      "practice": [
+        "Mom dumps the socks on the bed.",
+        "A red sock and a red sock. Yes!",
+        "Where is the dot sock?",
+        "It is on the cat!",
+        "Now the socks match."
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "Goldie's Weekend",
+      "title_kr": "골디의 주말",
+      "genre": "Story",
+      "topic": "Jake takes the class goldfish Goldie home for the weekend, carries the bowl slowly, feeds her only a tiny pinch, worries when she hides behind her plant until Mom says she is resting, shows her his drawings and sings to her, and brings her back healthy on Monday (school, pets, responsibility, feelings)",
+      "lines": [
+        "On *Friday*, | Ms. *Kim* *handed* *Jake* | the *class* *goldfish*. ↘",
+        "“*Goldie* is *yours* for the *weekend*,” | she *said*. ↘",
+        "Jake *carried* the *bowl* *home* | *very*, *very* *slowly*. ↘",
+        "He *dropped* in a *tiny* *pinch* of *food*. | “*Not* too *much*!” he *reminded* *himself*. ↘",
+        "On *Saturday*, | Goldie *hid* *behind* her *plant*. ↘",
+        "“Is she *sick*?” ↗ | Jake *asked*. | Mom *smiled*. | “She is *just* *resting*.” ↘",
+        "On *Sunday*, | Jake *showed* Goldie his *drawings* | and *sang* her a *song*. ↘",
+        "On *Monday*, | Goldie *went* *back* to *school*, | *happy* and *healthy*. ↘",
+        "“*Great* *job*, Jake!” | *said* Ms. *Kim*. ↘"
+      ],
+      "targets": [
+        "handed",
+        "goldfish",
+        "weekend",
+        "carried",
+        "slowly",
+        "pinch",
+        "reminded",
+        "asked",
+        "smiled"
+      ],
+      "vocab": [
+        [
+          "handed",
+          "건네주었다"
+        ],
+        [
+          "goldfish",
+          "금붕어"
+        ],
+        [
+          "weekend",
+          "주말"
+        ],
+        [
+          "carried",
+          "들고 갔다, 옮겼다 (carry의 과거)"
+        ],
+        [
+          "bowl",
+          "어항, 그릇"
+        ],
+        [
+          "slowly",
+          "천천히"
+        ],
+        [
+          "a pinch of",
+          "한 꼬집, 아주 조금"
+        ],
+        [
+          "reminded himself",
+          "스스로 다짐했다, 잊지 않으려 했다"
+        ],
+        [
+          "hid",
+          "숨었다 (hide의 과거)"
+        ],
+        [
+          "resting",
+          "쉬고 있는"
+        ],
+        [
+          "drawings",
+          "그림들"
+        ],
+        [
+          "healthy",
+          "건강한"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways",
+          "handed, reminded / dropped, asked / carried, smiled, showed",
+          "t·d 뒤는 '이드' (handed '핸디드'), p·k 소리 뒤는 짧은 't' (dropped '드랍트', asked '애스크트'), 그 밖에는 'd' (smiled '스마일드')."
+        ],
+        [
+          "Long o (o / ow)",
+          "Goldie, home, bowl, slowly, showed",
+          "'오'에서 '우'로 미끄러지듯 '오우': bowl '보울', slowly '슬로울리'. 짧게 '오'만 하지 않아요."
+        ],
+        [
+          "ch / sh",
+          "pinch, much / fish, she, showed",
+          "ch는 입을 내밀고 '취' (pinch '핀취'), sh는 바람만 '쉬' (fish '피쉬'). 둘을 구별해요."
+        ]
+      ],
+      "expression": "Begin in a proud, excited voice when Ms. Kim hands over the goldfish, read “very, very slowly” slowly and carefully, make “Not too much!” a quiet, serious reminder, let “Is she sick?” rise with worry, give Mom a calm, gentle voice on “She is just resting,” sound cheerful and cozy on Sunday, and end with a bright, proud “Great job, Jake!”",
+      "practice": [
+        "Ms. Kim handed Jake the class goldfish.",
+        "Jake carried the bowl home very, very slowly.",
+        "Not too much!",
+        "Is she sick?",
+        "happy and healthy"
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "Counting Birds with Uncle Ray",
+      "title_kr": "레이 삼촌과 새 세기",
+      "genre": "Realistic fiction",
+      "topic": "on a frosty December morning Abby and Uncle Ray take part in a winter backyard bird count for scientists: they watch the feeder with binoculars and a clipboard, tally chickadees and a cardinal, learn that counts from all over the country show whether bird families are growing or shrinking, see a hawk scare the birds away, and finish with nineteen birds (community, science, nature, family)",
+      "lines": [
+        "On a *frosty* *December* *morning*, | *Uncle* *Ray* *knocked* on Abby's *door*. ↘",
+        "He *held* *up* a *clipboard* | and *two* *pairs* of *binoculars*. ↘",
+        "“*Today* we are *helping* *scientists*,” | he *said*. | “We are going to *count* *birds*!” ↘",
+        "They *sat* by the *kitchen* *window* | and *watched* the *bird* *feeder*. ↘",
+        "*First* came *three* *tiny* *chickadees*. | Abby *made* *three* *marks* on the *list*. ↘",
+        "*Then* a *bright* *red* *cardinal* | *landed* on the *fence*. ↘",
+        "“*How* do *scientists* *use* our *list*?” | Abby *asked*. ↘",
+        "“*People* all *over* the *country* | *send* in *counts* like *ours*,” | said Uncle Ray. ↘",
+        "“*Then* scientists can *see* | if *bird* *families* are *growing* or *shrinking*.” ↘",
+        "*Suddenly*, | *all* the birds *flew* *away*. | A *hawk* *swooped* *past* the *window*! ↘",
+        "Abby *held* her *breath*. | *Soon* the *chickadees* *came* *back*, | *one* by *one*. ↘",
+        "At the *end*, | Abby had *counted* *nineteen* *birds*. | “*Can* we do this *again* *next* *year*?” ↗ she *asked*. ↘"
+      ],
+      "targets": [
+        "frosty",
+        "clipboard",
+        "binoculars",
+        "scientists",
+        "chickadees",
+        "cardinal",
+        "country",
+        "shrinking",
+        "swooped"
+      ],
+      "vocab": [
+        [
+          "frosty",
+          "서리가 내린, 몹시 추운"
+        ],
+        [
+          "clipboard",
+          "클립보드 (종이를 끼우는 판)"
+        ],
+        [
+          "binoculars",
+          "쌍안경"
+        ],
+        [
+          "scientists",
+          "과학자들"
+        ],
+        [
+          "bird feeder",
+          "새 모이통"
+        ],
+        [
+          "chickadee",
+          "박새 (작은 새)"
+        ],
+        [
+          "marks",
+          "표시"
+        ],
+        [
+          "cardinal",
+          "홍관조 (빨간 새)"
+        ],
+        [
+          "country",
+          "나라"
+        ],
+        [
+          "shrinking",
+          "줄어드는"
+        ],
+        [
+          "hawk",
+          "매"
+        ],
+        [
+          "swooped",
+          "휙 날아 내려왔다"
+        ],
+        [
+          "held her breath",
+          "숨을 죽였다"
+        ]
+      ],
+      "sounds": [
+        [
+          "ar / or",
+          "cardinal, marks / morning, door, for",
+          "ar은 입을 크게 '아-r' (marks '마-크스'), or는 입을 둥글게 '오-r' (morning '모-r닝'). 둘을 구별해요."
+        ],
+        [
+          "Long o (oo)",
+          "swooped, soon, too",
+          "입술을 동그랗게 모아 길게 '우-': swooped '스웁트', soon '수-운'. 짧게 '우'만 하지 않아요."
+        ],
+        [
+          "shr- blend",
+          "shrinking",
+          "sh와 r을 붙여 한 번에 '쉬링킹'. '쉬-리-'처럼 끊거나 '스링킹'으로 읽지 않아요."
+        ]
+      ],
+      "expression": "Begin in a calm, chilly-morning storyteller voice, make Uncle Ray sound excited on “We are going to count birds!”, count “three tiny chickadees” softly as if you are watching, ask “How do scientists use our list?” with real curiosity, explain the counts in Uncle Ray's clear, patient voice, speed up and sound startled on “A hawk swooped past the window!”, slow down and whisper a little on “one by one,” and end with a hopeful question that rises on “Can we do this again next year?”",
+      "practice": [
+        "two pairs of binoculars",
+        "We are going to count birds!",
+        "a bright red cardinal",
+        "A hawk swooped past the window!",
+        "Can we do this again next year?"
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Reindeer: Champions of the Cold",
+      "title_kr": "순록: 추위의 챔피언",
+      "genre": "Nonfiction",
+      "topic": "how reindeer (called caribou in North America) survive the Arctic tundra: a double coat of hollow hairs that trap warm air and help them float when swimming, noses that warm freezing air, hooves with soft spongy pads in summer that shrink and harden in winter to grip ice and dig for lichen, eyes that turn from gold to deep blue in the dim winter, antlers on both males and females that are shed and regrown every year, and a clicking sound from tendons in their feet that may help the herd stay together in snowstorms (animals, science, seasons, winter)",
+      "lines": [
+        "Far in the *north*, | where *winter* *nights* *last* for *weeks*, | *herds* of *reindeer* *roam* across the *snowy* *tundra*. ↘",
+        "In *North* *America*, | *wild* reindeer are *called* *caribou*. ↘",
+        "*How* do these *animals* *survive* | in *one* of the *coldest* *places* on *Earth*? ↘",
+        "*First*, | they *wear* a *thick* *double* *coat*. ↘",
+        "Their *long* *outer* *hairs* are *hollow*, | *trapping* *warm* *air* | like *millions* of *tiny* *sleeping* *bags*. ↘",
+        "Those *air-filled* *hairs* also *help* reindeer *float* | when they *swim* across *icy* *rivers*. ↘",
+        "*Second*, | a reindeer's *nose* *works* like a *heater*. | It *warms* *freezing* *air* | *before* it *reaches* the *lungs*. ↘",
+        "*Third*, | their *hooves* *change* with the *seasons*. ↘",
+        "In *summer*, | the *pads* are *soft* and *spongy*, | *perfect* for *walking* on *wet*, *muddy* *ground*. ↘",
+        "In *winter*, | the pads *shrink* and *harden*, | and the *sharp* *edges* *grip* the *ice* | like the *cleats* on *soccer* *shoes*. ↘",
+        "Reindeer *use* their *hooves* like *shovels*, too, | *digging* through *snow* | to *find* a *crunchy* *food* called *lichen*. ↘",
+        "*Even* their *eyes* *adjust*. | In the *dim* *winter* *months*, | the *shiny* *layer* at the *back* of their eyes | *turns* from *gold* to *deep* *blue*. ↘",
+        "This *change* *helps* them *see* | in *very* *low* *light*. ↘",
+        "*Unlike* *most* *deer*, | *both* *males* and *females* *grow* *antlers*, | and they *shed* and *regrow* them *every* *year*. ↘",
+        "When a *herd* *walks*, | you can *hear* a *soft* *clicking* *sound* from their *feet*. | It *may* *help* the herd *stay* *together* in a *snowstorm*. ↘",
+        "From *nose* to *hooves*, | reindeer are *true* *champions* of the *cold*. ↘"
+      ],
+      "targets": [
+        "tundra",
+        "caribou",
+        "survive",
+        "hollow",
+        "trapping",
+        "hooves",
+        "spongy",
+        "lichen",
+        "antlers"
+      ],
+      "vocab": [
+        [
+          "herd",
+          "(동물의) 무리, 떼"
+        ],
+        [
+          "roam",
+          "돌아다니다"
+        ],
+        [
+          "tundra",
+          "툰드라 (나무가 거의 없는 추운 벌판)"
+        ],
+        [
+          "caribou",
+          "카리부 (북아메리카의 야생 순록)"
+        ],
+        [
+          "survive",
+          "살아남다"
+        ],
+        [
+          "hollow",
+          "속이 빈"
+        ],
+        [
+          "trapping",
+          "가두는, 붙잡아 두는"
+        ],
+        [
+          "hooves",
+          "발굽 (hoof의 복수)"
+        ],
+        [
+          "spongy",
+          "스펀지처럼 푹신한"
+        ],
+        [
+          "grip",
+          "꽉 붙잡다, 미끄러지지 않게 하다"
+        ],
+        [
+          "cleats",
+          "(축구화 바닥의) 징"
+        ],
+        [
+          "lichen",
+          "지의류 (순록이 먹는 이끼 비슷한 생물)"
+        ],
+        [
+          "adjust",
+          "적응하다, 맞추어 바뀌다"
+        ],
+        [
+          "antlers",
+          "(사슴의) 뿔"
+        ],
+        [
+          "shed",
+          "(뿔·털을) 떨어뜨리다, 갈다"
+        ]
+      ],
+      "sounds": [
+        [
+          "Long oo",
+          "hooves, too, true, shoes",
+          "입술을 동그랗게 모아 길게 '우-': hooves '후-브즈', true '트루-'. 짧게 '후브스'로 읽지 않아요."
+        ],
+        [
+          "-ch as k",
+          "lichen",
+          "lichen의 ch는 'k' 소리: '라이컨'. '리첸'이나 '라이첸'으로 읽지 않아요."
+        ],
+        [
+          "v vs. b",
+          "survive, hooves, even, very",
+          "윗니를 아랫입술에 살짝 대고 떨리게 'v': survive '서r바이v'. 'ㅂ'처럼 두 입술을 붙이지 않아요."
+        ]
+      ],
+      "expression": "Read like a nature documentary narrator: open slowly and with wonder on the snowy tundra, ask “How do these animals survive…?” as a real question to your listener, make “First,” “Second,” and “Third” clear signposts with a short pause after each, contrast “soft and spongy” (gentle voice) with “shrink and harden” (firm voice), sound amazed on “turns from gold to deep blue,” read the clicking-sound sentence a little quieter as if listening, and finish strong and proud on “true champions of the cold.”",
+      "practice": [
+        "How do these animals survive?",
+        "like millions of tiny sleeping bags",
+        "a reindeer's nose works like a heater",
+        "the pads are soft and spongy",
+        "true champions of the cold"
+      ],
+      "events": []
+    }
+  }
+}
