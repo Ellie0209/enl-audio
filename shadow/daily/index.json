@@ -726,5 +726,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 29,
+    "date": "2026-11-30",
+    "levels": {
+      "1": {
+        "title": "Odd Socks!",
+        "topic": "a child helps Mom match socks after the wash: a red sock with a red sock, a dot sock with a dot sock, but one dot sock is missing until they find it on the cat, tug it back and get every sock matched (family, helping, colors, humor)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "Goldie's Weekend",
+        "topic": "Jake takes the class goldfish Goldie home for the weekend, carries the bowl slowly, feeds her only a tiny pinch, worries when she hides behind her plant until Mom says she is resting, shows her his drawings and sings to her, and brings her back healthy on Monday (school, pets, responsibility, feelings)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Counting Birds with Uncle Ray",
+        "topic": "on a frosty December morning Abby and Uncle Ray take part in a winter backyard bird count for scientists: they watch the feeder with binoculars and a clipboard, tally chickadees and a cardinal, learn that counts from all over the country show whether bird families are growing or shrinking, see a hawk scare the birds away, and finish with nineteen birds (community, science, nature, family)",
+        "genre": "Realistic fiction"
+      },
+      "4": {
+        "title": "Reindeer: Champions of the Cold",
+        "topic": "how reindeer (called caribou in North America) survive the Arctic tundra: a thick coat with long hollow outer hairs that trap warm air and help them float when swimming, noses that warm freezing air, hooves with soft spongy pads in summer that shrink and harden in winter to grip ice and dig for lichen, eyes that turn from gold to deep blue in the dim winter, antlers on both males and females that are shed and regrown every year, and a clicking sound from tendons in their feet that may help the herd stay together in snowstorms (animals, science, seasons, winter)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
