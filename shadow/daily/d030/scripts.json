@@ -1,0 +1,455 @@
+{
+  "day": 30,
+  "date": "2026-12-01",
+  "scripts": {
+    "1": {
+      "title": "Get Well, Dad!",
+      "title_kr": "아빠, 빨리 나으세요!",
+      "genre": "Story",
+      "topic": "Dad has a cold and stays in bed; a child cares for him with a hot cup to sip, sits on the bed and pats his hand, and the next day Dad is well and gives a big hug (family, caring, health, feelings)",
+      "lines": [
+        "*Dad* is *sick*. | He is in *bed*. ↘",
+        "*Ah-choo*! | He *sniffs* and *sniffs*. ↘",
+        "I *get* him a *hot* *cup*. | *Sip*, *sip*! ↘",
+        "I *sit* on his *bed* | and *pat* his *hand*. ↘",
+        "Can *Dad* get *up*? ↗ | *Not* *yet*. ↘",
+        "*Next* *day*, | *Dad* is *well*. | *Big* *hug*! ↘"
+      ],
+      "targets": [
+        "sick",
+        "bed",
+        "sniffs",
+        "hot",
+        "cup",
+        "sip",
+        "pat",
+        "yet",
+        "hug"
+      ],
+      "vocab": [
+        [
+          "sick",
+          "아픈"
+        ],
+        [
+          "bed",
+          "침대"
+        ],
+        [
+          "Ah-choo!",
+          "에취! (재채기 소리)"
+        ],
+        [
+          "sniff",
+          "코를 훌쩍이다"
+        ],
+        [
+          "hot",
+          "뜨거운"
+        ],
+        [
+          "cup",
+          "컵"
+        ],
+        [
+          "sip",
+          "홀짝 마시다"
+        ],
+        [
+          "pat",
+          "토닥토닥 두드리다"
+        ],
+        [
+          "not yet",
+          "아직 아니야"
+        ],
+        [
+          "well",
+          "(몸이) 건강한, 나은"
+        ],
+        [
+          "hug",
+          "포옹, 안아 주기"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short i",
+          "sick, sniffs, sip, sit, is, in",
+          "입을 옆으로 살짝 벌리고 짧게 '이': sick '씩', sip '씹'. 길게 '이-'로 늘이지 않아요."
+        ],
+        [
+          "Short u",
+          "cup, up, hug",
+          "입을 살짝 벌리고 짧게 '어': cup '컵', hug '헉'. '우'처럼 읽지 않아요."
+        ],
+        [
+          "Double letters ck / ff / ll",
+          "sick, sniffs, well",
+          "겹친 글자는 한 소리만: sick '씩', sniffs '스니프스', well '웰'. 두 번 읽지 않아요."
+        ]
+      ],
+      "expression": "Start in a soft, worried voice on “Dad is sick,” make “Ah-choo!” a big, funny sneeze, say “Sip, sip!” gently, let “Can Dad get up?” rise like a hopeful question and answer “Not yet” a little sadly, then end happy and loud on “Big hug!”",
+      "practice": [
+        "Dad is sick.",
+        "He sniffs and sniffs.",
+        "I get him a hot cup.",
+        "Can Dad get up? Not yet.",
+        "Next day, Dad is well. Big hug!"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "Two Blueberry Muffins, Please",
+      "title_kr": "블루베리 머핀 두 개 주세요",
+      "genre": "Story",
+      "topic": "a shy boy orders muffins by himself at the neighborhood bakery for the first time; his voice feels stuck, the kind baker waits, he takes a big breath, orders two blueberry muffins and walks home proud (community, courage, feelings)",
+      "lines": [
+        "On *Saturday*, | *Dad* *walked* *Noah* to the *bakery*. ↘",
+        "“*Today*, you can *order*,” | Dad *whispered*. ↘",
+        "Noah *looked* at the *muffins* | and *twisted* his *coat* *button*. ↘",
+        "His *voice* felt *stuck*. | He *wanted* to *hide* behind Dad. ↘",
+        "The *baker* *smiled*. | “*What* would you *like*?” | she *asked*. ↘",
+        "Noah *took* a *big* *breath*. | “*Two* *blueberry* *muffins*, | *please*.” ↘",
+        "“*Coming* *right* *up*!” | she *said*, | and *handed* him the *bag*. ↘",
+        "Noah *grinned* all the way *home*. | “*Next* *time*, | I'll *order* *cookies*, *too*!” ↘"
+      ],
+      "targets": [
+        "walked",
+        "bakery",
+        "order",
+        "whispered",
+        "twisted",
+        "stuck",
+        "smiled",
+        "breath",
+        "handed"
+      ],
+      "vocab": [
+        [
+          "bakery",
+          "빵집"
+        ],
+        [
+          "order",
+          "주문하다"
+        ],
+        [
+          "whispered",
+          "속삭였다"
+        ],
+        [
+          "muffin",
+          "머핀"
+        ],
+        [
+          "twisted",
+          "비비 꼬았다, 돌렸다"
+        ],
+        [
+          "button",
+          "단추"
+        ],
+        [
+          "voice",
+          "목소리"
+        ],
+        [
+          "stuck",
+          "꽉 막힌, 꼼짝 못 하는"
+        ],
+        [
+          "hide",
+          "숨다"
+        ],
+        [
+          "baker",
+          "제빵사"
+        ],
+        [
+          "took a big breath",
+          "숨을 크게 들이쉬었다"
+        ],
+        [
+          "Coming right up!",
+          "바로 드릴게요!"
+        ],
+        [
+          "handed",
+          "건네주었다"
+        ],
+        [
+          "grinned",
+          "활짝 웃었다"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways",
+          "twisted, wanted, handed / walked, looked, asked / smiled, grinned",
+          "t·d 뒤는 '이드' (wanted '원티드'), k 소리 뒤는 짧은 't' (walked '웍트'), 그 밖에는 'd' (smiled '스마일드')."
+        ],
+        [
+          "Long a (a / ay)",
+          "baker, today, way",
+          "입을 '에'에서 '이'로 미끄러지듯 '에이': baker '베이커r', way '웨이'. 짧게 '에'로만 읽지 않아요."
+        ],
+        [
+          "oo (short / long)",
+          "looked, took, cookies / blueberry, too",
+          "oo는 두 가지 소리: look·took·cookie는 짧게 '우' ('룩', '툭'), too·blue는 입술을 모아 길게 '우-' ('투-', '블루-')."
+        ]
+      ],
+      "expression": "Begin in a calm, cozy storyteller voice, make Dad's line a soft whisper, slow down and sound nervous on “His voice felt stuck,” give the baker a warm, friendly voice on “What would you like?”, pause before Noah's order and say “Two blueberry muffins, please” clearly and bravely, make “Coming right up!” bright and quick, and end proud and happy on “I'll order cookies, too!”",
+      "practice": [
+        "Today, you can order.",
+        "His voice felt stuck.",
+        "What would you like?",
+        "Two blueberry muffins, please.",
+        "Coming right up!"
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "How Do Icicles Grow?",
+      "title_kr": "고드름은 어떻게 자랄까?",
+      "genre": "Nonfiction",
+      "topic": "how icicles form: the sun warms snow on a roof, the meltwater trickles to the roof edge, the air below is still freezing so each drop freezes a little before it falls, the icicle grows longer and thicker layer by layer, and the safety rule never to stand under icicles or break them off (science, weather, winter, safety)",
+      "lines": [
+        "On a *sunny* *winter* *day*, | *look* *up* at the *edge* of a *roof*. ↘",
+        "You might *see* *icicles* | *hanging* *down* like *upside-down* *glass* *carrots*. ↘",
+        "How do icicles *grow*? ↘ | It *starts* with *snow* on the *roof*. ↘",
+        "The *sun* *warms* the *snow*, | and it *melts* into *water*. ↘",
+        "The water *trickles* *down* | to the *edge* of the roof. ↘",
+        "But the *air* *under* the roof | is *still* *freezing* *cold*. ↘",
+        "Each *drop* *freezes* a *little* | *before* it can *fall*. ↘",
+        "*Drop* by *drop*, | *layer* by *layer*, | the icicle grows *longer* and *thicker*. ↘",
+        "Some *giant* icicles | grow *taller* than a *grown-up*! ↘",
+        "*Icicles* are *beautiful*, | but they can be *dangerous*. ↘",
+        "*Never* *stand* *under* them | or *try* to *break* them *off*. ↘",
+        "*Watch* from a *safe* *place* | and *enjoy* the *sparkle*! ↘"
+      ],
+      "targets": [
+        "icicles",
+        "edge",
+        "warms",
+        "melts",
+        "trickles",
+        "freezing",
+        "layer",
+        "thicker",
+        "dangerous"
+      ],
+      "vocab": [
+        [
+          "icicle",
+          "고드름"
+        ],
+        [
+          "edge",
+          "가장자리, 끝"
+        ],
+        [
+          "roof",
+          "지붕"
+        ],
+        [
+          "upside-down",
+          "거꾸로 된"
+        ],
+        [
+          "warm",
+          "따뜻하게 하다, 데우다"
+        ],
+        [
+          "melt",
+          "녹다"
+        ],
+        [
+          "trickle",
+          "졸졸 흘러내리다"
+        ],
+        [
+          "freezing",
+          "몹시 추운, 얼 정도로 차가운"
+        ],
+        [
+          "freeze",
+          "얼다"
+        ],
+        [
+          "layer",
+          "층, 겹"
+        ],
+        [
+          "thicker",
+          "더 두꺼운"
+        ],
+        [
+          "giant",
+          "거대한"
+        ],
+        [
+          "dangerous",
+          "위험한"
+        ],
+        [
+          "sparkle",
+          "반짝임"
+        ]
+      ],
+      "sounds": [
+        [
+          "Soft c",
+          "icicles, place",
+          "c 뒤에 i, e가 오면 's' 소리: icicle '아이시클', place '플레이스'. '아이키클'로 읽지 않아요."
+        ],
+        [
+          "-le ending",
+          "icicles, trickles, little, sparkle",
+          "끝의 -le는 모음 없이 혀끝을 윗니 뒤에 대고 '-ㄹ': little '리를', sparkle '스파r클'. '리틀레'처럼 '레'를 붙이지 않아요."
+        ],
+        [
+          "-er ending",
+          "water, under, layer, longer, thicker",
+          "혀끝을 살짝 말아 약하게 '어r': layer '레이어r', thicker '띠커r'. 끝을 '어'로만 끝내지 않아요."
+        ]
+      ],
+      "expression": "Read like a curious science guide: invite the listener to “look up” in a bright voice, sound playful on “upside-down glass carrots,” ask “How do icicles grow?” as a real question, read the melting and trickling lines slowly like water dripping, tap out “Drop by drop, layer by layer” with an even beat, sound amazed on “taller than a grown-up!”, turn serious and firm on the safety rule, and end cheerful on “enjoy the sparkle!”",
+      "practice": [
+        "upside-down glass carrots",
+        "How do icicles grow?",
+        "Drop by drop, layer by layer",
+        "Icicles are beautiful, but they can be dangerous.",
+        "Never stand under them."
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "A Sky Full of Shooting Stars",
+      "title_kr": "별똥별이 가득한 밤",
+      "genre": "Realistic fiction",
+      "topic": "on the peak night of the December Geminid meteor shower Hana and her grandpa lie on blankets in a dark field with cocoa; Grandpa explains that shooting stars are tiny bits of space dust and rock burning up in the air and that eyes need time to get used to the dark; Hana waits patiently, sees streaks and a glowing trail, makes wishes and promises to watch again next year (science, space, family, patience, winter)",
+      "lines": [
+        "In *mid-December*, | Grandpa *circled* a *date* on the *calendar* | and *tapped* it *twice*. ↘",
+        "“*Tonight*, | the *Geminid* *meteor* *shower* *reaches* its *peak*,” | he *said*. | “*Want* to *watch* it with me?” ↗",
+        "Hana *bundled* up in her *warmest* *coat*, | and they *carried* *blankets* and a *thermos* of *cocoa* | to the *dark* *field* behind the *house*. ↘",
+        "“Will the *stars* *really* *fall*?” ↗ | Hana *asked*. ↘",
+        "Grandpa *chuckled*. | “*Shooting* *stars* aren't *stars* at *all*. | They are *tiny* *bits* of *space* *dust* and *rock*.” ↘",
+        "“When they *zoom* into the *air* around *Earth*, | they *rush* so *fast* | that they *burn* *up* in a *flash* of *light*.” ↘",
+        "They *lay* on their *backs* | and *waited*. | At *first*, | Hana saw *nothing* but *ordinary* *stars*. ↘",
+        "“*Give* your *eyes* *time*,” | Grandpa *whispered*. | “In the *dark*, | they *slowly* get *better* at *seeing*.” ↘",
+        "Hana *sipped* her *cocoa* | and *tried* to be *patient*. | Her *nose* felt like an *ice* *cube*. ↘",
+        "*Suddenly*, | a *silver* *streak* *flashed* across the *sky*! ↘",
+        "“*There*!” she *gasped*. | *Before* she could *point*, | *another* one *zipped* *past* the *treetops*. ↘",
+        "Some were *faint* and *quick*. | *One* *left* a *glowing* *trail* | that *hung* in the sky for a *moment*. ↘",
+        "Hana *made* a *wish* on *every* one, | *even* though she *knew* | they *weren't* *really* stars. ↘",
+        "On the *walk* *home*, | her *toes* were *frozen*, | but her *heart* felt *warm*. ↘",
+        "“*Same* *time* *next* *year*?” ↗ | Grandpa *asked*. | Hana *squeezed* his *hand*. | “*Same* *time* *next* *year*.” ↘"
+      ],
+      "targets": [
+        "meteor",
+        "peak",
+        "bundled",
+        "thermos",
+        "ordinary",
+        "patient",
+        "streak",
+        "gasped",
+        "glowing"
+      ],
+      "vocab": [
+        [
+          "circled",
+          "동그라미를 쳤다"
+        ],
+        [
+          "meteor shower",
+          "유성우 (별똥별이 많이 떨어지는 현상)"
+        ],
+        [
+          "peak",
+          "절정, 가장 많은 때"
+        ],
+        [
+          "bundled up",
+          "옷을 따뜻하게 껴입었다"
+        ],
+        [
+          "thermos",
+          "보온병"
+        ],
+        [
+          "cocoa",
+          "코코아"
+        ],
+        [
+          "chuckled",
+          "껄껄 웃었다, 빙그레 웃었다"
+        ],
+        [
+          "burn up",
+          "다 타 버리다"
+        ],
+        [
+          "lay",
+          "누웠다 (lie의 과거)"
+        ],
+        [
+          "ordinary",
+          "평범한, 보통의"
+        ],
+        [
+          "patient",
+          "참을성 있는"
+        ],
+        [
+          "streak",
+          "(빛의) 줄, 줄무늬"
+        ],
+        [
+          "gasped",
+          "헉 하고 숨을 들이쉬었다"
+        ],
+        [
+          "faint",
+          "희미한"
+        ],
+        [
+          "trail",
+          "자국, 꼬리"
+        ],
+        [
+          "squeezed",
+          "꼭 쥐었다"
+        ]
+      ],
+      "sounds": [
+        [
+          "Long e (ea / ee / ie)",
+          "peak, streak, squeezed, field",
+          "입을 옆으로 당기고 길게 '이-': peak '피-크', streak '스트리-크', field '피-일드'. 짧게 '이'로 끊지 않아요."
+        ],
+        [
+          "Voiceless th",
+          "thermos, nothing, Earth",
+          "혀끝을 윗니와 아랫니 사이에 살짝 내밀고 바람만: thermos '써r머스', Earth '어r스'. 'ㅆ'나 'ㄸ'로 읽지 않아요."
+        ],
+        [
+          "-ed three ways",
+          "waited, circled / tapped, gasped, flashed / bundled, squeezed",
+          "t·d 뒤는 '이드' (waited '웨이티드'), p·s·sh 소리 뒤는 짧은 't' (gasped '개스프트'), 그 밖에는 'd' (squeezed '스퀴-즈드')."
+        ]
+      ],
+      "expression": "Open in a quiet, mysterious storyteller voice, let Grandpa's invitation “Want to watch it with me?” rise warmly, make Hana's question curious and a little worried, give Grandpa a calm, knowing voice as he explains shooting stars, read the waiting lines slowly and softly, speed up with excitement on “Suddenly, a silver streak flashed across the sky!” and gasp on “There!”, slow down with wonder on the glowing trail, and end gently: Grandpa's question rises, and Hana answers in a soft, happy promise.",
+      "practice": [
+        "Want to watch it with me?",
+        "Shooting stars aren't stars at all.",
+        "Give your eyes time.",
+        "a silver streak flashed across the sky",
+        "Same time next year."
+      ],
+      "events": []
+    }
+  }
+}
