@@ -752,5 +752,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 30,
+    "date": "2026-12-01",
+    "levels": {
+      "1": {
+        "title": "Get Well, Dad!",
+        "topic": "Dad has a cold and stays in bed; a child cares for him with a hot cup to sip, sits on the bed and pats his hand, and the next day Dad is well and gives a big hug (family, caring, health, feelings)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "Two Blueberry Muffins, Please",
+        "topic": "a shy boy orders muffins by himself at the neighborhood bakery for the first time; his voice feels stuck, the kind baker waits, he takes a big breath, orders two blueberry muffins and walks home proud (community, courage, feelings)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "How Do Icicles Grow?",
+        "topic": "how icicles form: the sun warms snow on a roof, the meltwater trickles to the roof edge, the air below is still freezing so each drop freezes a little before it falls, the icicle grows longer and thicker layer by layer, and the safety rule never to stand under icicles or break them off (science, weather, winter, safety)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "A Sky Full of Shooting Stars",
+        "topic": "on the peak night of the December Geminid meteor shower Hana and her grandpa lie on blankets in a dark field with cocoa; Grandpa explains that shooting stars are tiny bits of space dust and rock burning up in the air and that eyes need time to get used to the dark; Hana waits patiently, sees streaks and a glowing trail, makes wishes and promises to watch again next year (science, space, family, patience, winter)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
