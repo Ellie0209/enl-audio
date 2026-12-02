@@ -1,0 +1,442 @@
+{
+  "day": 31,
+  "date": "2026-12-02",
+  "scripts": {
+    "1": {
+      "title": "Ten Pins, Bam!",
+      "title_kr": "핀 열 개, 쾅!",
+      "genre": "Story",
+      "topic": "a child and Dad set up a toy bowling game with ten pins, roll the big red ball, knock down six pins, then roll again fast and knock down the last four (family, play, numbers)",
+      "lines": [
+        "*Dad* and I | *set* *up* *ten* *pins*. ↘",
+        "I *get* the *big* *red* *ball*. | *Roll*, *ball*, *roll*! ↘",
+        "*Bam*! | *Six* *pins* *fall*. ↘",
+        "*Four* pins are *left*. | Can I *hit* them? ↗",
+        "I *roll* it *fast*. | *Bam*, *bam*, *bam*! ↘",
+        "*All* *ten* are *down*! | Dad and I *jump* *up*! ↘"
+      ],
+      "targets": [
+        "set",
+        "ten",
+        "pins",
+        "big",
+        "red",
+        "roll",
+        "six",
+        "left",
+        "fast"
+      ],
+      "vocab": [
+        [
+          "set up",
+          "세우다, 준비해 놓다"
+        ],
+        [
+          "pin",
+          "볼링 핀"
+        ],
+        [
+          "ball",
+          "공"
+        ],
+        [
+          "roll",
+          "굴리다"
+        ],
+        [
+          "Bam!",
+          "쾅! (부딪히는 소리)"
+        ],
+        [
+          "fall",
+          "넘어지다, 쓰러지다"
+        ],
+        [
+          "left",
+          "남은"
+        ],
+        [
+          "hit",
+          "맞히다"
+        ],
+        [
+          "fast",
+          "빠르게"
+        ],
+        [
+          "down",
+          "쓰러진, 아래로"
+        ],
+        [
+          "jump up",
+          "펄쩍 뛰어오르다"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short i",
+          "pins, six, hit, it, big",
+          "입을 옆으로 살짝 벌리고 짧게 '이': pin '핀', six '식스'. 길게 '이-'로 늘이지 않아요."
+        ],
+        [
+          "Short e",
+          "set, ten, red, left",
+          "입을 조금 벌리고 짧게 '에': ten '텐', red '레드'. '이'나 '애'로 읽지 않아요."
+        ],
+        [
+          "Ending blends ft / st / mp",
+          "left, fast, jump",
+          "끝의 두 자음을 모두 살짝 소리 내요: left '레프트', fast '패스트', jump '점프'. 마지막 t·p를 빼먹지 않아요."
+        ]
+      ],
+      "expression": "Count calmly on “Dad and I set up ten pins,” say “Roll, ball, roll!” like a cheer, make each “Bam!” short and loud, let “Can I hit them?” rise with hope, speed up on “I roll it fast,” and end with a big, happy shout on “All ten are down!”",
+      "practice": [
+        "Dad and I set up ten pins.",
+        "Roll, ball, roll!",
+        "Bam! Six pins fall.",
+        "Can I hit them?",
+        "All ten are down!"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "Hold That Roof!",
+      "title_kr": "지붕을 꽉 잡아!",
+      "genre": "Story",
+      "topic": "a sister and brother build a gingerbread house kit on a snowy afternoon; the roof slides off onto the table, they add more icing and hold the roof still while counting to ten, it stays up, and they decorate it with gumdrops and candy canes (family, holidays, food, patience)",
+      "lines": [
+        "On a *snowy* *afternoon*, | *Ava* and her *brother* *Leo* | *opened* a *gingerbread* *house* *kit*. ↘",
+        "They *pressed* the *walls* *together* | with *thick* *white* *icing*. | So *far*, so *good*! ↘",
+        "*Then* Leo *added* the *roof*. | It *slid* *down* | and *landed* on the *table*. ↘",
+        "“*Oh*, *no*!” | Leo *groaned*. | “Our *house* is *falling* *apart*!” ↘",
+        "Ava *giggled*. | “Let's *use* *more* *icing* | and *hold* it for *ten* *seconds*.” ↘",
+        "They *counted* to *ten* | and *held* the *roof* *still*. | This *time*, | it *stayed* *up*! ↘",
+        "They *decorated* the house | with *gumdrops* and *candy* *canes*. ↘",
+        "Leo *looked* at the *leftover* *candy*. | “Can we *eat* the *extras*?” ↗ | he *asked* with a *grin*. ↘"
+      ],
+      "targets": [
+        "opened",
+        "pressed",
+        "icing",
+        "added",
+        "landed",
+        "groaned",
+        "giggled",
+        "counted",
+        "decorated"
+      ],
+      "vocab": [
+        [
+          "gingerbread house",
+          "진저브레드 하우스 (생강 과자로 만든 집)"
+        ],
+        [
+          "pressed",
+          "눌러 붙였다"
+        ],
+        [
+          "icing",
+          "아이싱 (설탕 크림)"
+        ],
+        [
+          "So far, so good!",
+          "지금까지는 좋아!"
+        ],
+        [
+          "slid",
+          "미끄러졌다 (slide의 과거)"
+        ],
+        [
+          "landed",
+          "떨어졌다, 내려앉았다"
+        ],
+        [
+          "groaned",
+          "끙 하고 신음했다"
+        ],
+        [
+          "falling apart",
+          "무너지는, 산산조각 나는"
+        ],
+        [
+          "giggled",
+          "킥킥 웃었다"
+        ],
+        [
+          "decorated",
+          "장식했다"
+        ],
+        [
+          "gumdrop",
+          "젤리 사탕"
+        ],
+        [
+          "candy cane",
+          "지팡이 사탕"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways",
+          "added, counted / pressed, looked / opened, stayed",
+          "t·d 뒤는 '이드' (added '애디드'), s·k 소리 뒤는 짧은 't' (pressed '프레스트', looked '룩트'), 그 밖에는 'd' (opened '오우펀드', stayed '스테이드')."
+        ],
+        [
+          "Long o (o / ow / oa)",
+          "no, snowy, groaned, hold",
+          "입술을 둥글게 모으며 '오우': no '노우', snowy '스노우이', groaned '그로운드'. 짧게 '오'로 끊지 않아요."
+        ],
+        [
+          "Soft c and soft g",
+          "icing / gingerbread",
+          "c 뒤에 i·e가 오면 's' 소리 (icing '아이싱'), g 뒤에 i·e가 오면 '쥐' 소리가 많아요 (gingerbread '진저r브레드')."
+        ]
+      ],
+      "expression": "Start in a cozy storyteller voice, sound pleased and confident on “So far, so good!”, slow down as the roof slides and lands, make Leo's “Oh, no!” a loud, groaning cry, give Ava a cheerful, giggly voice with a clever plan, count calmly and then sound proud on “it stayed up!”, and end with a sly, hopeful question on “Can we eat the extras?”",
+      "practice": [
+        "So far, so good!",
+        "Oh, no! Our house is falling apart!",
+        "Let's use more icing.",
+        "This time, it stayed up!",
+        "Can we eat the extras?"
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "My First Sleepover",
+      "title_kr": "나의 첫 파자마 파티",
+      "genre": "Realistic fiction",
+      "topic": "a child's first sleepover at cousin June's house: board games and popcorn in pajamas, feeling strange and missing home when the lights go off, realizing the stuffed bear was left at home, June noticing and lending her softest stuffed bunny, whispering jokes until sleepy, and waking up proud (family, feelings, growing up, kindness)",
+      "lines": [
+        "*Last* *Friday*, | I had my *first* *sleepover* | at my *cousin* *June's* *house*. ↘",
+        "I *packed* my *pajamas*, | my *toothbrush*, | and my *favorite* *pillow*. ↘",
+        "*First*, | we *played* *board* *games* | and *ate* *popcorn* in our *pajamas*. ↘",
+        "But when *Aunt* *Rose* *turned* *off* the *lights*, | my *tummy* felt *funny*. ↘",
+        "The *room* *looked* *strange* in the *dark*, | and I *missed* my *own* *bed*. ↘",
+        "*Then* I *remembered* | that I had *left* my *stuffed* *bear*, *Pudding*, | at *home*! ↘",
+        "June *noticed* I was *quiet*. | “Are you *okay*?” ↗ | she *whispered*. ↘",
+        "I *told* her the *truth*. | She *didn't* *laugh* at *all*. ↘",
+        "*Instead*, | she *handed* me her *softest* *stuffed* *bunny*. | “You can *borrow* *Hops* *tonight*,” she said. ↘",
+        "We *whispered* *jokes* | until our *eyes* felt *heavy*. ↘",
+        "In the *morning*, | I *woke* up *smiling*. | My *first* *sleepover* was a *success*! ↘"
+      ],
+      "targets": [
+        "sleepover",
+        "cousin",
+        "packed",
+        "pajamas",
+        "strange",
+        "remembered",
+        "noticed",
+        "borrow",
+        "success"
+      ],
+      "vocab": [
+        [
+          "sleepover",
+          "친구·친척 집에서 자고 오는 것, 파자마 파티"
+        ],
+        [
+          "cousin",
+          "사촌"
+        ],
+        [
+          "packed",
+          "(가방을) 쌌다"
+        ],
+        [
+          "pajamas",
+          "잠옷"
+        ],
+        [
+          "pillow",
+          "베개"
+        ],
+        [
+          "strange",
+          "낯선, 이상한"
+        ],
+        [
+          "remembered",
+          "기억해 냈다"
+        ],
+        [
+          "stuffed bear",
+          "곰 인형"
+        ],
+        [
+          "noticed",
+          "알아차렸다"
+        ],
+        [
+          "truth",
+          "사실, 진실"
+        ],
+        [
+          "instead",
+          "대신에"
+        ],
+        [
+          "borrow",
+          "빌리다"
+        ],
+        [
+          "success",
+          "성공"
+        ]
+      ],
+      "sounds": [
+        [
+          "Y at the end (long e)",
+          "tummy, funny, heavy, bunny",
+          "단어 끝의 y는 짧은 '이' 소리: tummy '터미', funny '퍼니', heavy '헤비'. '와이'로 읽지 않아요."
+        ],
+        [
+          "Long o (o / ow / o_e)",
+          "pillow, borrow, own, told, woke, home",
+          "입술을 둥글게 모으며 '오우': pillow '필로우', told '토울드', woke '워우크'. 짧게 '오'로 끊지 않아요."
+        ],
+        [
+          "Two sounds of c",
+          "cousin, popcorn / noticed, success",
+          "c 뒤에 a·o·u가 오면 'k' (cousin '커즌'), e·i가 오면 's' (noticed '노우티스트'). success는 두 소리가 다 있어요: '썩세스'."
+        ]
+      ],
+      "expression": "Begin in a bright, excited voice as you pack and play, then slow down and get softer when the lights go off and the room looks strange, sound worried on “I had left my stuffed bear, Pudding, at home!”, make June's “Are you okay?” a gentle, caring whisper that rises, sound relieved and warm when June lends her bunny, read the jokes line sleepily, and end proud and happy on “My first sleepover was a success!”",
+      "practice": [
+        "my tummy felt funny",
+        "I missed my own bed",
+        "Are you okay?",
+        "You can borrow Hops tonight",
+        "My first sleepover was a success!"
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Ice from the Lake: Life Before Refrigerators",
+      "title_kr": "호수에서 온 얼음: 냉장고가 없던 시절",
+      "genre": "Nonfiction",
+      "topic": "how people kept food cold before electric refrigerators: in the 1800s workers waited for thick, safe lake ice, cut it into giant blocks with saws and horses, stored it in thick-walled icehouses packed with sawdust or straw so it lasted into summer; the iceman delivered blocks by wagon with metal tongs to wooden iceboxes, families put a card in the window to show how much ice they needed, children chased the wagon for ice chips, and electric refrigerators later replaced the icebox (history, science, winter, community)",
+      "lines": [
+        "*Today*, | if you *want* a *cold* *drink*, | you just *open* the *refrigerator*. ↘",
+        "But about *two* *hundred* *years* *ago*, | there were *no* *refrigerators* at *all*. ↘",
+        "*How* did people keep *milk* and *meat* *fresh*? ↘ | They *used* *ice* from *frozen* *lakes*! ↘",
+        "In the *coldest* *part* of *winter*, | *workers* *checked* that the *lake* *ice* was *thick* and *safe*. ↘",
+        "Then they *cut* it into *giant* *blocks* | with *long* *saws*, | *sometimes* with the *help* of *horses*. ↘",
+        "*One* *block* could *weigh* *more* than a *grown-up*! ↘",
+        "The workers *slid* the blocks into *icehouses*, | *big* *buildings* with *thick* *walls*. ↘",
+        "They *packed* *sawdust* or *straw* *around* the ice | to *keep* the *warm* *air* *out*. ↘",
+        "*Amazingly*, | the ice could *stay* *frozen* | *all* the way into *summer*! ↘",
+        "*Many* *families* had an *icebox*, | a *wooden* *cabinet* with a *space* for a *block* of ice. ↘",
+        "An *iceman* *delivered* *fresh* ice by *wagon*, | *lifting* each block with *big* *metal* *tongs*. ↘",
+        "Some families put a *card* in the *window* | to *show* *how* *much* ice they *needed*. ↘",
+        "On *hot* *days*, | *children* *chased* the *wagon*, | *hoping* the iceman would *toss* them a *chip* of ice. ↘",
+        "*Later*, | *electric* *refrigerators* *replaced* the *icebox*, | and the *ice* *wagons* *disappeared*. ↘",
+        "*Next* *time* you *grab* a *cold* *drink*, | *remember* the *hardworking* *ice* *harvesters*! ↘"
+      ],
+      "targets": [
+        "fresh",
+        "frozen",
+        "blocks",
+        "saws",
+        "icehouses",
+        "sawdust",
+        "delivered",
+        "tongs",
+        "replaced"
+      ],
+      "vocab": [
+        [
+          "refrigerator",
+          "냉장고"
+        ],
+        [
+          "fresh",
+          "신선한"
+        ],
+        [
+          "frozen",
+          "꽁꽁 언"
+        ],
+        [
+          "block",
+          "(큰) 덩어리, 블록"
+        ],
+        [
+          "saw",
+          "톱"
+        ],
+        [
+          "weigh",
+          "무게가 ~이다"
+        ],
+        [
+          "icehouse",
+          "얼음 창고"
+        ],
+        [
+          "sawdust",
+          "톱밥"
+        ],
+        [
+          "straw",
+          "짚, 지푸라기"
+        ],
+        [
+          "icebox",
+          "아이스박스 (얼음으로 차게 하는 찬장)"
+        ],
+        [
+          "iceman",
+          "얼음 배달원"
+        ],
+        [
+          "delivered",
+          "배달했다"
+        ],
+        [
+          "wagon",
+          "마차, 짐수레"
+        ],
+        [
+          "tongs",
+          "집게"
+        ],
+        [
+          "replaced",
+          "대신했다, 대체했다"
+        ],
+        [
+          "harvester",
+          "수확하는 사람 (여기서는 얼음을 캐는 사람)"
+        ]
+      ],
+      "sounds": [
+        [
+          "aw",
+          "saws, sawdust, straw",
+          "입을 크게 벌리고 '아'와 '오' 사이 소리: saw '쏘-', straw '스트로-'. '사우'로 읽지 않아요."
+        ],
+        [
+          "Soft c",
+          "ice, icehouses, space, replaced",
+          "c 뒤에 e·i가 오면 's' 소리: ice '아이스', space '스페이스'. '아이크'로 읽지 않아요."
+        ],
+        [
+          "-ed three ways",
+          "needed / checked, packed, chased, replaced / delivered, disappeared",
+          "t·d 뒤는 '이드' (needed '니-디드'), k·s 소리 뒤는 짧은 't' (packed '팩트', replaced '리플레이스트'), 그 밖에는 'd' (delivered '딜리버r드')."
+        ]
+      ],
+      "expression": "Read like a friendly history guide: start casually on today's refrigerator, sound surprised on “there were no refrigerators at all,” ask “How did people keep milk and meat fresh?” as a real question and answer it with excitement, read the cutting and packing lines with steady, hardworking energy, sound amazed on “all the way into summer!”, smile through the iceman and the children chasing the wagon, and end with warm respect on “remember the hardworking ice harvesters!”",
+      "practice": [
+        "How did people keep milk and meat fresh?",
+        "They used ice from frozen lakes!",
+        "to keep the warm air out",
+        "the ice could stay frozen all the way into summer",
+        "a card in the window"
+      ],
+      "events": []
+    }
+  }
+}
