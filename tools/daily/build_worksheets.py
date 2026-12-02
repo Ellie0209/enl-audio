@@ -93,12 +93,13 @@ def dictation_lines(lines, n):
     return sorted(i for _, _, i in cand[:n])
 
 
-# Handwriting guide geometry (viewBox units, height 105): top line 10, dashed midline at the
-# x-height of the hint font, baseline 80, descender room below. Hint letters are drawn as SVG text
-# on the same baseline, so they always sit exactly on the line at any guide height.
-HW_TOP, HW_BASE, HW_H = 10, 80, 105
-HW_FONT = 89            # Comic Relief: ascender 0.786em -> 70 units (top line to baseline)
-HW_MID = round(HW_BASE - 0.512 * HW_FONT, 1)   # x-height 0.512em
+# Handwriting guide geometry (viewBox units, height 105). Three evenly spaced lines:
+# top line 4, dashed midline 37, baseline 70 (33 units apart), and the same 33 units of
+# descender room below the baseline. Hint letters are SVG text on the same baseline in
+# Edu NSW ACT Foundation (an upright school print font): ascenders reach the top line and the x-height
+# sits on the midline (within the line width), at any guide height.
+HW_TOP, HW_MID, HW_BASE, HW_H = 4, 37, 70, 105
+HW_FONT = round((HW_BASE - HW_TOP) / 0.772, 1)   # ascender 0.772em -> top line
 
 
 def _pct(y):
@@ -106,7 +107,7 @@ def _pct(y):
 
 
 def hw_num(label=""):
-    t = (f'<text x="32" y="{HW_BASE}" text-anchor="end" font-size="44" font-weight="700" '
+    t = (f'<text x="32" y="{HW_BASE}" text-anchor="end" font-size="50" font-weight="700" '
          f'font-family="Noto Sans CJK KR, sans-serif" fill="currentColor">{e(label)}</text>') if label else ""
     return f'<svg class="hwn" viewBox="0 0 36 {HW_H}" preserveAspectRatio="xMinYMin meet">{t}</svg>'
 
@@ -114,8 +115,9 @@ def hw_num(label=""):
 def hw_lines(n=1, hint="", num=None):
     rows = []
     for k in range(n):
-        h = (f'<svg class="hwt" viewBox="0 0 80 {HW_H}" preserveAspectRatio="xMinYMin meet"><text x="6" y="{HW_BASE}" '
-             f'font-size="{HW_FONT}" font-family="SSD Hint, Comic Relief, sans-serif" fill="#AFAFAF">{e(hint)}</text></svg>'
+        vw = max(80, 12 + 42 * len(hint))
+        h = (f'<svg class="hwt" viewBox="0 0 {vw} {HW_H}" style="width:calc(var(--hwh,11mm) * {vw} / 105)" preserveAspectRatio="xMinYMin meet"><text x="6" y="{HW_BASE}" '
+             f'font-size="{HW_FONT}" font-family="SSD Hint, sans-serif" fill="#AFAFAF">{e(hint)}</text></svg>'
              if hint and k == 0 else "")
         g = (f'<div class="hw"><i class="gt" style="top:{_pct(HW_TOP)}"></i><i class="gm" style="top:{_pct(HW_MID)}"></i>'
              f'<i class="gb" style="top:{_pct(HW_BASE)}"></i>{h}</div>')
@@ -137,7 +139,7 @@ def solo_box(lv, sc):
         body = '<div class="chips">' + "".join(f'<span class="chip"><i class="cb"></i>{e(w)}</span>' for w in sc["targets"]) + "</div>"
     elif lv == "2":
         body = '<div class="bme">' + "".join(
-            f'<div><b>{a}</b><div class="hwline"><span>{b}</span></div><div class="hwline"></div></div>'
+            f'<div class="bmei"><b>{a}</b>{hw_lines(2, b)}</div>'
             for a, b in [("Beginning · 처음", "First, …"), ("Middle · 중간", "Then, …"), ("End · 끝", "At the end, …")]) + "</div>"
     elif lv == "3":
         items = ["I paused at every / mark. · / 에서 쉬었어요", "I said the bold words strongly. · 굵은 단어를 강하게 말했어요",
@@ -259,7 +261,7 @@ h1{margin:0;font-size:19pt;line-height:1.1}.kr{margin:1px 0 0;font-size:12pt;col
 .starline{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:4px;font-size:12pt}.starline .sign{margin:0 0 0 auto}.starline em{font-style:normal;font-size:18pt;color:var(--lv);vertical-align:-2px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chip{border:1.5px solid var(--lv);border-radius:999px;padding:1px 10px;font-size:15pt;font-weight:700;display:inline-flex;align-items:center}
 .bme{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.bme b{display:block;color:var(--lv)}.bme small{color:#777;font-size:12pt}
-.hwline{border-bottom:1.5px solid #555;height:9mm;display:flex;align-items:flex-end}.hwline span{color:#888;font-size:12pt;line-height:1;padding:0 0 2px 2px}
+.bmei{--hwh:calc(var(--hwbase,11mm) * var(--hwk,1) * .85)}.bmei .hwrow+.hwrow{margin-top:1.5mm}
 .ticks{list-style:none;margin:0;padding:0}.ticks li{margin:1px 0;font-size:12pt}
 .evn{display:flex;flex-wrap:wrap;gap:6px}.evn span{width:11mm;height:11mm;border:1.6px solid var(--lv);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--lv)}
 .starrow{display:flex;justify-content:space-around;margin-top:4px}.starrow span{font-size:24pt;color:var(--lv);text-align:center;line-height:1}
@@ -288,7 +290,7 @@ h1{margin:0;font-size:19pt;line-height:1.1}.kr{margin:1px 0 0;font-size:12pt;col
 .box h3,.sec{break-after:avoid}.tbox{break-inside:auto}.vocab tr,.sounds li,.plan tr,.bl li,.pro{break-inside:avoid}
 /* fit levels: chosen automatically to remove near-empty pages; text never below 12pt */
 .c1 .box{padding:3px 10px 4px;margin-bottom:5px}.c1 .hd{margin-bottom:6px}.c1 .script{line-height:1.3}
-.c1 .bl li{line-height:1.6}.c1 .hwline{height:8mm}.c1 .tw{row-gap:2mm}
+.c1 .bl li{line-height:1.6}.c1 .tw{row-gap:2mm}
 .c2 .bl li{font-size:12pt;line-height:1.5}.c2 .script p{margin:0 0 1px}.c2 .tscript{font-size:12pt}.c2 .sec{font-size:14pt}
 .c3 .bl li{line-height:1.45}.c3 .script{line-height:1.25}.c3 .chip{font-size:13pt}.c3 .hd{margin-bottom:4px}.c3 .plan td{padding:1px 4px}.c3 .bl li{line-height:1.4}
 """
@@ -300,9 +302,9 @@ FIT = ((0, 1.0, 1.0), (1, 1.0, 1.0), (2, 0.92, 1.0), (3, 0.86, 1.0), (1, 1.0, 0.
 def _hint_font_css():
     """Embed the hint font so local and CI builds draw identical letters on the guide lines."""
     import base64
-    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "ComicRelief-Regular.ttf")
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "EduNSWACTFoundation.ttf")
     b64 = base64.b64encode(open(f, "rb").read()).decode()
-    return f'@font-face{{font-family:"SSD Hint";src:url(data:font/ttf;base64,{b64}) format("truetype")}}'
+    return f'@font-face{{font-family:"SSD Hint";font-weight:400;src:url(data:font/ttf;base64,{b64}) format("truetype")}}'
 
 
 def build(day, out_dir):
