@@ -778,5 +778,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 31,
+    "date": "2026-12-02",
+    "levels": {
+      "1": {
+        "title": "Ten Pins, Bam!",
+        "topic": "a child and Dad set up a toy bowling game with ten pins, roll the big red ball, knock down six pins, then roll again fast and knock down the last four (family, play, numbers)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "Hold That Roof!",
+        "topic": "a sister and brother build a gingerbread house kit on a snowy afternoon; the roof slides off onto the table, they add more icing and hold the roof still while counting to ten, it stays up, and they decorate it with gumdrops and candy canes (family, holidays, food, patience)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "My First Sleepover",
+        "topic": "a child's first sleepover at cousin June's house: board games and popcorn in pajamas, feeling strange and missing home when the lights go off, realizing the stuffed bear was left at home, June noticing and lending her softest stuffed bunny, whispering jokes until sleepy, and waking up proud (family, feelings, growing up, kindness)",
+        "genre": "Realistic fiction"
+      },
+      "4": {
+        "title": "Ice from the Lake: Life Before Refrigerators",
+        "topic": "how people kept food cold before electric refrigerators: in the 1800s workers waited for thick, safe lake ice, cut it into giant blocks with saws and horses, stored it in thick-walled icehouses packed with sawdust or straw so it lasted into summer; the iceman delivered blocks by wagon with metal tongs to wooden iceboxes, families put a card in the window to show how much ice they needed, children chased the wagon for ice chips, and electric refrigerators later replaced the icebox (history, science, winter, community)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
