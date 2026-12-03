@@ -1,0 +1,459 @@
+{
+  "day": 32,
+  "date": "2026-12-03",
+  "scripts": {
+    "1": {
+      "title": "Jog, Jog, Jog!",
+      "title_kr": "달려, 달려, 달려!",
+      "genre": "Pattern text",
+      "topic": "a child jogs up a hill with Mom, huffing and puffing; a big friendly dog jogs along and keeps up, they stop at the top for a sip of water, then jog back home hot and glad (family, exercise, animals)",
+      "lines": [
+        "*Mom* and I | *jog* *up* the *hill*. ↘",
+        "*Jog*, *jog*, *jog*! | We *huff* and *puff*. ↘",
+        "A *big* *dog* | *jogs* with us. ↘",
+        "Can he *keep* *up*? ↗ | *Yes*, he *can*! ↘",
+        "At the *top*, | we *stop* and *sip*. ↘",
+        "We *jog* *back* *home*, | *hot* and *glad*! ↘"
+      ],
+      "targets": [
+        "jog",
+        "hill",
+        "huff",
+        "puff",
+        "dog",
+        "top",
+        "stop",
+        "sip",
+        "glad"
+      ],
+      "vocab": [
+        [
+          "jog",
+          "천천히 달리다, 조깅하다"
+        ],
+        [
+          "hill",
+          "언덕"
+        ],
+        [
+          "huff and puff",
+          "헉헉거리다"
+        ],
+        [
+          "keep up",
+          "뒤처지지 않고 따라오다"
+        ],
+        [
+          "top",
+          "꼭대기"
+        ],
+        [
+          "stop",
+          "멈추다"
+        ],
+        [
+          "sip",
+          "(물을) 홀짝 마시다"
+        ],
+        [
+          "back home",
+          "집으로 다시"
+        ],
+        [
+          "hot",
+          "더운, 땀이 나는"
+        ],
+        [
+          "glad",
+          "기쁜"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short o",
+          "Mom, jog, dog, top, stop, hot",
+          "입을 동그랗게 크게 벌리고 짧게 '아'에 가까운 '오': jog '좌그', top '탑'. 길게 '오-'로 늘이지 않아요."
+        ],
+        [
+          "Short u",
+          "up, huff, puff, us",
+          "입을 살짝 벌리고 짧게 '어': up '업', huff '허프'. '우'로 읽지 않아요."
+        ],
+        [
+          "Beginning blends st / gl",
+          "stop, glad",
+          "앞의 두 자음을 붙여서 빠르게: stop '스탑', glad '글래드'. 사이에 '으'를 길게 넣지 않아요."
+        ]
+      ],
+      "expression": "Say “Mom and I jog up the hill” with steady energy, puff out short breaths on “We huff and puff,” sound surprised and happy when the big dog joins, let “Can he keep up?” rise like a real question and answer “Yes, he can!” proudly, slow down and breathe on “we stop and sip,” and end tired but cheerful on “hot and glad!”",
+      "practice": [
+        "Mom and I jog up the hill.",
+        "Jog, jog, jog!",
+        "We huff and puff.",
+        "Can he keep up? Yes, he can!",
+        "We jog back home, hot and glad!"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "A Card for Ms. Gail",
+      "title_kr": "게일 기사님께 드리는 카드",
+      "genre": "Story",
+      "topic": "two children on the school bus learn it is their friendly bus driver Ms. Gail's birthday, make a big card at lunch with a smiling bus on it, have all the bus kids sign it, hand it to her the next morning and sing Happy Birthday, and she laughs and taps the horn (school, community helpers, kindness, celebrations)",
+      "lines": [
+        "*Every* *morning*, | Ms. *Gail* *drove* the *yellow* *school* *bus*. ↘",
+        "She *smiled* and *waved* | at *every* *stop*. ↘",
+        "On *Monday*, | *Nina* *whispered*, | “*Tomorrow* is Ms. *Gail's* *birthday*!” ↘",
+        "“Let's *make* her a *card*!” | her *friend* *Sam* *said*. ↘",
+        "At *lunch*, | they *folded* a *big* *paper* | and *painted* a *bus* with a *happy* *face*. ↘",
+        "*All* the *bus* *kids* *signed* their *names*. ↘",
+        "The *next* *morning*, | they *handed* Ms. *Gail* the *card* | and *sang* “*Happy* *Birthday*.” ↘",
+        "Ms. *Gail* *laughed* and *tapped* the *horn*. | *Beep*, *beep*! | “*Thank* *you*, *friends*!” ↘"
+      ],
+      "targets": [
+        "smiled",
+        "waved",
+        "whispered",
+        "folded",
+        "painted",
+        "signed",
+        "handed",
+        "laughed",
+        "tapped"
+      ],
+      "vocab": [
+        [
+          "drove",
+          "운전했다 (drive의 과거)"
+        ],
+        [
+          "waved",
+          "손을 흔들었다"
+        ],
+        [
+          "stop",
+          "(버스) 정류장"
+        ],
+        [
+          "whispered",
+          "속삭였다"
+        ],
+        [
+          "birthday",
+          "생일"
+        ],
+        [
+          "folded",
+          "접었다"
+        ],
+        [
+          "painted",
+          "(물감으로) 그렸다"
+        ],
+        [
+          "signed",
+          "이름을 썼다, 서명했다"
+        ],
+        [
+          "handed",
+          "건네주었다"
+        ],
+        [
+          "sang",
+          "노래했다 (sing의 과거)"
+        ],
+        [
+          "tapped",
+          "톡톡 눌렀다"
+        ],
+        [
+          "horn",
+          "(자동차) 경적"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways",
+          "folded, painted, handed / laughed, tapped / smiled, waved, signed",
+          "t·d 뒤는 '이드' (folded '포울디드'), f·p 소리 뒤는 짧은 't' (laughed '래프트', tapped '탭트'), 그 밖에는 'd' (smiled '스마일드', waved '웨이브드')."
+        ],
+        [
+          "Long a (ai / a_e)",
+          "Gail, painted, waved, make, names, face",
+          "입을 옆으로 벌리며 '에이': Gail '게일', face '페이스'. 짧게 '애'로 읽지 않아요."
+        ],
+        [
+          "R-controlled er (ir / er)",
+          "birthday, paper, her",
+          "혀를 살짝 말아 올리며 '어r': birthday '버r스데이', paper '페이퍼r'. '이르'나 '에르'로 읽지 않아요."
+        ]
+      ],
+      "expression": "Begin in a warm, everyday storyteller voice for Ms. Gail and her bus, make Nina's line a secret, excited whisper, give Sam a bright, quick idea on “Let's make her a card!”, read the card-making lines with busy energy, sound sweet and proud as the kids hand over the card and sing, make “Beep, beep!” short and playful, and end with Ms. Gail's happy, thankful voice.",
+      "practice": [
+        "She smiled and waved at every stop.",
+        "Tomorrow is Ms. Gail's birthday!",
+        "Let's make her a card!",
+        "All the bus kids signed their names.",
+        "Thank you, friends!"
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "Why Is the Ocean Salty?",
+      "title_kr": "바닷물은 왜 짤까?",
+      "genre": "Nonfiction",
+      "topic": "where the ocean's salt comes from: rain slowly wears away tiny bits of rock on land, salts and minerals mix into the water, streams and rivers carry them to the sea (river water tastes fresh because it has very little salt), a little salt comes from cracks in the ocean floor, the sun evaporates ocean water but the salt stays behind, salt has built up over millions of years, and ocean water is too salty to drink (science, ocean, water, earth)",
+      "lines": [
+        "If you have *ever* *splashed* in the *ocean*, | you *know* the *water* *tastes* *salty*. ↘",
+        "But *where* does *all* that *salt* *come* *from*? ↘",
+        "*Surprisingly*, | *most* of it *comes* from *rocks* on *land*! ↘",
+        "When *rain* *falls*, | it *slowly* *wears* *away* | *tiny* *bits* of *rock*. ↘",
+        "Some of those *bits* are *salts* and *minerals*, | and they *mix* into the *water*. ↘",
+        "*Streams* and *rivers* *carry* the *salts* | *all* the way to the *sea*. ↘",
+        "River water *tastes* *fresh* | because it has *only* a *tiny* *bit* of *salt*. ↘",
+        "A *little* *salt* also *comes* | from *cracks* in the *ocean* *floor*. ↘",
+        "In the *ocean*, | the *sun* *warms* the water, | and some of it *evaporates* into the *air*. ↘",
+        "The *water* *rises*, | but the *salt* *stays* *behind*. ↘",
+        "This has *happened* for *millions* of *years*, | so the *salt* has *slowly* *built* *up*. ↘",
+        "Ocean water is *too* *salty* to *drink*, | so *never* *drink* it, | *even* when you are *thirsty*! ↘"
+      ],
+      "targets": [
+        "salty",
+        "rocks",
+        "tiny",
+        "minerals",
+        "rivers",
+        "carry",
+        "fresh",
+        "evaporates",
+        "behind"
+      ],
+      "vocab": [
+        [
+          "ocean",
+          "바다, 대양"
+        ],
+        [
+          "splash",
+          "첨벙거리다"
+        ],
+        [
+          "salty",
+          "짠"
+        ],
+        [
+          "surprisingly",
+          "놀랍게도"
+        ],
+        [
+          "wear away",
+          "조금씩 깎아 내다"
+        ],
+        [
+          "tiny",
+          "아주 작은"
+        ],
+        [
+          "mineral",
+          "광물질, 미네랄"
+        ],
+        [
+          "stream",
+          "개울, 시냇물"
+        ],
+        [
+          "carry",
+          "나르다, 실어 가다"
+        ],
+        [
+          "fresh (water)",
+          "(물이) 짜지 않은, 민물의"
+        ],
+        [
+          "crack",
+          "갈라진 틈"
+        ],
+        [
+          "evaporate",
+          "증발하다"
+        ],
+        [
+          "behind",
+          "뒤에 (남아)"
+        ],
+        [
+          "million",
+          "백만"
+        ],
+        [
+          "thirsty",
+          "목마른"
+        ]
+      ],
+      "sounds": [
+        [
+          "Plural -s: s or z",
+          "rocks, bits, salts / rivers, minerals, years",
+          "k·t 뒤의 -s는 's' (rocks '락스', salts '쏠츠'), 그 밖에는 'z'에 가까워요 (rivers '리버r즈', years '이어r즈')."
+        ],
+        [
+          "Long a (ai / ay / a_e)",
+          "rain, away, stays, tastes",
+          "입을 옆으로 벌리며 '에이': rain '레인', stays '스테이즈'. 짧게 '에'로 끊지 않아요."
+        ],
+        [
+          "Long i (i / i_e / y)",
+          "tiny, behind, rises, dry",
+          "'아이'로 미끄러지듯: tiny '타이니', behind '비하인드', rises '라이지즈'."
+        ]
+      ],
+      "expression": "Open like a curious science guide, ask “But where does all that salt come from?” as a real question, sound truly surprised on “most of it comes from rocks on land!”, read the rain-and-river lines slowly as if following the water on a journey, stress the contrast in “The water rises, but the salt stays behind,” sound amazed on “millions of years,” and finish with a firm, caring warning on “never drink it.”",
+      "practice": [
+        "Where does all that salt come from?",
+        "most of it comes from rocks on land",
+        "Streams and rivers carry the salts",
+        "The water rises, but the salt stays behind.",
+        "Ocean water is too salty to drink."
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "The Snow Shovel Team",
+      "title_kr": "눈 치우기 특공대",
+      "genre": "Realistic fiction",
+      "topic": "after a big overnight snowstorm, a brother and sister notice that their elderly neighbor's path is buried; they bundle up and shovel a path from her door to the sidewalk, lifting with their legs as Dad taught them; she surprises them with hot chocolate and calls them snow angels, and they see other snowed-in neighbors and decide their Snow Shovel Team has more work to do (community, winter, kindness, teamwork)",
+      "lines": [
+        "*Overnight*, | a *huge* *snowstorm* *buried* *Maple* *Street* | under a *thick* *white* *blanket*. ↘",
+        "*Jae* and his *little* *sister*, *Ruby*, | *pressed* their *noses* to the *window*, | *dreaming* of *snowball* *fights*. ↘",
+        "Then Ruby *pointed* *across* the *street*. | “*Look* at Mrs. *Alvarez's* *house*!” ↘",
+        "Their *eighty-year-old* *neighbor* *lived* *alone*, | and her *path* was *completely* *hidden*. ↘",
+        "“She *can't* *get* to her *mailbox*,” | Ruby *worried*. ↘",
+        "“Then *let's* *dig* her *out*,” | Jae *said*, | *grabbing* *two* *shovels* from the *garage*. ↘",
+        "They *bundled* *up* in *hats*, *scarves*, and *mittens* | and *got* to *work*. ↘",
+        "The *snow* was *heavy* and *wet*. | *Soon* their *arms* *ached*, | and their *cheeks* *turned* *pink*. ↘",
+        "“*Lift* with your *legs*, | not your *back*,” | Jae *reminded* Ruby, | just as *Dad* had *taught* him. ↘",
+        "*Scoop* by *scoop*, | a *narrow* *path* *appeared* | from the *front* *door* to the *sidewalk*. ↘",
+        "Just as they *finished*, | the *door* *creaked* *open*. ↘",
+        "Mrs. *Alvarez* *stood* there | with a *tray* of *steaming* *hot* *chocolate*. ↘",
+        "“I *saw* *two* *snow* *angels* from my *window*,” | she said | with a *twinkle* in her *eye*. ↘",
+        "*Sipping* their *cocoa*, | Jae and Ruby *noticed* *other* *neighbors* | *stuck* behind *snowy* *paths*. ↘",
+        "They *looked* at each other and *grinned*. | The *Snow* *Shovel* *Team* | had *more* *work* to *do*! ↘"
+      ],
+      "targets": [
+        "buried",
+        "neighbor",
+        "shovels",
+        "bundled",
+        "heavy",
+        "ached",
+        "reminded",
+        "narrow",
+        "steaming"
+      ],
+      "vocab": [
+        [
+          "overnight",
+          "밤사이에"
+        ],
+        [
+          "snowstorm",
+          "눈보라"
+        ],
+        [
+          "buried",
+          "파묻었다"
+        ],
+        [
+          "blanket",
+          "담요"
+        ],
+        [
+          "neighbor",
+          "이웃"
+        ],
+        [
+          "completely",
+          "완전히"
+        ],
+        [
+          "path",
+          "길, 통로"
+        ],
+        [
+          "mailbox",
+          "우편함"
+        ],
+        [
+          "shovel",
+          "삽, 눈삽"
+        ],
+        [
+          "garage",
+          "차고"
+        ],
+        [
+          "bundle up",
+          "따뜻하게 껴입다"
+        ],
+        [
+          "ached",
+          "쑤셨다, 아팠다"
+        ],
+        [
+          "remind",
+          "다시 일깨워 주다"
+        ],
+        [
+          "scoop",
+          "한 번 퍼낸 양, 퍼내다"
+        ],
+        [
+          "narrow",
+          "좁은"
+        ],
+        [
+          "sidewalk",
+          "인도, 보도"
+        ],
+        [
+          "creak",
+          "삐걱거리다"
+        ],
+        [
+          "steaming",
+          "김이 모락모락 나는"
+        ],
+        [
+          "twinkle",
+          "(눈의) 반짝임"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways",
+          "pointed, reminded / pressed, ached, looked / buried, turned, appeared",
+          "t·d 뒤는 '이드' (pointed '포인티드'), s·k 소리 뒤는 짧은 't' (pressed '프레스트', ached '에이크트'), 그 밖에는 'd' (buried '베리드', appeared '어피어r드')."
+        ],
+        [
+          "Two sounds of ea",
+          "heavy / dreaming, steaming, team",
+          "ea는 짧은 '에' (heavy '헤비')로도, 긴 '이-' (team '티-임', steaming '스티-밍')로도 읽어요. 단어마다 확인해요."
+        ],
+        [
+          "Two sounds of oo",
+          "scoop, soon / looked, stood",
+          "긴 '우-' (scoop '스쿠-프', soon '쑤-운')와 짧은 '우' (looked '룩트', stood '스투드')를 구별해요."
+        ]
+      ],
+      "expression": "Start in a hushed, wintry storyteller voice for the snowy morning, sound excited and dreamy at the window, then switch to concern on “Look at Mrs. Alvarez's house!” and Ruby's worried line, make Jae's “Then let's dig her out” firm and brave, read the shoveling lines with slow, heavy effort, give Jae a big-brother voice for the safety tip, let the creaking door build a little suspense, make Mrs. Alvarez warm and twinkly, and end with a proud, ready-for-more grin on “had more work to do!”",
+      "practice": [
+        "Look at Mrs. Alvarez's house!",
+        "Then let's dig her out.",
+        "Lift with your legs, not your back.",
+        "I saw two snow angels from my window.",
+        "The Snow Shovel Team had more work to do!"
+      ],
+      "events": []
+    }
+  }
+}
