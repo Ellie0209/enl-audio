@@ -804,5 +804,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 32,
+    "date": "2026-12-03",
+    "levels": {
+      "1": {
+        "title": "Jog, Jog, Jog!",
+        "topic": "a child jogs up a hill with Mom, huffing and puffing; a big friendly dog jogs along and keeps up, they stop at the top for a sip of water, then jog back home hot and glad (family, exercise, animals)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "A Card for Ms. Gail",
+        "topic": "two children on the school bus learn it is their friendly bus driver Ms. Gail's birthday, make a big card at lunch with a smiling bus on it, have all the bus kids sign it, hand it to her the next morning and sing Happy Birthday, and she laughs and taps the horn (school, community helpers, kindness, celebrations)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Why Is the Ocean Salty?",
+        "topic": "where the ocean's salt comes from: rain slowly wears away tiny bits of rock on land, salts and minerals mix into the water, streams and rivers carry them to the sea (river water tastes fresh because it has very little salt), a little salt comes from cracks in the ocean floor, the sun evaporates ocean water but the salt stays behind, salt has built up over millions of years, and ocean water is too salty to drink (science, ocean, water, earth)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "The Snow Shovel Team",
+        "topic": "after a big overnight snowstorm, a brother and sister notice that their elderly neighbor's path is buried; they bundle up and shovel a path from her door to the sidewalk, lifting with their legs as Dad taught them; she surprises them with hot chocolate and calls them snow angels, and they see other snowed-in neighbors and decide their Snow Shovel Team has more work to do (community, winter, kindness, teamwork)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
