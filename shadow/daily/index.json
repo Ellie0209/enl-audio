@@ -830,5 +830,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 33,
+    "date": "2026-12-04",
+    "levels": {
+      "1": {
+        "title": "Mix, Mix, Mix!",
+        "topic": "a child and Dad mix paint colors: red and yellow make orange, blue and yellow make green, and when they mix all the colors together they get muddy brown and laugh (art, colors, science, family)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "Grandma Fixes My Coat",
+        "topic": "a button pops off Liam's winter coat and rolls under the couch; he finds it, asks Grandma to fix it, she threads a needle and stitches the button back on (poke and pull), and Liam buttons his coat and hugs her (family, grandparents, winter, helping)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Zap! The Science of Static",
+        "topic": "static electricity: the zap from a doorknob, everything is made of tiny bits that can carry a charge, rubbing two things together moves charged bits, a balloon rubbed on hair pulls the hair up (opposite charges pull together) and hairs spread apart (same charges push apart), static happens more in dry winter air than in damp summer air, and a zap is a tiny spark of electricity (science, winter, electricity, everyday life)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Mystery Tracks in the Snow",
+        "topic": "Priya and her little brother Ollie find strange tracks in fresh snow leading to the swinging bird feeder and scattered sunflower seeds; they study the hand-shaped prints, rule out a cat, find a raccoon in their animal guidebook, watch from the dark kitchen window as a masked raccoon climbs to the feeder, and even after Dad moves the feeder to a high, thin branch it is empty again the next morning (mystery, animals, winter, family, observation)",
+        "genre": "Mystery"
+      }
+    }
   }
 ]
