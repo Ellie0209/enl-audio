@@ -1,0 +1,201 @@
+{
+  "day": 33,
+  "date": "2026-12-04",
+  "scripts": {
+    "1": {
+      "title": "Mix, Mix, Mix!",
+      "title_kr": "섞어, 섞어, 섞어!",
+      "genre": "Pattern text",
+      "topic": "a child and Dad mix paint colors: red and yellow make orange, blue and yellow make green, and when they mix all the colors together they get muddy brown and laugh (art, colors, science, family)",
+      "lines": [
+        "*Dad* and I | *get* the *paint*. ↘",
+        "*Red* and *yellow*. | *Mix*, *mix*, *mix*! ↘",
+        "*Look*! | It is *orange*! ↘",
+        "*Blue* and *yellow*. | *Mix*, *mix*, *mix*! ↘",
+        "Is it *green*? ↗ | *Yes*, it *is*! ↘",
+        "We *mix* them *all*. | *Ha*! It is *mud*! ↘"
+      ],
+      "targets": ["Dad", "get", "red", "mix", "look", "blue", "green", "yes", "mud"],
+      "vocab": [
+        ["paint", "물감"],
+        ["red", "빨간색"],
+        ["yellow", "노란색"],
+        ["mix", "섞다"],
+        ["look", "봐!, 보다"],
+        ["orange", "주황색"],
+        ["blue", "파란색"],
+        ["green", "초록색"],
+        ["all", "전부, 모두"],
+        ["mud", "진흙"]
+      ],
+      "sounds": [
+        ["Short i", "mix, it, is", "입을 살짝만 벌리고 짧게 '이': mix '믹스', it '잇'. 길게 '이-'로 늘이지 않아요."],
+        ["Short e", "red, get, yes, yellow", "입을 반쯤 벌리고 짧게 '에': red '레드', yes '예스', get '겟'."],
+        ["Beginning blends gr / bl", "green, blue", "앞의 두 자음을 붙여서 빠르게: green '그린', blue '블루'. 사이에 '으'를 길게 넣지 않아요."]
+      ],
+      "expression": "Start with happy, ready-to-paint energy on “Dad and I get the paint,” say the colors slowly and clearly, stir with a bouncy rhythm on “Mix, mix, mix!”, sound amazed on “It is orange!”, let “Is it green?” rise like a real question and answer “Yes, it is!” proudly, and end with a big, silly laugh on “Ha! It is mud!”",
+      "practice": [
+        "Dad and I get the paint.",
+        "Red and yellow. Mix, mix, mix!",
+        "Look! It is orange!",
+        "Is it green? Yes, it is!",
+        "We mix them all. Ha! It is mud!"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "Grandma Fixes My Coat",
+      "title_kr": "할머니가 고쳐 주신 내 코트",
+      "genre": "Story",
+      "topic": "a button pops off Liam's winter coat and rolls under the couch; he finds it, asks Grandma to fix it, she threads a needle and stitches the button back on (poke and pull), and Liam buttons his coat and hugs her (family, grandparents, winter, helping)",
+      "lines": [
+        "*Pop*! | A *button* *popped* *off* *Liam's* *coat*. ↘",
+        "It *rolled* under the *couch*. ↘",
+        "Liam *looked* and *looked*. | “*There* it *is*!” he *shouted*. ↘",
+        "He *picked* it up | and *ran* to *Grandma*. ↘",
+        "“Can you *fix* it, *Grandma*?” ↗ | Liam *asked*. ↘",
+        "Grandma *threaded* a *needle* | with *blue* *thread*. ↘",
+        "*Poke* and *pull*, | *poke* and *pull*, | she *stitched* the *button* *back* *on*. ↘",
+        "Liam *buttoned* his *coat* | and *hugged* her *tight*. | “*Thank* *you*!” ↘"
+      ],
+      "targets": ["popped", "rolled", "looked", "shouted", "picked", "asked", "threaded", "stitched", "hugged"],
+      "vocab": [
+        ["button", "단추; 단추를 채우다"],
+        ["pop off", "툭 떨어지다"],
+        ["roll", "굴러가다"],
+        ["couch", "소파"],
+        ["shout", "소리치다"],
+        ["pick up", "줍다"],
+        ["fix", "고치다"],
+        ["thread a needle", "바늘에 실을 꿰다"],
+        ["needle", "바늘"],
+        ["poke and pull", "찔러 넣고 잡아당기다"],
+        ["stitch", "바느질하다, 꿰매다"],
+        ["hug tight", "꼭 안다"]
+      ],
+      "sounds": [
+        ["-ed three ways", "shouted, threaded / popped, looked, picked, asked, stitched / rolled, hugged, buttoned", "t·d 뒤는 '이드' (shouted '샤우티드'), p·k·ch 소리 뒤는 짧은 't' (popped '팝트', stitched '스티치트'), 그 밖에는 'd' (rolled '로울드', hugged '허그드')."],
+        ["Short u", "up, under, button, hugged", "입을 살짝 벌리고 짧게 '어': up '업', button '버튼'. '우'로 읽지 않아요."],
+        ["Long o (oa / o_e / o)", "coat, poke, rolled", "'오'에서 '우'로 미끄러지듯 '오우': coat '코우트', poke '포우크'. 짧게 '오'로 끊지 않아요."]
+      ],
+      "expression": "Make “Pop!” short and surprised, read the rolling and looking lines with a searching, puzzled voice, shout “There it is!” with real relief, give Liam a hopeful, polite question on “Can you fix it, Grandma?”, slow down and sound calm and careful as Grandma threads the needle, keep a gentle sewing rhythm on “Poke and pull, poke and pull,” and end warm and grateful on “Thank you!”",
+      "practice": [
+        "A button popped off Liam's coat.",
+        "There it is!",
+        "Can you fix it, Grandma?",
+        "Poke and pull, poke and pull.",
+        "Liam buttoned his coat and hugged her tight."
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "Zap! The Science of Static",
+      "title_kr": "찌릿! 정전기의 과학",
+      "genre": "Nonfiction",
+      "topic": "static electricity: the zap from a doorknob, everything is made of tiny bits that can carry a charge, rubbing two things together moves charged bits, a balloon rubbed on hair pulls the hair up (opposite charges pull together) and hairs spread apart (same charges push apart), static happens more in dry winter air than in damp summer air, and a zap is a tiny spark of electricity (science, winter, electricity, everyday life)",
+      "lines": [
+        "Have you ever *touched* a *doorknob* | and *felt* a *tiny* *zap*? ↗",
+        "That *zap* is called *static* *electricity*. ↘",
+        "*Everything* around us | is made of *tiny* *bits* | that are *much* too *small* to *see*. ↘",
+        "Some of these *bits* | *carry* a *tiny* *charge* of *electricity*. ↘",
+        "When you *rub* two things *together*, | some *charged* *bits* can *jump* | from *one* to the *other*. ↘",
+        "Try *rubbing* a *balloon* on your *hair*. | Your *hair* will *rise* to *meet* it! ↘",
+        "Now the balloon and your hair | have *opposite* *charges*, | and *opposite* charges *pull* *together*. ↘",
+        "But *each* *hair* has the *same* *charge*, | and *same* charges *push* *apart*, | so your hairs *stand* *up* and *spread* *out*! ↘",
+        "Static *happens* *more* in *winter* | because the *air* is *dry*. ↘",
+        "*Damp* *summer* air | helps the *extra* charge *slip* *away*, | so there are *fewer* *zaps*. ↘",
+        "*Next* time you *feel* a *zap*, | *remember*: | you just made a *tiny* *spark* of *electricity*! ↘"
+      ],
+      "targets": ["zap", "static", "electricity", "charge", "rub", "balloon", "opposite", "apart", "dry"],
+      "vocab": [
+        ["doorknob", "문손잡이"],
+        ["zap", "찌릿함, 찌릿하는 전기"],
+        ["static electricity", "정전기"],
+        ["tiny", "아주 작은"],
+        ["charge", "전하 (물체가 띠는 전기)"],
+        ["rub", "문지르다"],
+        ["balloon", "풍선"],
+        ["opposite", "반대의"],
+        ["pull together", "서로 끌어당기다"],
+        ["push apart", "서로 밀어내다"],
+        ["spread out", "퍼지다, 벌어지다"],
+        ["damp", "축축한, 습한"],
+        ["spark", "불꽃, 스파크"]
+      ],
+      "sounds": [
+        ["Short a", "zap, static, damp, have", "입을 옆으로 크게 벌리고 '애': zap '잽', static '스태틱', damp '댐프'. '아'나 '에'로 읽지 않아요."],
+        ["Stress in long words", "e·lec·TRI·ci·ty, OP·po·site, bal·LOON", "강세 음절만 크고 길게, 나머지는 약하게: electricity는 'TRI'를 세게 '일렉트리써티', opposite는 앞 'OP'을, balloon은 뒤 'LOON'을 세게."],
+        ["ch / sh", "charge, touched, each / push", "ch는 혀를 붙였다 터뜨리며 '취' (charge '차r지'), sh는 입술을 내밀고 바람만 '쉬-' (push '푸쉬')."]
+      ],
+      "expression": "Open with a playful, surprised question about the doorknob zap, name “static electricity” clearly like a new science word, explain the tiny bits in a calm teacher voice, sound inviting on “Try rubbing a balloon on your hair,” make the contrast between “pull together” and “push apart” very clear, sound amazed when the hairs stand up, explain winter and summer calmly, and finish with proud excitement on “a tiny spark of electricity!”",
+      "practice": [
+        "That zap is called static electricity.",
+        "Try rubbing a balloon on your hair.",
+        "Opposite charges pull together.",
+        "Same charges push apart.",
+        "Static happens more in winter because the air is dry."
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Mystery Tracks in the Snow",
+      "title_kr": "눈 위의 수수께끼 발자국",
+      "genre": "Mystery",
+      "topic": "Priya and her little brother Ollie find strange tracks in fresh snow leading to the swinging bird feeder and scattered sunflower seeds; they study the hand-shaped prints, rule out a cat, find a raccoon in their animal guidebook, watch from the dark kitchen window as a masked raccoon climbs to the feeder, and even after Dad moves the feeder to a high, thin branch it is empty again the next morning (mystery, animals, winter, family, observation)",
+      "lines": [
+        "On *Saturday* *morning*, | *Priya* *opened* the *back* *door* | and *froze*. ↘",
+        "A *line* of *strange* *tracks* | *crossed* the *fresh* *snow* | from the *woodpile* to the *bird* *feeder*. ↘",
+        "The *feeder* was *swinging*, | and *sunflower* *seeds* lay *scattered* *everywhere*. ↘",
+        "“*Ollie*, *come* *quick*!” she *called*. | “We have a *mystery*!” ↘",
+        "Her *little* *brother* *rushed* *out* | in his *pajamas* and *boots*. ↘",
+        "They *knelt* *down* | and *studied* the *prints* *closely*. ↘",
+        "Each *print* had *five* *long* *toes*, | like a *tiny* *human* *hand*. ↘",
+        "“It's not a *cat*,” Priya *said*. | “*Cat* *prints* have *four* *round* *toes*.” ↘",
+        "Ollie *grabbed* their *animal* *guidebook*, | and they *flipped* through the *pages* | until Priya *pointed*. ↘",
+        "“*Hand-shaped* *prints*... | It's a *raccoon*!” they *shouted*. ↘",
+        "That *evening*, | they *turned* *off* the *kitchen* *lights* | and *waited* by the *window*. ↘",
+        "*Soon*, | a *chubby* *shadow* *waddled* | out of the *woodpile*. ↘",
+        "It had a *black* *mask* | and a *fat*, *striped* *tail*, | and it *climbed* *straight* *up* to the *feeder*! ↘",
+        "“The *seed* *thief*!” Ollie *whispered*, | *trying* *not* to *giggle*. ↘",
+        "The *next* *day*, | Dad *moved* the *feeder* to a *high*, *thin* *branch*. | But by *morning*, | it was *empty* *again*! ↘",
+        "Priya *laughed*. | “That *clever* *raccoon* | is *always* *one* *step* *ahead* of us!” ↘"
+      ],
+      "targets": ["tracks", "scattered", "mystery", "studied", "prints", "guidebook", "waddled", "striped", "whispered"],
+      "vocab": [
+        ["froze", "얼어붙은 듯 멈췄다 (freeze의 과거)"],
+        ["tracks", "(이어진) 발자국"],
+        ["woodpile", "장작더미"],
+        ["bird feeder", "새 모이통"],
+        ["scattered", "흩어진"],
+        ["mystery", "수수께끼, 미스터리"],
+        ["knelt", "무릎을 꿇었다 (kneel의 과거)"],
+        ["study", "자세히 살펴보다"],
+        ["print", "(발)자국"],
+        ["guidebook", "도감, 안내책"],
+        ["raccoon", "라쿤 (미국너구리)"],
+        ["chubby", "통통한"],
+        ["waddle", "뒤뚱뒤뚱 걷다"],
+        ["mask", "가면 (얼굴의 가면 무늬)"],
+        ["striped", "줄무늬가 있는"],
+        ["thief", "도둑"],
+        ["branch", "나뭇가지"],
+        ["clever", "영리한, 똑똑한"],
+        ["one step ahead", "한 발 앞서는"]
+      ],
+      "sounds": [
+        ["-ed three ways", "waited, pointed, shouted / crossed, rushed, flipped, laughed / called, studied, waddled, climbed", "t·d 뒤는 '이드' (waited '웨이티드'), s·sh·p·f 소리 뒤는 짧은 't' (crossed '크로스트', laughed '래프트'), 그 밖에는 'd' (called '콜드', waddled '와들드')."],
+        ["Long i (i_e / igh / y)", "line, five, striped, high, tiny", "'아'에서 '이'로 미끄러지듯 '아이': five '파이브', high '하이', striped '스트라입트'."],
+        ["Silent letters", "knelt, climbed, straight", "쓰지만 읽지 않는 글자가 있어요: knelt의 k ('넬트'), climbed의 b ('클라임드'), straight의 gh ('스트레이트')."]
+      ],
+      "expression": "Begin in a quiet, suspenseful storyteller voice as Priya freezes at the door, slow down and describe the strange tracks like a detective, make Priya's “Ollie, come quick!” urgent and excited, read the clue lines carefully and thoughtfully, sound sure when ruling out the cat, let “It's a raccoon!” burst out together, drop to a hushed whisper in the dark kitchen, describe the chubby shadow with growing excitement, make “The seed thief!” a giggly whisper, sound surprised on “empty again!”, and end with Priya's amused, admiring laugh on “one step ahead of us!”",
+      "practice": [
+        "Ollie, come quick! We have a mystery!",
+        "Each print had five long toes, like a tiny human hand.",
+        "It's a raccoon!",
+        "The seed thief!",
+        "That clever raccoon is always one step ahead of us!"
+      ],
+      "events": []
+    }
+  }
+}
