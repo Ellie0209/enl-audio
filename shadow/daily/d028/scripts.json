@@ -76,17 +76,17 @@
         [
           "Short u",
           "fun, run, sun, up, thud",
-          "입을 살짝 벌리고 짧게 '어': fun '펀', run '런'. '푼', '룬'처럼 '우'로 읽지 않아요."
+          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
         ],
         [
           "Short e",
           "Ben, gets, set, end, red",
-          "입을 옆으로 살짝 벌리고 짧게 '에': set '셋', red '레드'. '이'와 헷갈리지 않아요."
+          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
         ],
         [
-          "tr- blend",
-          "trips",
-          "t와 r을 붙여 한 번에 '츄립스'에 가깝게. '트-립스'처럼 '으'를 크게 넣지 않아요."
+          "Consonant sequences",
+          "trips (/tr/, [tʃɹ] 변이)",
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
         ]
       ],
       "expression": "Start with an excited, ready-to-go voice on “It is the fun run!”, cheer “Run, Ben, run!” like you are watching the race, make “Oops!” and “Thud!” short and surprised, let “Is he sad?” rise like a real question, answer “No!” strongly, read “He can do it!” with a proud, cheering voice, and end happily on “He gets a red pin!”",
@@ -178,19 +178,19 @@
       ],
       "sounds": [
         [
-          "Silent k (kn)",
+          "Silent k",
           "knit, knitted",
-          "kn에서 k는 소리 내지 않아요: knit '닛', knitted '니티드'. '크닛'으로 읽지 않아요."
+          "knit, knee 등 어두 kn에서 k는 묵음. knitted의 -ed는 /ɪd/이다. US·UK: /n/"
         ],
         [
-          "-ed three ways",
-          "started, knitted / picked, asked, wrapped, laughed / showed",
-          "t·d 뒤는 '이드' (started '스타-티드'), k·p·f 소리 뒤는 짧은 't' (picked '픽트', wrapped '랩트', laughed '래프트'), 그 밖에는 'd' (showed '쇼우드')."
+          "Regular past -ed",
+          "picked, asked, wrapped, laughed / showed / started, knitted",
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
         ],
         [
-          "ar sound",
+          "START vowel",
           "yarn, started, scarf",
-          "입을 크게 벌려 '아-'를 하고 혀를 뒤로 살짝 말아 r: yarn '야-른', scarf '스카-프'."
+          "US에서는 모음 뒤 r을 유지한다. UK 단독 단어는 r 없이 모음을 길게 한다. 모음 앞 연결 r은 가능하다. US: /ɑr/ / UK: /ɑː/"
         ]
       ],
       "expression": "Begin in a warm, cozy storyteller voice, read “She knitted after school. / She knitted after dinner.” with a steady, busy rhythm, stretch each “longer” a little more each time, let Grandma's “Is it done yet?” rise kindly and make Lily's “Not yet!” cheerful, count “once, twice, three times!” with growing surprise, sound amazed on “Buster the dog, too!”, and end with a big laugh on “It's a family scarf!”",
@@ -285,19 +285,19 @@
       ],
       "sounds": [
         [
-          "Voiced th",
-          "breathe, they, that, the",
-          "혀끝을 윗니와 아랫니 사이에 살짝 대고 목을 울리며: breathe '브리-ð', they 'ð에이'. 'ㄷ'이나 'ㅈ'으로 바꾸지 않아요. (breath는 바람만 내는 th)"
+          "th sounds",
+          "breathe, they, that, the (breath /θ/)",
+          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
         ],
         [
-          "Long o (o-e / ow)",
+          "Long o (GOAT)",
           "noses, closes, flows, blowhole",
-          "'오'에서 '우'로 미끄러지듯 '오우': nose '노우즈', flow '플로우'. 짧게 '오'만 하지 않아요."
+          "한 음절 안에서 모음이 이동한다. US와 UK의 시작 모음이 다르며 한글 오우를 강제하지 않는다. US: /oʊ/ / UK: /əʊ/"
         ],
         [
           "Short i",
           "fish, gills, slits, bits, mixed",
-          "짧고 가볍게 '이': fish '피쉬', gills '길즈'. 길게 '이-' 하면 다른 말처럼 들려요."
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
         ]
       ],
       "expression": "Read like a curious science guide: start clearly and simply, ask “How do they breathe?” with real wonder, slow down and explain the gills step by step with a small pause at each /, sound like you are sharing a secret on “That is why a fish opens and closes its mouth,” add a little surprise on “Not every water animal has gills,” and end with an inviting, excited voice on “watch its gills move!”",
@@ -403,19 +403,19 @@
       ],
       "sounds": [
         [
-          "Silent k (kn)",
+          "Silent k",
           "kneel, knee, knees",
-          "kn의 k는 소리 내지 않아요: kneel '니-을', knee '니-'. '크니'로 읽지 않아요."
+          "knit, knee 등 어두 kn에서 k는 묵음. knitted의 -ed는 /ɪd/이다. US·UK: /n/"
         ],
         [
-          "Consonant + le",
+          "Final syllabic l",
           "wobble, grumbled, chuckled, little",
-          "끝의 -le는 짧게 '을': wobble '와블', little '리를'. '와블레'처럼 '레'로 읽지 않아요."
+          "끝 -le는 약한 음절 하나를 이룬다. 혀끝을 치경에 대고 혀 뒤를 올린다. little은 US [ɾ] 변이도 가능; thistle의 t는 묵음. US·UK: /əl/ 또는 [l̩]"
         ],
         [
-          "gl- / sl- blends",
+          "Consonant sequences",
           "glide, gliding, gloved, slid, slide, slowly",
-          "g·s와 l을 붙여 한 번에: glide '글라이드', slide '슬라이드'. '그-라이드', '스-라이드'처럼 끊지 않아요."
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
         ]
       ],
       "expression": "Begin in a calm storyteller voice, speed up and sound surprised on “her feet slid in opposite directions,” make “bump” land with a thud, sound frustrated and low on “I'll never learn this,” give Grandpa a warm, chuckling voice, read “Step, step, wobble” slowly with a wobbly rhythm, build excitement through “Then something changed,” burst with joy on “She was gliding!”, shout “Grandpa, look!” happily, make Grandpa's last line playful, and end with a satisfied, happy voice on “She couldn't wait to come back.”",

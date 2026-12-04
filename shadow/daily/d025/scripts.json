@@ -70,19 +70,19 @@
       ],
       "sounds": [
         [
-          "Short o",
+          "Short o (LOT)",
           "box, rock, Mom",
-          "입을 크게 벌리고 짧게 '아': box '박스', rock '락'."
+          "US는 입을 벌리고 입술을 둥글게 하지 않는다. UK는 입술을 약간 둥글게 한다. dog, log, fog 등은 US /ɔ/도 허용되며 on도 지역차가 있다. US: /ɑ/ / UK: /ɒ/"
         ],
         [
           "Short e",
           "jet, net, den, bed",
-          "짧게 '에': jet '젯', net '넷'. '제트'처럼 끝에 '으'를 붙이지 않아요."
+          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
         ],
         [
           "Short u",
           "up, cub, bus",
-          "힘을 빼고 짧게 '어': up '업', cub '컵'."
+          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
         ]
       ],
       "expression": "Sound excited on “Pam and Gus hop in!”, make “Zoom!” and “Beep!” fun sound effects, whisper “Shh!” and ask “Is a cub in it?” with a rising voice, and end slow and sleepy on the last line.",
@@ -189,19 +189,19 @@
       ],
       "sounds": [
         [
-          "-ed as /id/",
+          "-ed /ɪd/",
           "started, sorted, pointed, lifted",
-          "t·d 소리 뒤에서만 '이드'가 한 박자 더 생겨요: started '스타r티드', lifted '리프티드'."
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
         ],
         [
-          "-ed as /t/",
+          "-ed /t/",
           "worked, asked, looked, checked, pressed",
-          "k·s·sh 소리 뒤 -ed는 짧은 't': asked '애스크트', checked '첵트'. '첵-키드'가 아니에요!"
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
         ],
         [
-          "-ed as /d/",
+          "-ed /d/",
           "cheered",
-          "'d'로 가볍게 붙여요: cheered '치어r드'. 한 박자로 읽어요."
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
         ]
       ],
       "expression": "Read the first lines in a calm, cozy voice, sound puzzled on “Where is the last piece?”, pause after each place the children search, let Jack's “Is that it?” rise with surprise, sound amazed on “stuck to the bottom!” and cheer loudly on “We did it!”",
@@ -304,19 +304,19 @@
       ],
       "sounds": [
         [
-          "v vs. b",
+          "v / b",
           "vines, very / berry, bogs, bounces",
-          "v는 윗니로 아랫입술을 살짝 물고 떨어요: vines, very. b는 두 입술을 붙였다 떼요: berry, bogs. 둘 다 'ㅂ'로 읽지 않아요."
+          "/v/는 윗니와 아랫입술 사이 마찰+성대 진동, /b/는 두 입술을 닫았다가 연다. 별도 모음을 넣지 않는다. US·UK: /v/ ~ /b/"
         ],
         [
-          "Blends cr / fl / bl",
-          "cranberries, flood, float, bright",
-          "자음을 모음 없이 붙여요: cranberries를 '크-랜'으로 끊지 말고 한 번에, float는 '플로웃'."
+          "Consonant sequences",
+          "cranberries, flood, float, bright (/br/, not /bl/)",
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군 bright의 어두는 /br/, /bl/이 아니다."
         ],
         [
-          "Long o",
+          "Long o (GOAT)",
           "grow, low, float",
-          "'오우'로 미끄러지듯: low '로우', float '플로웃'. '로'처럼 짧게 끊지 않아요."
+          "한 음절 안에서 모음이 이동한다. US와 UK의 시작 모음이 다르며 한글 오우를 강제하지 않는다. US: /oʊ/ / UK: /əʊ/"
         ]
       ],
       "expression": "Read like a friendly fact presenter, ask “Do cranberries grow on tall trees?” with a rising voice and answer “No!” firmly, read the harvest steps clearly with a small pause at each /, slow down and sound amazed on “a bright red carpet,” and end playfully on “watch it hop!”",
@@ -433,17 +433,17 @@
         [
           "th sounds",
           "together, thought, breath, that, their",
-          "혀끝을 이 사이에 살짝 물어요: thought와 breath는 바람 소리, together·that·their는 떨리는 소리예요."
+          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
         ],
         [
-          "r blends",
+          "r and r blends",
           "friends, Grace, grinned, breath, grown",
-          "자음과 r을 한 번에: friends를 '프-렌즈'로 끊지 말고, r은 혀를 입천장에 대지 않고 살짝 말아요."
+          "모음 앞 r은 두 기준 모두 발음한다. 혀를 말거나 혀 몸통을 들어 올리되 혀끝을 치경에 닿게 하지 않는다. 모음 뒤 r의 방언 차이는 별도 지도한다. US·UK: /r/ [ɹ]"
         ],
         [
-          "-ed endings",
-          "moved /d/, walked /t/, hopped /t/",
-          "moved '무브드', walked '웍트', hopped '합트'. 앞 소리에 따라 -ed 소리가 달라져요."
+          "Regular past -ed",
+          "walked, hopped / moved / —",
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
         ]
       ],
       "expression": "Begin in a warm storyteller voice, slow down and sound uneasy on “a tight knot in her stomach,” make Grace's “What if Ruby likes Priya better?” small and worried, give Dad a calm, gentle voice for the pizza lines, take a breath before a shy, rising “Can I play, too?”, make Ruby sound happy and welcoming, ask Priya's question with excitement, and end proudly on “their friendship had grown bigger.”",

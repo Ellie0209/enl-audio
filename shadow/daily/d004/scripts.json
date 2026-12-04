@@ -64,17 +64,17 @@
         [
           "Short e",
           "get, bed, red, egg, yes",
-          "입을 옆으로 살짝 벌리고 짧게 '에'. bed는 '벧'처럼 짧게 끝내요."
+          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
         ],
         [
-          "Word family -et",
-          "get, set, let's",
-          "끝소리가 같아요. 앞소리만 바꿔 리듬 있게 읽어요."
+          "Rhyme",
+          "get, set, let's [끝 /ts/]",
+          "강세 모음 이후 소리를 비교한다. get/set은 운율이 맞지만 let’s는 /ts/여서 정확한 운율 짝이 아니다. everyone 끝 음절과 fun은 소리가 맞지만 강세 구조는 다르다. US·UK: 강세 모음+끝소리 let’s /lɛts/는 get/set /ɛt/와 끝소리가 다르다."
         ],
         [
-          "Question ↗",
-          "Is it big? ↗",
-          "질문은 끝을 올리고, Yes!는 힘차게 내려요."
+          "Yes/no questions",
+          "Is it big?",
+          "중립적인 확인 질문에서는 상승이 흔하다. 확신·반문·놀람 등의 문맥에 따라 하강도 가능하다. US·UK: 억양·운율"
         ]
       ],
       "expression": "Start sleepy on “Get up,” ask the questions with a rising voice, and shout “Let's go!” as you run out the door.",
@@ -145,19 +145,19 @@
       ],
       "sounds": [
         [
-          "-ed as /t/",
+          "-ed /t/",
           "looked, asked, peeked",
-          "k, s 뒤 -ed는 짧은 t: looked '룩트'."
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
         ],
         [
-          "-ed as /d/",
+          "-ed /d/",
           "explained, pulled",
-          "n, l 뒤 -ed는 d 소리: pulled '풀드'."
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
         ],
         [
-          "-ed as /id/",
+          "-ed /ɪd/",
           "melted",
-          "t, d 뒤만 '이드'로 한 박자 더: MEL-ted."
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
         ]
       ],
       "expression": "Sound amazed at the sparkly grass, curious on “Is it snow?”, and wave goodbye cheerfully.",
@@ -230,17 +230,17 @@
         [
           "Sequence words",
           "First, Next, Then",
-          "또렷하게 말하고 쉼표에서 살짝 쉬어요."
+          "순서를 나타내는 표현을 또렷하게 말하고 의미 단위에서 짧게 쉰다. US·UK: 억양·운율"
         ],
         [
-          "Long ee",
-          "seed, see, feeder",
-          "입을 옆으로 당겨 길게 '이-'. spread의 ea는 짧은 '에'."
+          "Long e",
+          "seed, see, feeder / spread (/ɛ/)",
+          "혀를 높고 앞에 둔다. /ɪ/와 음질을 비교한다. spread 등 예외는 /ɛ/로 읽는다. US·UK: /iː/"
         ],
         [
           "List intonation",
-          "finches ↗, cardinal ↘",
-          "앞은 살짝 올리고, 마지막에서 내려요."
+          "finches, cardinal",
+          "나열 중간은 상승 또는 유지, 완료되는 마지막 항목은 하강이 흔하다. 모든 항목에 강제하지 않는다. US·UK: 억양·운율"
         ]
       ],
       "expression": "Read it like a friendly craft teacher: clear and step by step, then end with a real question to your listener.",
@@ -340,19 +340,19 @@
       ],
       "sounds": [
         [
-          "Character voices",
-          "“Nobody panic,” (trying to stay calm), “Follow that trail!” (excited), “Peanut ate your snack!” (joking)",
-          "해설은 탐정 이야기처럼 긴장감 있게, 선생님은 침착한 척하지만 살짝 떨리게, 딜런은 장난스럽게 읽어요."
+          "Character voice",
+          "Nobody panic / Follow that trail! / Peanut ate your snack!",
+          "화자의 감정과 상황에 맞게 피치, 속도, 강도를 조절한다. 표준 억양은 한 가지로 고정하지 않는다. US·UK: 억양·운율"
         ],
         [
-          "Dramatic pause (—)",
+          "Dramatic pause",
           "wide open— and Peanut was gone!",
-          "줄표(—) 앞에서 잠깐 멈췄다가 다음 말을 놀란 목소리로 말하면 이야기에 긴장감이 생겨요."
+          "줄표 앞뒤는 의미에 맞춰 잠깐 멈출 수 있다. 지나친 정지로 문장 흐름을 깨지 않는다. US·UK: 억양·운율"
         ],
         [
-          "shr / cr blends",
+          "Consonant sequences",
           "shredded, crumbs, crack, cracker",
-          "sh·c와 r 사이에 '으'를 넣지 마요. '슈레디드'가 아니라 shr을 한 번에 붙여 빠르게 이어요."
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
         ]
       ],
       "expression": "Begin with a shocked gasp, build quiet suspense as the class tiptoes after the crumbs, whisper when the drawer opens, then let the laugh and Dylan's joke burst out.",

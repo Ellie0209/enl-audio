@@ -88,17 +88,17 @@
         [
           "Short a",
           "pack, bag, cap, map, cat, van",
-          "입을 옆으로 크게 벌리고 '애': bag '배그', cat '캣'. '백', '켓'처럼 좁게 말하지 않아요."
+          "턱을 내리고 혀를 앞쪽에 둔다. 한국어 애와 동일하지 않다. past, fast, laugh 등은 영국 남부 /ɑː/ 변이를 구별한다. US·UK: /æ/"
         ],
         [
-          "Short o",
+          "Short o (LOT)",
           "top, hop",
-          "입을 동그랗게 크게 벌리고 짧게 '아': top '탑', hop '합'."
+          "US는 입을 벌리고 입술을 둥글게 하지 않는다. UK는 입술을 약간 둥글게 한다. dog, log, fog 등은 US /ɔ/도 허용되며 on도 지역차가 있다. US: /ɑ/ / UK: /ɒ/"
         ],
         [
           "Short i",
           "zip, big, in",
-          "입에 힘을 빼고 짧게 '이': zip '집', big '빅'. '지-입'처럼 늘이지 않아요."
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
         ]
       ],
       "expression": "Start excited on “We go to Gran's today.”, say each “Put in a …” line like a busy helper, sound surprised on “Look! The cat is in the bag!”, make “No, cat, no!” firm but funny, say “Zip, zip, zip!” quick and snappy, and shout “Gran, here we come!” happily.",
@@ -201,19 +201,19 @@
       ],
       "sounds": [
         [
-          "-ed as /t/",
+          "-ed /t/",
           "walked, chased, jumped, dropped, laughed",
-          "k, s, p, f 소리 뒤의 -ed는 짧은 t: walked '웍트', jumped '점프트'. '워크드'처럼 '드'를 붙이지 않아요."
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
         ],
         [
-          "-ed as /d/",
+          "-ed /d/",
           "grabbed, pulled, rolled, yelled, wagged",
-          "b, l, g 같은 울리는 소리 뒤는 약한 d: rolled '롤드', wagged '왜그드'."
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
         ],
         [
-          "-ed as /id/",
+          "-ed /ɪd/",
           "trotted, patted",
-          "t 뒤의 -ed는 '이드'를 붙여요: patted '패티드', trotted '트라티드'."
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
         ]
       ],
       "expression": "Begin calm and cheerful on the walk, make “Whoosh!” big and windy, read the chase fast and breathless, shout “Stop, hat! Stop!” like Jake, sound amazed when the little dog catches the hat, let Grandpa laugh warmly, make his joke “Do you want a hat, too?” go up playfully, and end softly and sweetly.",
@@ -328,18 +328,18 @@
       "sounds": [
         [
           "Word stress",
-          "COL-o-nies, THOU-sands, TUN-nels, out-SIDE, with-OUT",
-          "colonies는 첫 음절 'COL'에 힘 (칼러니즈), outside와 without은 뒤 음절 'SIDE', 'OUT'에 힘! 나머지는 작고 짧게."
+          "COLonies, THOUsands, TUNnels, outSIDE, withOUT",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
         ],
         [
-          "qu = /kw/",
+          "qu",
           "queen",
-          "qu는 'ㅋ+우' 소리: queen '크윈'. '퀸'보다 입술을 동그랗게 모았다가 '윈'으로 열어요."
+          "queen /kwiːn/. /k/ 다음에 입술을 둥글게 하여 /w/로 바로 이동하며 별도 /u/를 넣지 않는다. US·UK: /kw/"
         ],
         [
-          "Same letters, different sounds",
-          "heavy (ea = 에), weight (eigh = 에이)",
-          "heavy의 ea는 짧은 '에' (헤비), weight의 eigh는 '에이' (웨잇). gh는 소리가 나지 않아요."
+          "Vowel spelling contrasts",
+          "heavy (/ɛ/), weight (/eɪ/, eigh)",
+          "heavy와 leather는 /ɛ/, dreaming과 team은 /iː/, weight의 eigh는 /eɪ/. 예시에 해당하는 철자만 분류한다. US·UK: /ɛ/, /iː/, /eɪ/"
         ]
       ],
       "expression": "Read like a friendly nature guide: sound amazed on “huge groups called colonies”, say the queen's job clearly, list the workers' jobs with a short pause at each comma, ask “But how do ants find their way home?” as a curious question that falls at the end, make “many times its own weight!” sound surprising, slow down for “Ants talk without words.”, and end with a proud, cheerful last line.",
@@ -445,18 +445,18 @@
       "sounds": [
         [
           "Word stress",
-          "an-NOUNCED, e-LEC-tion, ad-VICE, in-VITE, NOTE-book",
-          "election은 'LEC', advice는 'VICE', invite는 'VITE'에 힘! notebook은 앞 'NOTE'에 힘을 줘요. 나머지는 작고 약하게."
+          "anNOUNCED, eLECtion, adVICE, inVITE, NOTEbook",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
         ],
         [
-          "Linking",
-          "front of, felt a, took a, heard from",
-          "자음+모음은 이어서 한 단어처럼: front of '프런터브', took a '투커'."
+          "Connected speech",
+          "front of, felt a, took a, heard from (마지막은 자음+자음)",
+          "단어 끝 자음과 다음 모음을 자연스럽게 연결하되 음소를 임의로 바꾸거나 한글 음절을 강제하지 않는다. /w,j/ 시작은 모음 시작이 아니다. US flap과 UK linking r은 선택적 모델로 구분한다. US·UK: 음소 경계 연결"
         ],
         [
           "th sounds",
           "that, then, thing, three, breath",
-          "혀끝을 이 사이로 살짝 내밀어요. that·then은 울리는 소리, thing·three·breath는 바람만 나는 소리 ('쓰'·'드'가 아니에요)."
+          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
         ]
       ],
       "expression": "Tell it like a story about courage: sound nervous on Hana's pounding heart, give Min a calm, kind voice, say “felt lonely” gently, say “a Buddy Bench!” with a bright smile, pause on “quiet for a moment” before “Then everyone clapped!”, and finish with a wise, confident last line.",

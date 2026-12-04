@@ -63,17 +63,17 @@
         [
           "Short i",
           "sit, big, pink, tip, grin, fix",
-          "입을 살짝만 벌리고 짧게 '이'. 길게 '이-' 하고 늘이지 마요."
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
         ],
         [
-          "Ending -nk / -x",
-          "pink, fix",
-          "pink는 끝의 k를 짧게 끊고, fix는 '픽스'처럼 ks를 붙여 한 번에."
+          "Consonant sequences",
+          "pink, fix (/ŋk/, /ks/)",
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
         ],
         [
-          "Question ↗",
-          "Will it tip? ↗",
-          "질문은 끝을 올리고, Bam!은 크게 내려요."
+          "Yes/no questions",
+          "Will it tip?",
+          "중립적인 확인 질문에서는 상승이 흔하다. 확신·반문·놀람 등의 문맥에 따라 하강도 가능하다. US·UK: 억양·운율"
         ]
       ],
       "expression": "Stack the blocks slowly, get excited on “Up, up, up,” hold your breath on “Will it tip?”, shout “Bam!”, then finish with a happy grin.",
@@ -144,19 +144,19 @@
       ],
       "sounds": [
         [
-          "-ed as /d/",
+          "-ed /d/",
           "buzzed, waved, smiled",
-          "z, v, l 뒤 -ed는 d 소리: waved '웨이브드'처럼 짧게."
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
         ],
         [
-          "-ed as /t/",
+          "-ed /t/",
           "picked, laughed, clapped",
-          "k, f, p 뒤 -ed는 짧은 t: laughed '래프트'."
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
         ],
         [
-          "-ed as /id/",
+          "-ed /ɪd/",
           "shouted, painted",
-          "t 뒤 -ed만 '이드'로 한 박자 더: PAINT-ed."
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
         ]
       ],
       "expression": "Sound surprised when the tablet buzzes, proud when Mina shows her drawing, and soft and warm on “I miss you.”",
@@ -228,18 +228,18 @@
       "sounds": [
         [
           "Letter voice",
-          "Dear …, / Your friend,",
-          "말하듯 따뜻하게. 인사 뒤에서 잠깐 쉬어요."
+          "Dear … / Your friend",
+          "인사와 마무리 표현을 따뜻하게 읽고 경계에서 자연스럽게 쉰다. US·UK: 억양·운율"
         ],
         [
-          "R sound",
+          "r and r blends",
           "bright, red, rainy",
-          "입술을 동그랗게, 혀는 어디에도 닿지 않게."
+          "모음 앞 r은 두 기준 모두 발음한다. 혀를 말거나 혀 몸통을 들어 올리되 혀끝을 치경에 닿게 하지 않는다. 모음 뒤 r의 방언 차이는 별도 지도한다. US·UK: /r/ [ɹ]"
         ],
         [
-          "Linking",
+          "Connected speech",
           "picked it up",
-          "이어 읽어요: '픽티럽'."
+          "단어 끝 자음과 다음 모음을 자연스럽게 연결하되 음소를 임의로 바꾸거나 한글 음절을 강제하지 않는다. /w,j/ 시작은 모음 시작이 아니다. US flap과 UK linking r은 선택적 모델로 구분한다. US·UK: 음소 경계 연결"
         ]
       ],
       "expression": "Talk to Mr. Lopez warmly and politely, sound worried in the lunch-box part, and proud on “superhero.”",
@@ -334,19 +334,19 @@
       ],
       "sounds": [
         [
-          "Hook question ↗",
-          "Have you ever heard loud honking high in the autumn sky? ↗",
-          "첫 문장은 듣는 사람에게 진짜 묻듯이 끝을 올려 호기심을 끌어요."
+          "Yes/no questions",
+          "Have you ever heard loud honking high in the autumn sky?",
+          "중립적인 확인 질문에서는 상승이 흔하다. 확신·반문·놀람 등의 문맥에 따라 하강도 가능하다. US·UK: 억양·운율"
         ],
         [
           "Word stress",
-          "MI-grate, JOUR-ney, EN-er-gy, GOS-lings",
-          "긴 단어는 첫 음절을 크고 길게, 나머지는 약하고 짧게 읽어요."
+          "MIgrate, JOURney, ENergy, GOSlings",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
         ],
         [
-          "Cause and effect",
+          "Contrast and focus",
           "By flying in a V, each goose gets a boost",
-          "이유를 설명하는 문장은 천천히, 핵심어(boost, less energy)를 또렷하게 말해요."
+          "대조되는 정보에 피치 변화, 길이, 명료도를 더한다. 큰 소리만 요구하지 않는다. US·UK: 억양·운율"
         ]
       ],
       "expression": "Read it like a nature-show host: open with a curious question, explain the science clearly and calmly, and finish with an excited challenge to look up.",

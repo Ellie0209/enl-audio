@@ -72,17 +72,17 @@
         [
           "Short i",
           "pick, pig, digs, lick, grins",
-          "짧고 가볍게 '이': pick '픽', pig '피그'. '피-익'처럼 길게 늘이지 않아요."
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
         ],
         [
           "Short e",
           "Meg, pet, hen, pecks",
-          "입을 살짝 벌리고 짧게 '에': pet '펫', hen '헨'."
+          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
         ],
         [
-          "Final ck = /k/",
+          "ck spelling",
           "pick, pecks, lick",
-          "ck는 'k' 소리 하나예요: pick '픽', lick '릭'. 끝에 '으'를 붙이지 않아요."
+          "ck는 하나의 /k/ 소리. pecks는 /ks/로 끝난다. 뒤에 모음을 덧붙이지 않는다. US·UK: /k/"
         ]
       ],
       "expression": "Ask each “Will Meg pick the …?” with a rising, curious voice, read the animal actions with a steady beat, shake your head on “Not that one,” sound surprised when the pup hops up, and end with a big happy “Yes! This one!”",
@@ -170,19 +170,19 @@
       ],
       "sounds": [
         [
-          "-ed as /id/",
+          "-ed /ɪd/",
           "landed, shouted, melted",
-          "t·d 소리 뒤에서만 '이드'가 한 박자 더 생겨요: landed '랜디드', melted '멜티드'."
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
         ],
         [
-          "-ed as /t/",
+          "-ed /t/",
           "looked, asked, rushed, laughed",
-          "k·s·sh·f 소리 뒤 -ed는 짧은 't': looked '룩트', rushed '러쉬트', laughed '래프트'."
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
         ],
         [
-          "-ed as /d/",
+          "-ed /d/",
           "pulled, smiled",
-          "가볍게 'd'만 붙여요: pulled '풀드', smiled '스마일드'. 한 박자로 읽어요."
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
         ]
       ],
       "expression": "Sound excited on “It was snowing!”, slow down and look closely on “Lily looked closely,” shout “It has six points!” with wonder, let Lily's question to Dad rise, give Dad a calm, gentle voice, sound a little disappointed on “had melted,” and end with a cheerful laugh.",
@@ -272,19 +272,19 @@
       ],
       "sounds": [
         [
-          "Voiced th",
+          "th sounds",
           "smooth, the, this, That",
-          "혀끝을 윗니와 아랫니 사이에 살짝 내밀고 목을 울려요: smooth '스무ð', this. 'ㄷ'나 'ㅈ'로 바꾸지 않아요."
+          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
         ],
         [
-          "Long e (ee / ea)",
-          "creek, week, keep, near",
-          "입꼬리를 옆으로 당기고 길게 '이-': creek '크리-크', week '위-크'. 짧은 i (sitting, hid)와 구분해요."
+          "FLEECE vs NEAR",
+          "creek, week, keep / near",
+          "creek, week, keep, squeak, feet, seat, beat는 /iː/. near, cheered는 NEAR 계열이며 UK 단독 단어는 r 없음. 영국 현대 발음에 /ɪː/도 가능. US: /iː/ ~ /ɪr/ / UK: /iː/ ~ /ɪə/ near US /nɪr/, UK /nɪə/는 FLEECE 예시가 아니다."
         ],
         [
           "Final -ing",
           "smiling, sitting, holding",
-          "-ing의 ng는 입을 다물지 않고 코로 울려요: smiling '스마일링'. '스마일링그'처럼 끝에 '그'를 붙이지 않아요."
+          "혀 뒤를 연구개에 대고 코로 소리를 낸다. 별도 /ɡ/를 붙이지 않는다. 격식 있는 낭독에서는 /ŋ/을 목표로 한다. US·UK: /ɪŋ/"
         ]
       ],
       "expression": "Begin in a warm, quiet storyteller voice, read “You are awesome!” brightly as the message, sound curious and a little impatient on “Ava wondered all week,” soften your voice for the older man sitting alone, give him a slow, grateful voice for “It made my whole day,” whisper a little on “she kept her secret,” and end happily on “Keep smiling!”",
@@ -387,19 +387,19 @@
       ],
       "sounds": [
         [
-          "Schwa in long words",
+          "Unstressed vowels",
           "butterflies, energy, generations, compass",
-          "강세 없는 모음은 힘을 빼고 짧은 '어'로: EN-er-gy, COM-pass, gen-er-A-tions처럼 대문자 음절만 세게 읽어요."
+          "약한 모음이 모두 /ə/가 되는 것은 아니다. community·generations 등의 강세를 먼저 찾고 약모음은 단어별로 확인한다. US: /ə/, /ɚ/, /ɪ/, /i/ / UK: /ə/, /ɪ/, /i/"
         ],
         [
-          "Final clusters",
-          "insect, nectar, forests, cluster",
-          "자음 사이에 '으'를 넣지 않아요: insect '인섹트'(한 번에), forests '포리스츠', cluster '클러스터r'."
+          "Consonant sequences",
+          "insect, nectar, forests, cluster (cluster는 /kl/, /st/, 끝 /ɚ/·/ə/)",
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
         ],
         [
           "Long i",
           "fly, ride, find, high, rising",
-          "'아이'로 미끄러지듯: fly '플라이', find '파인드'. 짧은 i (sip, milkweed)와 구분해요."
+          "한 음절 안에서 열린 모음에서 높은 앞모음 방향으로 이동한다. 철자와 발음을 구분한다. US·UK: /aɪ/"
         ]
       ],
       "expression": "Read like an excited nature-show host: sound amazed on “nearly three thousand miles!”, ask “How can an insect … fly that far?” as a real question, explain the gliding and compass lines clearly with a small pause at each /, slow down and picture the scene on “the trees look orange!”, lean in on “Here is the most surprising part,” and end in a hushed, wondering voice on “Nobody knows exactly how they do it!”",

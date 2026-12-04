@@ -63,17 +63,17 @@
         [
           "Short a",
           "mad, sad, glad, can",
-          "입을 옆으로 크게 벌리고 '애'에 가깝게 짧게: mad '매드', glad '글래드'."
+          "턱을 내리고 혀를 앞쪽에 둔다. 한국어 애와 동일하지 않다. past, fast, laugh 등은 영국 남부 /ɑː/ 변이를 구별한다. US·UK: /æ/"
         ],
         [
           "Short u",
           "hug, run, jump",
-          "u는 힘을 빼고 짧게 '어': hug는 '허그', jump는 '점프'예요."
+          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
         ],
         [
-          "Ending blends",
+          "Consonant sequences",
           "stomp, jump, rest",
-          "끝 자음 두 개를 모두 살짝: sto-m-p. '으'를 붙이지 않아요."
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
         ]
       ],
       "expression": "Make a grumpy face and stomp on the first line, use a small, slow voice for “I am sad,” sound soft and calm for the hug, then sound bright and bouncy on “Now I am glad!” and say the last line kindly, like a friend.",
@@ -148,19 +148,19 @@
       ],
       "sounds": [
         [
-          "-ed as /t/",
+          "-ed /t/",
           "walked, dropped, peeked",
-          "k, p 뒤의 -ed는 짧은 t: walked '웍트'."
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
         ],
         [
-          "-ed as /d/",
+          "-ed /d/",
           "climbed, trimmed, combed, turned, grinned",
-          "m, n 뒤의 -ed는 짧은 d: combed '코움드' (b는 묵음)."
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
         ],
         [
-          "Yes/No question ↗",
-          "“Is that me?” ↗",
-          "끝을 올려요. me를 높고 길게, 놀란 목소리로."
+          "Yes/no questions",
+          "Is that me?",
+          "중립적인 확인 질문에서는 상승이 흔하다. 확신·반문·놀람 등의 문맥에 따라 하강도 가능하다. US·UK: 억양·운율"
         ]
       ],
       "expression": "Sound calm for Dad's walk, small and nervous on “Not too short, please,” snappy on “Snip, snip!”, slow and careful as Sam peeks, then surprised on “Is that me?” and proud and happy on “I look cool!”",
@@ -241,19 +241,19 @@
       ],
       "sounds": [
         [
-          "Silent c",
           "muscles",
-          "muscles의 c는 소리 내지 않아요: '머슬즈'. '머스클즈'가 아니에요."
+          "muscles",
+          "c는 묵음이며 끝 /z/를 유지한다. /s/ 뒤 약한 l 음절을 만든다. US·UK: /ˈmʌsəlz/"
         ],
         [
-          "Compound stress",
-          "GOOSE-bumps, MOVE-ment, TEM-per-a-ture",
-          "합성어·긴 단어는 앞 음절 하나에 힘을 주고, 나머지는 가볍게."
+          "Word stress",
+          "GOOSEbumps, MOVEment, TEMperature",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
         ],
         [
-          "Linking",
+          "Connected speech",
           "stand up, again and again",
-          "자음 끝 + 모음 시작은 이어서: stand up → '스탠덥', again and again → '어게인앤더게인'."
+          "단어 끝 자음과 다음 모음을 자연스럽게 연결하되 음소를 임의로 바꾸거나 한글 음절을 강제하지 않는다. /w,j/ 시작은 모음 시작이 아니다. US flap과 UK linking r은 선택적 모델로 구분한다. US·UK: 음소 경계 연결"
         ]
       ],
       "expression": "Read it like a friendly science teacher: shiver a little on the first line, sound curious on “But why does it happen?”, excited on “keep you warm!”, clear and steady when you explain the brain and muscles, and cheerful on the last line.",
@@ -356,18 +356,18 @@
       "sounds": [
         [
           "List intonation",
-          "she stopped ↗, turned ↗, and lost a second ↘",
-          "여러 개를 나열할 때는 앞의 것은 살짝 올리고, 마지막 것만 내려요."
+          "she stopped, turned, and lost a second",
+          "나열 중간은 상승 또는 유지, 완료되는 마지막 항목은 하강이 흔하다. 모든 항목에 강제하지 않는다. US·UK: 억양·운율"
         ],
         [
-          "-ed endings",
-          "stopped /t/, kicked /t/, laughed /t/, wobbled /d/, cheered /d/, patted /id/",
-          "p, k, f 소리 뒤의 -ed는 t로 짧게: laughed '래프트'. t 뒤는 '이드': patted '패티드'."
+          "Regular past -ed",
+          "stopped, kicked, laughed / wobbled, cheered / patted",
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
         ],
         [
-          "Repetition & stress",
-          "She didn't STOP. | She didn't TURN. | She just KICKED.",
-          "같은 모양이 반복될 때는 바뀌는 단어에 힘을 줘서, 점점 강하게 읽어요."
+          "Contrast and focus",
+          "She didn't STOP. She didn't TURN. She just KICKED.",
+          "대조되는 정보에 피치 변화, 길이, 명료도를 더한다. 큰 소리만 요구하지 않는다. US·UK: 억양·운율"
         ]
       ],
       "expression": "Read it like a sports announcer telling a true story: matter-of-fact about Mina's problem, warm and a little funny for Coach Dana, slow and stubborn through the practice weeks, then faster and more excited in the last minute, a big burst on “into the corner of the net!”, and a quiet, proud whisper at the end.",

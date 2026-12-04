@@ -15,28 +15,92 @@
         "Is *Ted* *sad*? ↗ | *No*! *Ted* is *glad*. ↘",
         "*Ted* *hops* in *bed*. | *Good* *night*, *Ted*! ↘"
       ],
-      "targets": ["bed", "cup", "sip", "red", "top", "pup", "sad", "glad", "hops"],
+      "targets": [
+        "bed",
+        "cup",
+        "sip",
+        "red",
+        "top",
+        "pup",
+        "sad",
+        "glad",
+        "hops"
+      ],
       "vocab": [
-        ["sun", "해"],
-        ["bed", "침대"],
-        ["cup", "컵"],
-        ["sip", "홀짝 마시다"],
-        ["red", "빨간"],
-        ["top", "윗옷 (잠옷 윗도리)"],
-        ["pup", "강아지"],
-        ["hug", "꼭 안아 주다"],
-        ["sad", "슬픈"],
-        ["glad", "기쁜"],
-        ["hop", "깡충 뛰다"],
-        ["Good night", "잘 자"]
+        [
+          "sun",
+          "해"
+        ],
+        [
+          "bed",
+          "침대"
+        ],
+        [
+          "cup",
+          "컵"
+        ],
+        [
+          "sip",
+          "홀짝 마시다"
+        ],
+        [
+          "red",
+          "빨간"
+        ],
+        [
+          "top",
+          "윗옷 (잠옷 윗도리)"
+        ],
+        [
+          "pup",
+          "강아지"
+        ],
+        [
+          "hug",
+          "꼭 안아 주다"
+        ],
+        [
+          "sad",
+          "슬픈"
+        ],
+        [
+          "glad",
+          "기쁜"
+        ],
+        [
+          "hop",
+          "깡충 뛰다"
+        ],
+        [
+          "Good night",
+          "잘 자"
+        ]
       ],
       "sounds": [
-        ["Short e", "bed, Ted, red, gets", "입을 반쯤 벌리고 짧게 '에': bed '베드', red '레드'. '베-이드'처럼 늘이지 않아요."],
-        ["Short u", "sun, cup, pup, hugs", "입에 힘을 빼고 짧게 '어': cup '컵', pup '펍'."],
-        ["Short a", "sad, glad, Dad", "입을 옆으로 크게 벌리고 '애': sad '쌔드', glad '글래드'. '새드'보다 입을 더 벌려요."]
+        [
+          "Short e",
+          "bed, Ted, red, gets",
+          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
+        ],
+        [
+          "Short u",
+          "sun, cup, pup, hugs",
+          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+        ],
+        [
+          "Short a",
+          "sad, glad, Dad",
+          "턱을 내리고 혀를 앞쪽에 둔다. 한국어 애와 동일하지 않다. past, fast, laugh 등은 영국 남부 /ɑː/ 변이를 구별한다. US·UK: /æ/"
+        ]
       ],
       "expression": "Start calm and a little sleepy on “The sun is down.”, make “Sip, sip, sip!” soft and quick, sound proud showing the red top with a pup, say the hugs warmly, let “Is Ted sad?” go up, answer “No! Ted is glad.” brightly, and say “Good night, Ted!” softly like a lullaby.",
-      "practice": ["bed", "cup", "red top", "glad", "Good night"],
+      "practice": [
+        "bed",
+        "cup",
+        "red top",
+        "glad",
+        "Good night"
+      ],
       "events": []
     },
     "2": {
@@ -54,30 +118,100 @@
         "“*Nana*, | your *glasses* are on *top* of your *hair*!”",
         "Nana *laughed* and *laughed*. | Then she *read* Lily *two* *stories*! ↘"
       ],
-      "targets": ["wanted", "looked", "checked", "searched", "sighed", "peeked", "pointed", "laughed", "glasses"],
+      "targets": [
+        "wanted",
+        "looked",
+        "checked",
+        "searched",
+        "sighed",
+        "peeked",
+        "pointed",
+        "laughed",
+        "glasses"
+      ],
       "vocab": [
-        ["Nana", "할머니 (친근한 말)"],
-        ["glasses", "안경"],
-        ["couldn't find", "찾을 수 없었다"],
-        ["under", "~ 아래에"],
-        ["couch", "소파"],
-        ["behind", "~ 뒤에"],
-        ["pillow", "쿠션, 베개"],
-        ["searched", "샅샅이 찾았다"],
-        ["sighed", "한숨을 쉬었다"],
-        ["purse", "핸드백, 지갑"],
-        ["peeked", "살짝 들여다봤다"],
-        ["giggled", "킥킥 웃었다"],
-        ["pointed at", "~을 가리켰다"],
-        ["on top of", "~ 위에"]
+        [
+          "Nana",
+          "할머니 (친근한 말)"
+        ],
+        [
+          "glasses",
+          "안경"
+        ],
+        [
+          "couldn't find",
+          "찾을 수 없었다"
+        ],
+        [
+          "under",
+          "~ 아래에"
+        ],
+        [
+          "couch",
+          "소파"
+        ],
+        [
+          "behind",
+          "~ 뒤에"
+        ],
+        [
+          "pillow",
+          "쿠션, 베개"
+        ],
+        [
+          "searched",
+          "샅샅이 찾았다"
+        ],
+        [
+          "sighed",
+          "한숨을 쉬었다"
+        ],
+        [
+          "purse",
+          "핸드백, 지갑"
+        ],
+        [
+          "peeked",
+          "살짝 들여다봤다"
+        ],
+        [
+          "giggled",
+          "킥킥 웃었다"
+        ],
+        [
+          "pointed at",
+          "~을 가리켰다"
+        ],
+        [
+          "on top of",
+          "~ 위에"
+        ]
       ],
       "sounds": [
-        ["-ed as /t/", "looked, checked, searched, peeked, asked, laughed", "k, ch, f 같은 소리 뒤의 -ed는 짧은 t: looked '룩트', laughed '래프트'."],
-        ["-ed as /d/", "sighed, giggled", "모음이나 l 소리 뒤는 약한 d: sighed '싸이드', giggled '기글드'."],
-        ["-ed as /id/", "wanted, pointed", "t 뒤의 -ed는 '이드'를 붙여요: wanted '원티드', pointed '포인티드'."]
+        [
+          "-ed /t/",
+          "looked, checked, searched, peeked, asked, laughed",
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+        ],
+        [
+          "-ed /d/",
+          "sighed, giggled",
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+        ],
+        [
+          "-ed /ɪd/",
+          "wanted, pointed",
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+        ]
       ],
       "expression": "Begin cozy and gentle, sound worried on “But she couldn't find her glasses!”, read the searching lines like a busy detective, sigh tiredly on “Not here!”, let Lily's question go up, make the giggle line playful and sneaky, sound surprised and funny on “your glasses are on top of your hair!”, and end with a big happy laugh.",
-      "practice": ["couldn't find her glasses", "looked under the couch", "“Not here!” she sighed.", "on top of your hair", "laughed and laughed"],
+      "practice": [
+        "couldn't find her glasses",
+        "looked under the couch",
+        "“Not here!” she sighed.",
+        "on top of your hair",
+        "laughed and laughed"
+      ],
       "events": []
     },
     "3": {
@@ -99,32 +233,108 @@
         "*Then* we *baked* a *brand-new* *batch*, | and *this* *time* they were *delicious*! ↘",
         "*Now* I *always* *read* the *label* | *before* I *start*. ↘"
       ],
-      "targets": ["measured", "flour", "amazing", "salty", "exactly", "instead", "sugar", "labels", "delicious"],
+      "targets": [
+        "measured",
+        "flour",
+        "amazing",
+        "salty",
+        "exactly",
+        "instead",
+        "sugar",
+        "labels",
+        "delicious"
+      ],
       "vocab": [
-        ["bake sale", "빵·과자 판매 행사 (바자회)"],
-        ["raise money", "돈을 모으다"],
-        ["measure", "(양을) 재다"],
-        ["flour", "밀가루"],
-        ["crack", "(달걀을) 깨다"],
-        ["stir", "휘젓다"],
-        ["amazing", "굉장한, 놀라운"],
-        ["bite", "한 입"],
-        ["salty", "짠"],
-        ["jar", "병, 통"],
-        ["counter", "조리대"],
-        ["exactly the same", "똑같은"],
-        ["instead of", "~ 대신에"],
-        ["label", "이름표, 라벨"],
-        ["batch", "(한 번에 굽는) 한 판"],
-        ["delicious", "아주 맛있는"]
+        [
+          "bake sale",
+          "빵·과자 판매 행사 (바자회)"
+        ],
+        [
+          "raise money",
+          "돈을 모으다"
+        ],
+        [
+          "measure",
+          "(양을) 재다"
+        ],
+        [
+          "flour",
+          "밀가루"
+        ],
+        [
+          "crack",
+          "(달걀을) 깨다"
+        ],
+        [
+          "stir",
+          "휘젓다"
+        ],
+        [
+          "amazing",
+          "굉장한, 놀라운"
+        ],
+        [
+          "bite",
+          "한 입"
+        ],
+        [
+          "salty",
+          "짠"
+        ],
+        [
+          "jar",
+          "병, 통"
+        ],
+        [
+          "counter",
+          "조리대"
+        ],
+        [
+          "exactly the same",
+          "똑같은"
+        ],
+        [
+          "instead of",
+          "~ 대신에"
+        ],
+        [
+          "label",
+          "이름표, 라벨"
+        ],
+        [
+          "batch",
+          "(한 번에 굽는) 한 판"
+        ],
+        [
+          "delicious",
+          "아주 맛있는"
+        ]
       ],
       "sounds": [
-        ["Word stress", "a-MAZ-ing, ex-ACT-ly, in-STEAD, de-LI-cious, MEA-sured", "amazing은 'MAZ', exactly는 'ACT', instead는 'STEAD', delicious는 'LI'에 힘! 나머지 음절은 작고 짧게."],
-        ["Same sound, different word", "flour = flower", "flour(밀가루)와 flower(꽃)는 소리가 똑같아요: '플라워r'. 뜻은 문장으로 알아요."],
-        ["sh sound in sugar", "sugar, delicious", "sugar는 '슈거r'로 'sh' 소리가 나요 ('수가' X). delicious의 'ci'도 'sh': '딜리셔스'."]
+        [
+          "Word stress",
+          "aMAZing, exACTly, inSTEAD, deLIcious, MEAsured",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+        ],
+        [
+          "flour = flower",
+          "flour, flower",
+          "두 단어는 동음이다. US 끝 r색 모음, UK 단독 발음에는 r 없음. 음절 압축 변이도 허용한다. US: /ˈflaʊɚ/ / UK: /ˈflaʊə/"
+        ],
+        [
+          "sh sound",
+          "sugar, delicious",
+          "혀 앞부분을 입천장 가까이 두고 바람을 낸다. /s/와 구별한다. sh 또는 parachute의 ch, sugar의 s, delicious의 ci가 이 소리를 낸다. US·UK: /ʃ/"
+        ]
       ],
       "expression": "Tell it like a funny true story: sound proud and busy while you bake, make “smelled amazing” sound delicious, slow down for Sam's funny face, say “Yuck! These are salty!” loudly with a scrunched-up voice, let “Which jar did you use?” go up, sound shocked and a little sad on “salt instead of sugar”, brighten up when Sam helps, and finish with a wise, confident last line.",
-      "practice": ["to raise money for new library books", "We measured the flour", "They looked exactly the same!", "salt instead of sugar", "a brand-new batch"],
+      "practice": [
+        "to raise money for new library books",
+        "We measured the flour",
+        "They looked exactly the same!",
+        "salt instead of sugar",
+        "a brand-new batch"
+      ],
       "events": []
     },
     "4": {
@@ -149,34 +359,116 @@
         "*Animals* use their *light* | to *talk*, | to *hunt*, | and to *stay* *safe*. ↘",
         "*Next* *time* you *see* a firefly, | *remember*: | you are *watching* one of *nature's* *brightest* *tricks*! ↘"
       ],
-      "targets": ["fireflies", "bioluminescence", "chemicals", "pattern", "sunlight", "anglerfish", "startle", "glowworms", "ceiling"],
+      "targets": [
+        "fireflies",
+        "bioluminescence",
+        "chemicals",
+        "pattern",
+        "sunlight",
+        "anglerfish",
+        "startle",
+        "glowworms",
+        "ceiling"
+      ],
       "vocab": [
-        ["blink", "깜박이다"],
-        ["firefly", "반딧불이"],
-        ["glow", "은은한 빛; 빛나다"],
-        ["bioluminescence", "생물 발광 (생물이 스스로 내는 빛)"],
-        ["chemical", "화학 물질"],
-        ["light bulb", "전구"],
-        ["pattern", "규칙적인 무늬, 패턴"],
-        ["secret code", "비밀 암호"],
-        ["anglerfish", "초롱아귀 (심해 물고기)"],
-        ["lure", "(물고기를 꾀는) 미끼"],
-        ["fishing pole", "낚싯대"],
-        ["startle", "깜짝 놀라게 하다"],
-        ["enemy", "적"],
-        ["squid", "오징어"],
-        ["escape", "달아나다, 탈출하다"],
-        ["glowworm", "빛을 내는 애벌레 (글로웜)"],
-        ["ceiling", "천장"],
-        ["sticky thread", "끈적끈적한 실"]
+        [
+          "blink",
+          "깜박이다"
+        ],
+        [
+          "firefly",
+          "반딧불이"
+        ],
+        [
+          "glow",
+          "은은한 빛; 빛나다"
+        ],
+        [
+          "bioluminescence",
+          "생물 발광 (생물이 스스로 내는 빛)"
+        ],
+        [
+          "chemical",
+          "화학 물질"
+        ],
+        [
+          "light bulb",
+          "전구"
+        ],
+        [
+          "pattern",
+          "규칙적인 무늬, 패턴"
+        ],
+        [
+          "secret code",
+          "비밀 암호"
+        ],
+        [
+          "anglerfish",
+          "초롱아귀 (심해 물고기)"
+        ],
+        [
+          "lure",
+          "(물고기를 꾀는) 미끼"
+        ],
+        [
+          "fishing pole",
+          "낚싯대"
+        ],
+        [
+          "startle",
+          "깜짝 놀라게 하다"
+        ],
+        [
+          "enemy",
+          "적"
+        ],
+        [
+          "squid",
+          "오징어"
+        ],
+        [
+          "escape",
+          "달아나다, 탈출하다"
+        ],
+        [
+          "glowworm",
+          "빛을 내는 애벌레 (글로웜)"
+        ],
+        [
+          "ceiling",
+          "천장"
+        ],
+        [
+          "sticky thread",
+          "끈적끈적한 실"
+        ]
       ],
       "sounds": [
-        ["Word stress", "bi-o-lu-mi-NES-cence, CHEM-i-cals, AN-gler-fish, es-CAPE", "긴 단어도 힘주는 곳은 한 군데! bioluminescence는 'NES' (바이오루미네선스), chemicals는 첫 음절 'CHEM' (케미컬스, 'ch'는 'k' 소리)."],
-        ["ow = long o", "glow, glowing, glowworms", "여기서 ow는 '오우': glow '글로우'. now, how의 '아우'와 달라요."],
-        ["Linking", "find one another, in front of, one of", "자음+모음은 이어서: find one '파인둰', front of '프런터브', one of '워너브'."]
+        [
+          "Word stress",
+          "biolumiNEScence, CHEMicals, ANglerfish, esCAPE",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+        ],
+        [
+          "Long o (GOAT)",
+          "glow, glowing, glowworms",
+          "한 음절 안에서 모음이 이동한다. US와 UK의 시작 모음이 다르며 한글 오우를 강제하지 않는다. US: /oʊ/ / UK: /əʊ/"
+        ],
+        [
+          "Connected speech",
+          "find one another, in front of, one of (one starts /w/)",
+          "단어 끝 자음과 다음 모음을 자연스럽게 연결하되 음소를 임의로 바꾸거나 한글 음절을 강제하지 않는다. /w,j/ 시작은 모음 시작이 아니다. US flap과 UK linking r은 선택적 모델로 구분한다. US·UK: 음소 경계 연결"
+        ]
       ],
       "expression": "Read like a nature-show host sharing a secret: soft and full of wonder for the blinking fireflies, say “bioluminescence” slowly and clearly, explain the science in a calm, clear voice, make “like a secret code” mysterious, sound a little spooky in the deep ocean, make “— gulp! —” quick and surprising, slow down for the twinkling cave stars, list “to talk, to hunt, and to stay safe” with a pause at each comma, and end bright and amazed.",
-      "practice": ["blinking on and off", "bioluminescence", "like a secret code", "where sunlight never reaches", "like twinkling stars"],
+      "practice": [
+        "blinking on and off",
+        "bioluminescence",
+        "like a secret code",
+        "where sunlight never reaches",
+        "like twinkling stars"
+      ],
       "events": []
     }
   }

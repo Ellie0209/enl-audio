@@ -70,19 +70,19 @@
       ],
       "sounds": [
         [
-          "Short o",
+          "Short o (LOT)",
           "pot, hot, not, pop",
-          "입을 크게 벌리고 짧게 '아': pot '팟', hot '핫'. '포트', '호트'처럼 '오'로 읽지 않아요."
+          "US는 입을 벌리고 입술을 둥글게 하지 않는다. UK는 입술을 약간 둥글게 한다. dog, log, fog 등은 US /ɔ/도 허용되며 on도 지역차가 있다. US: /ɑ/ / UK: /ɒ/"
         ],
         [
           "Short i",
           "big, mix, bit, sip, fills",
-          "힘을 빼고 짧게 '이': sip '씹', big '빅'. '시-입'처럼 길게 늘이지 않아요."
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
         ],
         [
-          "x = ks",
-          "mix",
-          "x는 'ㅋ+ㅅ' 두 소리를 한 번에: mix '믹스'. 끝의 '스'는 아주 작고 짧게."
+          "Consonant sequences",
+          "mix (/ks/)",
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
         ]
       ],
       "expression": "Say “It is cold.” with a little shiver, read “Mix, mix, mix!” like you are stirring, make “Can I sip it?” go up like a real question, say “Not yet!” like a careful dad, blow softly on “Puff, puff, puff!”, and end with a happy, warm “Hot soup on a cold day!”",
@@ -173,19 +173,19 @@
       ],
       "sounds": [
         [
-          "-ed as /id/",
+          "-ed /ɪd/",
           "started, wanted, counted, shouted, waited",
-          "t·d 뒤의 -ed는 '이드'를 붙여 한 음절 더: started '스타-티드', counted '카운티드'."
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
         ],
         [
-          "-ed as /t/",
+          "-ed /t/",
           "sipped, puffed, jumped, laughed, asked",
-          "p, f, k 소리 뒤의 -ed는 짧은 t: jumped '점프트', laughed '래프트'. '점프드'처럼 '드'를 붙이지 않아요."
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
         ],
         [
-          "Silent gh",
+          "gh spelling",
           "sighed, laughed",
-          "sighed의 gh는 소리 없음 '싸이드', laughed의 gh는 f 소리 '래프트'. 같은 gh라도 소리가 달라요!"
+          "sighed의 gh는 묵음, laughed는 /f/. 각각 -ed /d/, /t/로 읽는다. US: /saɪd/, /læft/ / UK: /saɪd/, /lɑːft/"
         ]
       ],
       "expression": "Make every “Hic!” short and bouncy, give Mom a calm voice and Dad a helpful one, count “One, two, three…” slowly and hopefully, sigh on “Will they ever stop?” and let it go up, whisper the tiptoe line, shout “Boo!” loud and sudden, pause on “Everyone waited…”, then cheer “No more hiccups!” and laugh on the last line.",
@@ -292,18 +292,18 @@
       "sounds": [
         [
           "Word stress",
-          "AR-ctic, BLUB-ber, SLIP-per-y, HOL-low, es-CAPES, with-OUT",
-          "Arctic, blubber, slippery, hollow는 첫 음절에 힘! escapes와 without은 뒤 음절 'CAPES', 'OUT'에 힘을 줘요."
+          "ARctic, BLUBber, SLIPpery, HOLlow, esCAPES, withOUT",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
         ],
         [
-          "r-controlled er/ur/or/ear",
+          "Stressed r vowel",
           "fur, work, Earth, first",
-          "혀를 뒤로 살짝 말고 '어r': fur '퍼r', work '워r크', Earth '어r쓰'. '퍼', '워크'처럼 r을 빼지 않아요."
+          "강세 있는 NURSE 모음이다. US는 r색 모음, UK는 길고 중앙의 모음이며 단독 단어의 뒤 r을 따로 읽지 않는다. US: /ɝ/ / UK: /ɜː/"
         ],
         [
-          "Two th sounds",
+          "th sounds",
           "think, thick, Earth / the, their",
-          "think, thick, Earth는 혀를 살짝 내밀고 바람만 'θ'. the, their는 같은 자리에서 목을 울리는 'ð'. 'ㅆ'나 'ㄷ'로 바꾸지 않아요."
+          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
         ]
       ],
       "expression": "Begin slowly and dreamily on “Imagine…”, read the Arctic line like a nature-show host, ask “How do they stay warm?” clearly and let it fall, count off First / Under the fur / Under the skin like steps in a list, sound amazed on “clear and hollow, like a tiny straw”, add a surprised smile to “they can get too hot when they run!”, and end with a friendly, cozy finish.",
@@ -418,18 +418,18 @@
       "sounds": [
         [
           "Word stress",
-          "dis-TRACT-ed, TEM-per-a-ture, in-VEN-tion, de-LI-cious",
-          "temperature는 'TEM'에 힘, 나머지는 짧게 '템퍼러처'."
+          "disTRACTed, TEMperature, inVENtion, deLIcious",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
         ],
         [
-          "Three sounds of c",
-          "cup / ice, icicle / delicious",
-          "c는 보통 'ㅋ', e·i 앞은 'ㅅ', -cious는 '쉬': delicious '딜리셔스'. accident는 '액시던트'."
+          "c spelling",
+          "cup / ice, icicle / delicious (/ʃ/)",
+          "c는 보통 /k/, e·i·y 앞에서는 흔히 /s/. circle 첫 c는 /s/, 둘째 c는 /k/; success는 /k/와 /s/. delicious의 ci는 /ʃ/. 예외를 단어별 확인한다. US·UK: /k/, /s/, /ʃ/"
         ],
         [
-          "-ed as /id/",
+          "-ed /ɪd/",
           "distracted, decided",
-          "t·d 뒤 -ed는 '이드': decided '디싸이디드'."
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
         ]
       ],
       "expression": "Start slowly like a storyteller, give “Then something distracted him.” a quick turn, lower your voice on “the story goes”, sound amazed when the stick stands straight up, smile on “It was delicious!”, make “and the name stuck!” a little joke, and end thoughtfully on “a happy accident.”",

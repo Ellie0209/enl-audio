@@ -15,23 +15,75 @@
         "*Hug*, *hug*, *hug*! | It is *not* *cold* *now*. ↘",
         "We are *snug* as a *bug* | in a *rug*! ↘"
       ],
-      "targets": ["cold", "rug", "sits", "cat", "hops", "pup", "fit", "hug", "snug"],
+      "targets": [
+        "cold",
+        "rug",
+        "sits",
+        "cat",
+        "hops",
+        "pup",
+        "fit",
+        "hug",
+        "snug"
+      ],
       "vocab": [
-        ["sun", "해"],
-        ["wind", "바람"],
-        ["cold", "추운, 차가운"],
-        ["rug", "(여기서는) 두꺼운 담요, 무릎 덮개"],
-        ["sit under", "~ 아래(속)에 앉다"],
-        ["hop in", "폴짝 뛰어 들어가다"],
-        ["pup", "강아지"],
-        ["next to", "~ 옆에"],
-        ["fit", "(자리에) 들어가다, 맞다"],
-        ["snug as a bug in a rug", "아주 포근하고 아늑한"]
+        [
+          "sun",
+          "해"
+        ],
+        [
+          "wind",
+          "바람"
+        ],
+        [
+          "cold",
+          "추운, 차가운"
+        ],
+        [
+          "rug",
+          "(여기서는) 두꺼운 담요, 무릎 덮개"
+        ],
+        [
+          "sit under",
+          "~ 아래(속)에 앉다"
+        ],
+        [
+          "hop in",
+          "폴짝 뛰어 들어가다"
+        ],
+        [
+          "pup",
+          "강아지"
+        ],
+        [
+          "next to",
+          "~ 옆에"
+        ],
+        [
+          "fit",
+          "(자리에) 들어가다, 맞다"
+        ],
+        [
+          "snug as a bug in a rug",
+          "아주 포근하고 아늑한"
+        ]
       ],
       "sounds": [
-        ["Short u", "sun, rug, pup, Bud, hug, snug, bug", "입을 살짝 벌리고 짧게 '어': rug '러그', hug '허그'. '우'로 읽지 않아요."],
-        ["Short i", "big, sits, in, fit, it", "짧고 가볍게 '이': sits '싯츠', fit '핏'. '이-'처럼 길게 늘이지 않아요."],
-        ["sn- blend", "snug", "s와 n을 붙여 한 번에 '스너그'. s 뒤에 '으'를 크게 넣지 말고 빠르게 이어요."]
+        [
+          "Short u",
+          "sun, rug, pup, Bud, hug, snug, bug",
+          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+        ],
+        [
+          "Short i",
+          "big, sits, in, fit, it",
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
+        ],
+        [
+          "Consonant sequences",
+          "snug",
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
+        ]
       ],
       "expression": "Read the first line slowly and shiver a little on “cold,” keep a bouncy beat on “Tom the cat hops in. / Bud the pup hops in,” let “Can Dad fit?” rise like a real question, answer “Yes, he can!” happily, squeeze on each “Hug,” and end with a big cozy smile on “snug as a bug in a rug!”",
       "practice": [
@@ -59,23 +111,75 @@
         "This *time*, | *everyone* *clapped* and *cheered*. ↘",
         "Noah *grinned*. | “I *like* my *squeaky* *shoes* *now*!” ↘"
       ],
-      "targets": ["walked", "looked", "giggled", "turned", "tiptoed", "whispered", "stepped", "clapped", "cheered"],
+      "targets": [
+        "walked",
+        "looked",
+        "giggled",
+        "turned",
+        "tiptoed",
+        "whispered",
+        "stepped",
+        "clapped",
+        "cheered"
+      ],
       "vocab": [
-        ["wore", "입었다, 신었다 (wear의 과거)"],
-        ["squeak", "삑삑 소리 (나다)"],
-        ["giggled", "킥킥 웃었다"],
-        ["turned red", "빨개졌다"],
-        ["tiptoed", "발끝으로 살금살금 걸었다"],
-        ["seat", "자리"],
-        ["whispered", "속삭였다"],
-        ["beat", "박자"],
-        ["cheered", "환호했다"],
-        ["squeaky", "삑삑 소리가 나는"]
+        [
+          "wore",
+          "입었다, 신었다 (wear의 과거)"
+        ],
+        [
+          "squeak",
+          "삑삑 소리 (나다)"
+        ],
+        [
+          "giggled",
+          "킥킥 웃었다"
+        ],
+        [
+          "turned red",
+          "빨개졌다"
+        ],
+        [
+          "tiptoed",
+          "발끝으로 살금살금 걸었다"
+        ],
+        [
+          "seat",
+          "자리"
+        ],
+        [
+          "whispered",
+          "속삭였다"
+        ],
+        [
+          "beat",
+          "박자"
+        ],
+        [
+          "cheered",
+          "환호했다"
+        ],
+        [
+          "squeaky",
+          "삑삑 소리가 나는"
+        ]
       ],
       "sounds": [
-        ["-ed as /t/", "walked, looked, asked, stepped, clapped", "k·s·p 소리 뒤 -ed는 짧은 't': walked '웍트', clapped '클랩트'. '워크드'처럼 한 박자 더 넣지 않아요."],
-        ["-ed as /d/", "giggled, turned, smiled, cheered, grinned", "가볍게 'd'만 붙여요: turned '턴드', cheered '치어드'. 한 박자로 읽어요."],
-        ["Long e (ee / ea)", "squeak, feet, seat, beat, cheered", "입꼬리를 옆으로 당기고 길게 '이-': feet '피-트', seat '씨-트'. 짧은 i (giggled, kids)와 구분해요."]
+        [
+          "-ed /t/",
+          "walked, looked, asked, stepped, clapped",
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+        ],
+        [
+          "-ed /d/",
+          "giggled, turned, smiled, cheered, grinned",
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+        ],
+        [
+          "FLEECE vs NEAR",
+          "squeak, feet, seat, beat / cheered",
+          "creek, week, keep, squeak, feet, seat, beat는 /iː/. near, cheered는 NEAR 계열이며 UK 단독 단어는 r 없음. 영국 현대 발음에 /ɪː/도 가능. US: /iː/ ~ /ɪr/ / UK: /iː/ ~ /ɪə/ cheered US /tʃɪrd/, UK /tʃɪəd/는 FLEECE 예시에서 분리."
+        ]
       ],
       "expression": "Start in a proud, happy voice for the new shoes, make each “Squeak!” short and sharp, slow down and sound embarrassed on “Noah's face turned red,” whisper “Oh, no,” give Ms. Hill a kind, playful question that rises, read the second set of squeaks with a steady beat like music, and end with a big grin on “I like my squeaky shoes now!”",
       "practice": [
@@ -106,25 +210,83 @@
         "To sleep *well*, | *turn* *off* *screens* *early* | and *go* to *bed* at the *same* *time* each night. ↘",
         "*Sleep* *tight*, | *busy* *brain*! ↘"
       ],
-      "targets": ["asleep", "busy", "brain", "important", "repair", "healthy", "attention", "grumpy", "screens"],
+      "targets": [
+        "asleep",
+        "busy",
+        "brain",
+        "important",
+        "repair",
+        "healthy",
+        "attention",
+        "grumpy",
+        "screens"
+      ],
       "vocab": [
-        ["fall asleep", "잠들다"],
-        ["busy", "바쁜"],
-        ["brain", "뇌"],
-        ["sort", "분류하다, 정리하다"],
-        ["important", "중요한"],
-        ["clear out", "치우다, 비우다"],
-        ["muscles", "근육"],
-        ["repair", "고치다, 회복하다"],
-        ["germs", "세균"],
-        ["pay attention", "집중하다, 주의를 기울이다"],
-        ["grumpy", "짜증이 난, 투덜거리는"],
-        ["screens", "화면 (TV·태블릿·휴대폰)"]
+        [
+          "fall asleep",
+          "잠들다"
+        ],
+        [
+          "busy",
+          "바쁜"
+        ],
+        [
+          "brain",
+          "뇌"
+        ],
+        [
+          "sort",
+          "분류하다, 정리하다"
+        ],
+        [
+          "important",
+          "중요한"
+        ],
+        [
+          "clear out",
+          "치우다, 비우다"
+        ],
+        [
+          "muscles",
+          "근육"
+        ],
+        [
+          "repair",
+          "고치다, 회복하다"
+        ],
+        [
+          "germs",
+          "세균"
+        ],
+        [
+          "pay attention",
+          "집중하다, 주의를 기울이다"
+        ],
+        [
+          "grumpy",
+          "짜증이 난, 투덜거리는"
+        ],
+        [
+          "screens",
+          "화면 (TV·태블릿·휴대폰)"
+        ]
       ],
       "sounds": [
-        ["Long e (ee / ea / y)", "asleep, sleep, need, keeps, clears, busy, healthy", "입꼬리를 옆으로 당기고 '이-': sleep '슬리-프', need '니-드'. 단어 끝 y도 '이': busy '비지', healthy '헬씨'."],
-        ["r-blends (br / gr / tr)", "brain, grumpy, growing, tight", "b·g 뒤에 r을 바로 붙여 한 번에: brain '브레인'(브와 레를 빠르게), grumpy '그럼피'. '부레인'처럼 끊지 않아요."],
-        ["-tion = /shən/", "attention", "-tion은 짧은 '션': at-TEN-tion '어텐션'. 가운데 TEN만 세게 읽어요."]
+        [
+          "FLEECE / HAPPY / NEAR",
+          "asleep, sleep, need, keeps / clears (NEAR), busy (/ɪ/ 첫 음절), healthy (/ɛ/ 첫 음절)",
+          "sleep, need 등은 /iː/. clears의 모음은 NEAR. busy, healthy의 끝 y는 /i/, 첫 모음은 각각 /ɪ/, /ɛ/. US: /iː/, /i/, /ɪr/ / UK: /iː/, /i/, /ɪə/"
+        ],
+        [
+          "r and r blends",
+          "brain, grumpy, growing / tight (r 없음)",
+          "모음 앞 r은 두 기준 모두 발음한다. 혀를 말거나 혀 몸통을 들어 올리되 혀끝을 치경에 닿게 하지 않는다. 모음 뒤 r의 방언 차이는 별도 지도한다. US·UK: /r/ [ɹ] tight /taɪt/에는 r이 없다. r-blend 예시에서 분리한다."
+        ],
+        [
+          "-tion",
+          "attention",
+          "hibernation과 attention에서 -tion은 /ʃən/. 앞 강세는 각각 /neɪ/, /tɛn/에 둔다. 모든 -tion 철자가 같은 발음은 아니다. US·UK: /ʃən/"
+        ]
       ],
       "expression": "Read like a friendly science guide: sound calm and sleepy on the first line, then surprised on “your body is still busy!”, explain the brain and body facts clearly with a small pause at each /, sound a little tired and grumpy on “You might feel grumpy,” ask the question “How much sleep do kids need?” with real curiosity, give the tips like helpful advice, and end softly like a goodnight wish on “Sleep tight, busy brain!”",
       "practice": [
@@ -159,27 +321,91 @@
         "Her *voice* *rang* out *clearly*, | *all* the way to the *end*. ↘",
         "The *audience* *clapped*, | and Jia *smiled* *proudly*. | “*Thanks*, Pepper,” | she *whispered*. ↘"
       ],
-      "targets": ["hated", "jumble", "library", "shaggy", "listener", "stumbled", "thumped", "practiced", "trembled"],
+      "targets": [
+        "hated",
+        "jumble",
+        "library",
+        "shaggy",
+        "listener",
+        "stumbled",
+        "thumped",
+        "practiced",
+        "trembled"
+      ],
       "vocab": [
-        ["read out loud", "소리 내어 읽다"],
-        ["shook", "떨렸다 (shake의 과거)"],
-        ["jumble", "뒤죽박죽 섞이다"],
-        ["program", "프로그램, 행사"],
-        ["shaggy", "털이 덥수룩한"],
-        ["listener", "듣는 사람"],
-        ["stumbled", "(말을) 더듬었다, 비틀거렸다"],
-        ["thumped", "탁탁 쳤다"],
-        ["practiced", "연습했다"],
-        ["as if", "마치 ~인 것처럼"],
-        ["trembled", "떨렸다"],
-        ["imagined", "상상했다"],
-        ["audience", "관객, 청중"],
-        ["proudly", "자랑스럽게"]
+        [
+          "read out loud",
+          "소리 내어 읽다"
+        ],
+        [
+          "shook",
+          "떨렸다 (shake의 과거)"
+        ],
+        [
+          "jumble",
+          "뒤죽박죽 섞이다"
+        ],
+        [
+          "program",
+          "프로그램, 행사"
+        ],
+        [
+          "shaggy",
+          "털이 덥수룩한"
+        ],
+        [
+          "listener",
+          "듣는 사람"
+        ],
+        [
+          "stumbled",
+          "(말을) 더듬었다, 비틀거렸다"
+        ],
+        [
+          "thumped",
+          "탁탁 쳤다"
+        ],
+        [
+          "practiced",
+          "연습했다"
+        ],
+        [
+          "as if",
+          "마치 ~인 것처럼"
+        ],
+        [
+          "trembled",
+          "떨렸다"
+        ],
+        [
+          "imagined",
+          "상상했다"
+        ],
+        [
+          "audience",
+          "관객, 청중"
+        ],
+        [
+          "proudly",
+          "자랑스럽게"
+        ]
       ],
       "sounds": [
-        ["Consonant + le", "jumble, stumbled, trembled, little", "끝의 -le는 '을'처럼 짧게: jumble '점블', little '리를'. '점블레'처럼 '레'로 읽지 않아요."],
-        ["Unvoiced th", "thumped, thought, breath, thanks", "혀끝을 윗니와 아랫니 사이에 살짝 내밀고 바람만: thanks 'θ앵스'. 'ㅅ'나 'ㄸ'로 바꾸지 않아요."],
-        ["-ed three ways", "hated, rested / thumped, practiced / trembled, called", "t·d 뒤는 '이드' (hated '헤이티드'), p·s·k 뒤는 't' (thumped '썸프트'), 그 밖에는 'd' (called '콜드')."]
+        [
+          "Final syllabic l",
+          "jumble, stumbled, trembled, little",
+          "끝 -le는 약한 음절 하나를 이룬다. 혀끝을 치경에 대고 혀 뒤를 올린다. little은 US [ɾ] 변이도 가능; thistle의 t는 묵음. US·UK: /əl/ 또는 [l̩]"
+        ],
+        [
+          "th sounds",
+          "thumped, thought, breath, thanks",
+          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
+        ],
+        [
+          "Regular past -ed",
+          "thumped, practiced / trembled, called / hated, rested",
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+        ]
       ],
       "expression": "Begin in a gentle storyteller voice, let Jia's voice sound shaky and rushed on “the words seemed to jumble together,” slow down and soften for the quiet corner and Pepper, give Mr. Diaz a warm, calm voice, read “She took a deep breath and kept going” with a real pause for the breath, sound nervous on “What if I mess up?”, slow down and calm yourself on “she imagined Pepper,” grow strong and clear on “Her voice rang out clearly,” and end with a proud, quiet whisper on “Thanks, Pepper.”",
       "practice": [

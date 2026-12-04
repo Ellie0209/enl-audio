@@ -76,17 +76,17 @@
         [
           "Short i",
           "sick, sniffs, sip, sit, is, in",
-          "입을 옆으로 살짝 벌리고 짧게 '이': sick '씩', sip '씹'. 길게 '이-'로 늘이지 않아요."
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
         ],
         [
           "Short u",
           "cup, up, hug",
-          "입을 살짝 벌리고 짧게 '어': cup '컵', hug '헉'. '우'처럼 읽지 않아요."
+          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
         ],
         [
-          "Double letters ck / ff / ll",
+          "Repeated letters",
           "sick, sniffs, well",
-          "겹친 글자는 한 소리만: sick '씩', sniffs '스니프스', well '웰'. 두 번 읽지 않아요."
+          "ck, ff, ll은 이 예시에서 하나의 자음이다. sniffs에는 복수/3인칭 -s의 /s/가 더해진다. US·UK: /k/, /f/, /l/"
         ]
       ],
       "expression": "Start in a soft, worried voice on “Dad is sick,” make “Ah-choo!” a big, funny sneeze, say “Sip, sip!” gently, let “Can Dad get up?” rise like a hopeful question and answer “Not yet” a little sadly, then end happy and loud on “Big hug!”",
@@ -185,19 +185,19 @@
       ],
       "sounds": [
         [
-          "-ed three ways",
-          "twisted, wanted, handed / walked, looked, asked / smiled, grinned",
-          "t·d 뒤는 '이드' (wanted '원티드'), k 소리 뒤는 짧은 't' (walked '웍트'), 그 밖에는 'd' (smiled '스마일드')."
+          "Regular past -ed",
+          "walked, looked, asked / smiled, grinned / twisted, wanted, handed",
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
         ],
         [
-          "Long a (a / ay)",
+          "Long a",
           "baker, today, way",
-          "입을 '에'에서 '이'로 미끄러지듯 '에이': baker '베이커r', way '웨이'. 짧게 '에'로만 읽지 않아요."
+          "한 음절에서 /e/에서 /ɪ/ 방향으로 이동한다. 강세 모음에만 해당하며 끝 자음을 유지한다. US·UK: /eɪ/"
         ],
         [
-          "oo (short / long)",
+          "FOOT vs GOOSE",
           "looked, took, cookies / blueberry, too",
-          "oo는 두 가지 소리: look·took·cookie는 짧게 '우' ('룩', '툭'), too·blue는 입술을 모아 길게 '우-' ('투-', '블루-')."
+          "look, took, stood, cookie는 /ʊ/, scoop, soon, too, blue는 /uː/. blueberry의 blue도 /uː/. 길이만이 아닌 음질 차이를 듣는다. US·UK: /ʊ/ ~ /uː/"
         ]
       ],
       "expression": "Begin in a calm, cozy storyteller voice, make Dad's line a soft whisper, slow down and sound nervous on “His voice felt stuck,” give the baker a warm, friendly voice on “What would you like?”, pause before Noah's order and say “Two blueberry muffins, please” clearly and bravely, make “Coming right up!” bright and quick, and end proud and happy on “I'll order cookies, too!”",
@@ -300,19 +300,19 @@
       ],
       "sounds": [
         [
-          "Soft c",
+          "c spelling",
           "icicles, place",
-          "c 뒤에 i, e가 오면 's' 소리: icicle '아이시클', place '플레이스'. '아이키클'로 읽지 않아요."
+          "c는 보통 /k/, e·i·y 앞에서는 흔히 /s/. circle 첫 c는 /s/, 둘째 c는 /k/; success는 /k/와 /s/. delicious의 ci는 /ʃ/. 예외를 단어별 확인한다. US·UK: /k/, /s/, /ʃ/"
         ],
         [
-          "-le ending",
+          "Final syllabic l",
           "icicles, trickles, little, sparkle",
-          "끝의 -le는 모음 없이 혀끝을 윗니 뒤에 대고 '-ㄹ': little '리를', sparkle '스파r클'. '리틀레'처럼 '레'를 붙이지 않아요."
+          "끝 -le는 약한 음절 하나를 이룬다. 혀끝을 치경에 대고 혀 뒤를 올린다. little은 US [ɾ] 변이도 가능; thistle의 t는 묵음. US·UK: /əl/ 또는 [l̩]"
         ],
         [
-          "-er ending",
+          "Unstressed final -er",
           "water, under, layer, longer, thicker",
-          "혀끝을 살짝 말아 약하게 '어r': layer '레이어r', thicker '띠커r'. 끝을 '어'로만 끝내지 않아요."
+          "US는 r색 약모음, UK는 단어 단독 발음에서 r 없는 약모음. 다음 단어가 모음이면 UK linking r이 가능하다. water의 US [ɾ]도 자연스럽다. US: /ɚ/ / UK: /ə/"
         ]
       ],
       "expression": "Read like a curious science guide: invite the listener to “look up” in a bright voice, sound playful on “upside-down glass carrots,” ask “How do icicles grow?” as a real question, read the melting and trickling lines slowly like water dripping, tap out “Drop by drop, layer by layer” with an even beat, sound amazed on “taller than a grown-up!”, turn serious and firm on the safety rule, and end cheerful on “enjoy the sparkle!”",
@@ -426,19 +426,19 @@
       ],
       "sounds": [
         [
-          "Long e (ea / ee / ie)",
+          "Long e",
           "peak, streak, squeezed, field",
-          "입을 옆으로 당기고 길게 '이-': peak '피-크', streak '스트리-크', field '피-일드'. 짧게 '이'로 끊지 않아요."
+          "혀를 높고 앞에 둔다. /ɪ/와 음질을 비교한다. spread 등 예외는 /ɛ/로 읽는다. US·UK: /iː/"
         ],
         [
-          "Voiceless th",
+          "th sounds",
           "thermos, nothing, Earth",
-          "혀끝을 윗니와 아랫니 사이에 살짝 내밀고 바람만: thermos '써r머스', Earth '어r스'. 'ㅆ'나 'ㄸ'로 읽지 않아요."
+          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
         ],
         [
-          "-ed three ways",
-          "waited, circled / tapped, gasped, flashed / bundled, squeezed",
-          "t·d 뒤는 '이드' (waited '웨이티드'), p·s·sh 소리 뒤는 짧은 't' (gasped '개스프트'), 그 밖에는 'd' (squeezed '스퀴-즈드')."
+          "Regular past -ed",
+          "tapped, gasped, flashed / circled, bundled, squeezed / waited",
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/ circled는 circle의 끝 /l/ 뒤 /d/ 그룹이며 /ɪd/가 아니다. US /ˈsɝkəld/, UK /ˈsɜːkəld/."
         ]
       ],
       "expression": "Open in a quiet, mysterious storyteller voice, let Grandpa's invitation “Want to watch it with me?” rise warmly, make Hana's question curious and a little worried, give Grandpa a calm, knowing voice as he explains shooting stars, read the waiting lines slowly and softly, speed up with excitement on “Suddenly, a silver streak flashed across the sky!” and gasp on “There!”, slow down with wonder on the glowing trail, and end gently: Grandpa's question rises, and Hana answers in a soft, happy promise.",

@@ -67,17 +67,17 @@
         [
           "Short a",
           "tan, van, can",
-          "입을 옆으로 크게 벌려 짧게 '애': van '밴', can '캔'."
+          "턱을 내리고 혀를 앞쪽에 둔다. 한국어 애와 동일하지 않다. past, fast, laugh 등은 영국 남부 /ɑː/ 변이를 구별한다. US·UK: /æ/"
         ],
         [
           "Short i",
           "Kit, fix, spins, twist",
-          "'이'를 짧고 힘 빼서: Kit '킽', fix '픽스'. 길게 '이-' 하지 않아요."
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
         ],
         [
-          "Short u & -mp",
-          "bump, nut",
-          "'어'를 짧게: nut '넡'. bump 끝 p는 입술만 닫고 '프'를 붙이지 않아요."
+          "Short u",
+          "bump, nut (bump /mp/)",
+          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
         ]
       ],
       "expression": "Zoom the van with a happy, fast voice, say “Bump! Oh no!” with a surprised drop, sound busy and proud on “Twist, twist! Kit can fix it!”, ask “Can it go?” with your voice going up, and shout a big, happy “Yes, it can! Zoom!”",
@@ -152,19 +152,19 @@
       ],
       "sounds": [
         [
-          "-ed as /id/",
+          "-ed /ɪd/",
           "folded, painted, lifted, nodded",
-          "t, d 뒤의 -ed는 '이드': folded '폴디드', nodded '나디드'."
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
         ],
         [
-          "-ed as /t/",
+          "-ed /t/",
           "tossed, gasped, peeked, asked",
-          "s, p, k 뒤는 짧은 t: tossed '토스트', asked '애스크트'."
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
         ],
         [
-          "-ed as /d/",
+          "-ed /d/",
           "zoomed, smiled",
-          "m, l 뒤는 약한 d: zoomed '줌드', smiled '스마일드'."
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
         ]
       ],
       "expression": "Sound calm and careful while Jack folds and paints, swoosh up on “It zoomed over the fence!”, gasp a worried “Oh, no!”, give Mr. Gray a deep, friendly voice, and end warmly as they race their planes.",
@@ -255,18 +255,18 @@
       "sounds": [
         [
           "Word stress",
-          "DAN-de-li-on, PAR-a-chute, HEL-i-cop-ter, CO-co-nut",
-          "첫 음절에 힘을 주고 나머지는 작고 빠르게. helicopter는 'HEL'만 크게!"
+          "DANdelion, PARachute, HELicopter, COCOnut (첫 음절 주강세)",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
         ],
         [
-          "ch as /sh/",
+          "sh sound",
           "parachute",
-          "parachute의 ch는 '취'가 아니라 '슈': '패러슈트'."
+          "혀 앞부분을 입천장 가까이 두고 바람을 낸다. /s/와 구별한다. sh 또는 parachute의 ch, sugar의 s, delicious의 ci가 이 소리를 낸다. US·UK: /ʃ/"
         ],
         [
-          "Fl- blend",
-          "fluffy, float, fields",
-          "f와 l을 붙여서 한 번에: '플러피'처럼 '프' 소리를 따로 내지 않아요."
+          "Consonant sequences",
+          "fluffy, float, fields (fields /f/ 단독, /ldz/ 끝)",
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군 fields /fiːldz/는 어두 fl이 없고 끝 자음군 /ldz/ 지도에 사용한다."
         ]
       ],
       "expression": "Read it like a curious nature guide: clear and interested for each fact, list “space, sunlight, and water” with a rising, falling pattern, spin your voice on “round and round,” sound surprised and a little funny on “or to your socks!”, and ask the last question with a playful, rising voice.",
@@ -368,18 +368,18 @@
       "sounds": [
         [
           "Word stress",
-          "STOM-ach, EMP-ty, MEAS-ured, CROOK-ed, OR-ange",
-          "첫 음절에 힘! crooked(삐뚤어진)는 형용사라서 'CROOK-id' 두 박자로 읽어요."
+          "STOMach, EMPty, MEASured, CROOKed (형용사 /ɪd/), ORange",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세) crooked(형용사) /ˈkrʊkɪd/는 어휘 예외, 동사 crook의 과거형 crooked /krʊkt/와 구별."
         ],
         [
-          "Silent letters",
-          "knot, knock, stomach",
-          "kn-의 k는 소리 내지 않아요: knot '낱', knock '낙'. stomach의 ch는 'k' 소리 '스터멐'."
+          "Word-specific spelling",
+          "knot, knock (k 묵음), stomach (ch=/k/)",
+          "괄호에 명시한 해당 철자만 묵음 또는 다른 음가로 지도한다. 철자 일반화 금지. stomach의 ch는 /k/; doorknobs의 k는 묵음이나 towel은 묵음 예시가 아니다. US·UK: 단어별"
         ],
         [
-          "-ed endings",
+          "Regular past -ed",
           "pressed, unpacked, skipped / carried, echoed / started",
-          "s·k·p 뒤는 t(skipped '스킵트'), 모음·r 뒤는 d(echoed '에코드'), t 뒤는 '이드'."
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
         ]
       ],
       "expression": "Read it like a real diary, softly and honestly: nervous on the knot, sad and quiet in the empty room, a little lonely on “nothing felt like mine,” then brighter and surprised at the knock, cheerful in Rosa's voice, peaceful at the orange sky, and warm and hopeful on the last line.",

@@ -15,24 +15,75 @@
         "*Bam*! | *Bam*! | It is *so* much *fun*! ↘",
         "Come and *tap* with us, | *everyone*! ↘"
       ],
-      "targets": ["tap", "drum", "dad", "hum", "mom", "clap", "lap", "fun"],
+      "targets": [
+        "tap",
+        "drum",
+        "dad",
+        "hum",
+        "mom",
+        "clap",
+        "lap",
+        "fun"
+      ],
       "vocab": [
-        ["tap", "톡톡 치다"],
-        ["drum", "북, 드럼"],
-        ["hum", "콧노래를 부르다, 흥얼거리다"],
-        ["clap", "손뼉을 치다"],
-        ["nap", "낮잠 자다"],
-        ["lap", "무릎 (앉았을 때 허벅지 위)"],
-        ["Bam!", "쾅! (북 치는 소리)"],
-        ["everyone", "모두, 다 같이"]
+        [
+          "tap",
+          "톡톡 치다"
+        ],
+        [
+          "drum",
+          "북, 드럼"
+        ],
+        [
+          "hum",
+          "콧노래를 부르다, 흥얼거리다"
+        ],
+        [
+          "clap",
+          "손뼉을 치다"
+        ],
+        [
+          "nap",
+          "낮잠 자다"
+        ],
+        [
+          "lap",
+          "무릎 (앉았을 때 허벅지 위)"
+        ],
+        [
+          "Bam!",
+          "쾅! (북 치는 소리)"
+        ],
+        [
+          "everyone",
+          "모두, 다 같이"
+        ]
       ],
       "sounds": [
-        ["Short a", "tap, dad, clap, cat, nap, lap", "입을 옆으로 크게 벌리고 '애'에 가깝게 짧게 말해요."],
-        ["Short u", "drum, hum, fun", "u는 힘을 빼고 짧게 '어': hum은 '흄'이 아니라 '험', fun은 '펀'이에요."],
-        ["Rhyme", "drum – hum, clap – lap, fun – everyone", "끝소리가 같은 단어는 같은 박자로 또박또박, 리듬을 살려요."]
+        [
+          "Short a",
+          "tap, dad, clap, cat, nap, lap",
+          "턱을 내리고 혀를 앞쪽에 둔다. 한국어 애와 동일하지 않다. past, fast, laugh 등은 영국 남부 /ɑː/ 변이를 구별한다. US·UK: /æ/"
+        ],
+        [
+          "Short u",
+          "drum, hum, fun",
+          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+        ],
+        [
+          "Rhyme",
+          "drum–hum, clap–lap, fun–everyone (마지막 음절 운율)",
+          "강세 모음 이후 소리를 비교한다. get/set은 운율이 맞지만 let’s는 /ts/여서 정확한 운율 짝이 아니다. everyone 끝 음절과 fun은 소리가 맞지만 강세 구조는 다르다. US·UK: 강세 모음+끝소리"
+        ]
       ],
       "expression": "Tap the table on every “tap,” hum with closed lips, clap three times, whisper “The cat naps on my lap,” then shout “Bam! Bam!” and wave everyone in on the last line.",
-      "practice": ["tap", "drum", "hum", "clap", "lap"],
+      "practice": [
+        "tap",
+        "drum",
+        "hum",
+        "clap",
+        "lap"
+      ],
       "events": []
     },
     "2": {
@@ -50,24 +101,76 @@
         "It *grew* and *grew* | into a bright red *tulip*!",
         "“It was *worth* the wait!” | Lucy *shouted*. ↘"
       ],
-      "targets": ["planted", "patted", "watered", "rushed", "smiled", "waited", "covered", "spotted", "shouted"],
+      "targets": [
+        "planted",
+        "patted",
+        "watered",
+        "rushed",
+        "smiled",
+        "waited",
+        "covered",
+        "spotted",
+        "shouted"
+      ],
       "vocab": [
-        ["tulip", "튤립"],
-        ["bulb", "알뿌리, 구근"],
-        ["planted", "심었다"],
-        ["patted", "톡톡 두드렸다"],
-        ["rushed", "급히 달려갔다"],
-        ["covered", "덮었다"],
-        ["spotted", "발견했다, 찾아냈다"],
-        ["worth the wait", "기다린 보람이 있는"]
+        [
+          "tulip",
+          "튤립"
+        ],
+        [
+          "bulb",
+          "알뿌리, 구근"
+        ],
+        [
+          "planted",
+          "심었다"
+        ],
+        [
+          "patted",
+          "톡톡 두드렸다"
+        ],
+        [
+          "rushed",
+          "급히 달려갔다"
+        ],
+        [
+          "covered",
+          "덮었다"
+        ],
+        [
+          "spotted",
+          "발견했다, 찾아냈다"
+        ],
+        [
+          "worth the wait",
+          "기다린 보람이 있는"
+        ]
       ],
       "sounds": [
-        ["-ed as /id/", "planted, patted, waited, spotted, shouted", "t, d 뒤의 -ed는 '이드'로 한 박자 더: plant-ed '플랜티드'."],
-        ["-ed as /d/", "watered, smiled, covered", "r, l, r 소리 뒤의 -ed는 짧은 d: smiled '스마일드'."],
-        ["-ed as /t/", "rushed", "sh 뒤의 -ed는 t 소리: rushed '러쉬트'. '러쉬드'가 아니에요."]
+        [
+          "-ed /ɪd/",
+          "planted, patted, waited, spotted, shouted",
+          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+        ],
+        [
+          "-ed /d/",
+          "watered, smiled, covered",
+          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+        ],
+        [
+          "-ed /t/",
+          "rushed",
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+        ]
       ],
       "expression": "Sound gentle while planting, hurry and hope on “Is my flower up?”, use Mom's calm voice, stretch out “waited and waited,” then sound surprised at the green tip and burst with joy on “It was worth the wait!”",
-      "practice": ["planted", "rushed", "covered", "spotted", "worth the wait"],
+      "practice": [
+        "planted",
+        "rushed",
+        "covered",
+        "spotted",
+        "worth the wait"
+      ],
       "events": []
     },
     "3": {
@@ -87,24 +190,75 @@
         "This special skill | is called *echolocation*.",
         "With it, | one little bat can catch | *hundreds* of *insects* | in just *one* hour! ↘"
       ],
-      "targets": ["squeaky", "cannot", "bounce", "echoes", "listens", "nearby", "close", "farther", "insects"],
+      "targets": [
+        "squeaky",
+        "cannot",
+        "bounce",
+        "echoes",
+        "listens",
+        "nearby",
+        "close",
+        "farther",
+        "insects"
+      ],
       "vocab": [
-        ["bat", "박쥐"],
-        ["squeaky", "찍찍거리는, 끽끽 하는"],
-        ["bounce off", "~에 부딪혀 튕겨 나오다"],
-        ["echo / echoes", "메아리, 반사되어 돌아오는 소리"],
-        ["nearby", "가까이에 있는"],
-        ["farther", "더 멀리"],
-        ["echolocation", "반향 위치 측정 (소리로 위치 알기)"],
-        ["insects", "곤충, 벌레"]
+        [
+          "bat",
+          "박쥐"
+        ],
+        [
+          "squeaky",
+          "찍찍거리는, 끽끽 하는"
+        ],
+        [
+          "bounce off",
+          "~에 부딪혀 튕겨 나오다"
+        ],
+        [
+          "echo / echoes",
+          "메아리, 반사되어 돌아오는 소리"
+        ],
+        [
+          "nearby",
+          "가까이에 있는"
+        ],
+        [
+          "farther",
+          "더 멀리"
+        ],
+        [
+          "echolocation",
+          "반향 위치 측정 (소리로 위치 알기)"
+        ],
+        [
+          "insects",
+          "곤충, 벌레"
+        ]
       ],
       "sounds": [
-        ["Word stress", "EC-ho, ec-ho-lo-CA-tion, IN-sects", "긴 단어는 힘주는 음절 하나만 크고 길게: echolocation은 'CA'에 힘!"],
-        ["Contrast stress", "fast → close / longer → farther", "서로 반대되는 말(fast/longer, close/farther)에 힘을 주면 뜻이 또렷해져요."],
-        ["Wh-question ↘", "So how do they find their way? ↘", "how, what, where 질문은 끝을 내려요. 대답 'They use their ears!'는 신나게."]
+        [
+          "Word stress",
+          "ECho, echoloCAtion, INsects",
+          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+        ],
+        [
+          "Contrast and focus",
+          "fast/longer, close/farther",
+          "대조되는 정보에 피치 변화, 길이, 명료도를 더한다. 큰 소리만 요구하지 않는다. US·UK: 억양·운율"
+        ],
+        [
+          "Wh- questions",
+          "So how do they find their way?",
+          "정보 질문은 하강이 흔하다. 되묻거나 친근하게 확인할 때는 상승도 가능하다. US·UK: 억양·운율"
+        ]
       ],
       "expression": "Read it like a nature-show host: a little mysterious on the dark night, curious on the question, excited on “They use their ears!”, clear and careful when you explain fast and slow echoes, and amazed on the last line.",
-      "practice": ["squeaky", "echoes", "nearby", "echolocation"],
+      "practice": [
+        "squeaky",
+        "echoes",
+        "nearby",
+        "echolocation"
+      ],
       "events": []
     },
     "4": {
@@ -128,28 +282,91 @@
         "Leo *smiled* up | at all the *colors*. ↘",
         "Ms. Ortiz was *right*: | thankful things *are* small, | but when you *add* them up, | they fill a *whole* room. ↘"
       ],
-      "targets": ["thankful", "explained", "blank", "sighed", "gently", "remembered", "custodian", "stretched", "ceiling"],
+      "targets": [
+        "thankful",
+        "explained",
+        "blank",
+        "sighed",
+        "gently",
+        "remembered",
+        "custodian",
+        "stretched",
+        "ceiling"
+      ],
       "vocab": [
-        ["Thanksgiving", "추수감사절 (11월 넷째 목요일)"],
-        ["strip", "길쭉한 종잇조각"],
-        ["thankful", "감사하는, 고마워하는"],
-        ["blank", "아무것도 안 쓴, 빈"],
-        ["sighed", "한숨을 쉬었다"],
-        ["gently", "부드럽게, 다정하게"],
-        ["cafeteria worker", "급식실 선생님"],
-        ["rattled", "덜컹거렸다"],
-        ["custodian", "학교 시설 관리인"],
-        ["stretched", "(길게) 이어졌다, 뻗었다"],
-        ["ceiling", "천장"],
-        ["add them up", "모두 더하다"]
+        [
+          "Thanksgiving",
+          "추수감사절 (11월 넷째 목요일)"
+        ],
+        [
+          "strip",
+          "길쭉한 종잇조각"
+        ],
+        [
+          "thankful",
+          "감사하는, 고마워하는"
+        ],
+        [
+          "blank",
+          "아무것도 안 쓴, 빈"
+        ],
+        [
+          "sighed",
+          "한숨을 쉬었다"
+        ],
+        [
+          "gently",
+          "부드럽게, 다정하게"
+        ],
+        [
+          "cafeteria worker",
+          "급식실 선생님"
+        ],
+        [
+          "rattled",
+          "덜컹거렸다"
+        ],
+        [
+          "custodian",
+          "학교 시설 관리인"
+        ],
+        [
+          "stretched",
+          "(길게) 이어졌다, 뻗었다"
+        ],
+        [
+          "ceiling",
+          "천장"
+        ],
+        [
+          "add them up",
+          "모두 더하다"
+        ]
       ],
       "sounds": [
-        ["Thought groups", "At recess, | Leo tripped on the field, | and his friend Ana | helped him up.", "| 마다 짧게 쉬고, 한 덩어리는 한 숨에 이어서 읽어요."],
-        ["-ed endings", "explained /d/, sighed /d/, tripped /t/, stretched /t/, looped /t/", "p, ch 뒤의 -ed는 t로 짧게: stretched '스트레치트'."],
-        ["Emphatic stress", "thankful things ARE small", "평소엔 약한 are에 힘을 주면 '정말 그렇다'는 뜻이 돼요."]
+        [
+          "Thought groups",
+          "At recess / Leo tripped on the field / and his friend Ana / helped him up",
+          "의미 단위로 나누어 읽는다. |가 있어도 매번 숨을 들이마실 필요는 없다. US·UK: 억양·운율"
+        ],
+        [
+          "Regular past -ed",
+          "tripped, stretched, looped / explained, sighed / —",
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+        ],
+        [
+          "Contrast and focus",
+          "thankful things ARE small",
+          "대조되는 정보에 피치 변화, 길이, 명료도를 더한다. 큰 소리만 요구하지 않는다. US·UK: 억양·운율"
+        ]
       ],
       "expression": "Read it like a warm storyteller: stuck and a little grumpy for Leo at first, kind and calm for Ms. Ortiz, quicker and brighter as Leo notices each small kindness, and slow and proud on the final line.",
-      "practice": ["thankful", "custodian", "stretched", "thankful things are small"],
+      "practice": [
+        "thankful",
+        "custodian",
+        "stretched",
+        "thankful things are small"
+      ],
       "events": []
     }
   }

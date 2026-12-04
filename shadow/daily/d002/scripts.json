@@ -15,15 +15,75 @@
         "*Mop*, | mop, | *mop* | the *wet* spot.",
         "Now it is *not* | a *mess*! ↘"
       ],
-      "targets": ["cup", "tip", "can", "mess", "get", "mop", "wet", "spot", "not"],
-      "vocab": [["tip", "기울어지다, 넘어지다"], ["cup", "컵"], ["drip, drop", "똑, 똑 (물 떨어지는 소리)"], ["mess", "엉망, 어질러진 것"], ["get", "가져오다"], ["mop", "대걸레; 대걸레로 닦다"], ["wet", "젖은"], ["spot", "자리, 부분"]],
+      "targets": [
+        "cup",
+        "tip",
+        "can",
+        "mess",
+        "get",
+        "mop",
+        "wet",
+        "spot",
+        "not"
+      ],
+      "vocab": [
+        [
+          "tip",
+          "기울어지다, 넘어지다"
+        ],
+        [
+          "cup",
+          "컵"
+        ],
+        [
+          "drip, drop",
+          "똑, 똑 (물 떨어지는 소리)"
+        ],
+        [
+          "mess",
+          "엉망, 어질러진 것"
+        ],
+        [
+          "get",
+          "가져오다"
+        ],
+        [
+          "mop",
+          "대걸레; 대걸레로 닦다"
+        ],
+        [
+          "wet",
+          "젖은"
+        ],
+        [
+          "spot",
+          "자리, 부분"
+        ]
+      ],
       "sounds": [
-        ["Short o", "mop, not, spot, drop", "입을 크게 벌리고 짧게 '아'에 가까운 소리를 내요. '모프'가 아니라 '맙'처럼 짧게 끝내요."],
-        ["Short i", "tip, drip, it, is", "입을 살짝만 벌리고 짧게 '이' 해요. '팁'을 길게 '티-입'으로 끌지 마요."],
-        ["Final p and t", "tip, mop, wet, not", "끝소리 p와 t는 '프', '트'를 붙이지 말고 입만 닫듯 짧게 멈춰요."]
+        [
+          "Short o (LOT)",
+          "mop, not, spot, drop",
+          "US는 입을 벌리고 입술을 둥글게 하지 않는다. UK는 입술을 약간 둥글게 한다. dog, log, fog 등은 US /ɔ/도 허용되며 on도 지역차가 있다. US: /ɑ/ / UK: /ɒ/"
+        ],
+        [
+          "Short i",
+          "tip, drip, it, is",
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
+        ],
+        [
+          "Final consonants",
+          "tip, mop, wet, not",
+          "입술 또는 혀끝으로 막아 끝소리를 유지한다. 파열이 약하거나 없을 수 있지만 뒤에 모음을 넣지 않는다. US·UK: /p/, /t/"
+        ]
       ],
       "expression": "Sound surprised on “Tip, tip!”, make a mopping motion on each “mop”, and finish with a proud smile.",
-      "practice": ["mop", "not", "spot", "drop"],
+      "practice": [
+        "mop",
+        "not",
+        "spot",
+        "drop"
+      ],
       "events": []
     },
     "2": {
@@ -41,15 +101,78 @@
         "Leo *laughed* | and *forgot* | all about his hair.",
         "It *turned out* | to be his *favorite* picture! ↘"
       ],
-      "targets": ["brushed", "puffed", "gasped", "pressed", "popped", "camera", "laughed", "picture"],
-      "vocab": [["picture day", "학교 사진 찍는 날"], ["brushed", "빗었다"], ["neatly", "단정하게"], ["puffed up", "부풀어 오르게 했다"], ["bird's nest", "새 둥지"], ["gasped", "헉 하고 놀랐다"], ["pressed down", "꾹 눌렀다"], ["popped back up", "다시 툭 튀어 올랐다"], ["laughed", "웃었다"]],
+      "targets": [
+        "brushed",
+        "puffed",
+        "gasped",
+        "pressed",
+        "popped",
+        "camera",
+        "laughed",
+        "picture"
+      ],
+      "vocab": [
+        [
+          "picture day",
+          "학교 사진 찍는 날"
+        ],
+        [
+          "brushed",
+          "빗었다"
+        ],
+        [
+          "neatly",
+          "단정하게"
+        ],
+        [
+          "puffed up",
+          "부풀어 오르게 했다"
+        ],
+        [
+          "bird's nest",
+          "새 둥지"
+        ],
+        [
+          "gasped",
+          "헉 하고 놀랐다"
+        ],
+        [
+          "pressed down",
+          "꾹 눌렀다"
+        ],
+        [
+          "popped back up",
+          "다시 툭 튀어 올랐다"
+        ],
+        [
+          "laughed",
+          "웃었다"
+        ]
+      ],
       "sounds": [
-        ["-ed as /t/", "brushed, puffed, gasped, popped", "sh, f, s, p 뒤의 -ed는 짧은 t 소리예요. '브러쉬드'가 아니라 '브러쉬트'처럼 한 박자로 끝내요."],
-        ["laughed", "laughed, laugh", "gh가 f 소리가 나요. laughed는 '래프트'처럼 한 박자로 읽어요."],
-        ["ch in cheese", "cheese, cheek, chin", "ch는 입술을 앞으로 내밀고 '치', ee는 입꼬리를 옆으로 당겨 길게 '이-' 해요."]
+        [
+          "-ed /t/",
+          "brushed, puffed, gasped, popped",
+          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+        ],
+        [
+          "laugh(ed)",
+          "laughed, laugh",
+          "gh는 이 단어에서 /f/. 무성 /f/ 뒤 -ed는 /t/. US와 UK의 모음 차이를 허용한다. US: /læf/, /læft/ / UK: /lɑːf/, /lɑːft/"
+        ],
+        [
+          "ch sound",
+          "cheese, cheek, chin",
+          "혀 앞에서 막았다가 마찰을 내며 푼다. cheese의 끝은 /z/이다. 뒤에 /i/를 더하지 않는다. US·UK: /tʃ/"
+        ]
       ],
       "expression": "Gasp with surprise on “Oh no!”, push down with your hands, and smile big on “Say cheese!”",
-      "practice": ["brushed /t/", "puffed /t/", "gasped /t/", "laughed /t/"],
+      "practice": [
+        "brushed /t/",
+        "puffed /t/",
+        "gasped /t/",
+        "laughed /t/"
+      ],
       "events": []
     },
     "3": {
@@ -70,15 +193,82 @@
         "Just stand with your *back* to the sun | and spray a fine *mist*. ↘",
         "Science can be *beautiful*! ↘"
       ],
-      "targets": ["rainbow", "colors", "mix", "raindrops", "bend", "violet", "behind", "mist"],
-      "vocab": [["rainbow", "무지개"], ["mix", "섞인 것, 혼합"], ["raindrops", "빗방울"], ["bend", "꺾다, 휘게 하다"], ["spread out", "펼쳐지다"], ["violet", "보라색"], ["indigo", "남색"], ["behind", "~의 뒤에"], ["garden hose", "정원용 물 호스"], ["mist", "아주 고운 물방울, 물안개"]],
+      "targets": [
+        "rainbow",
+        "colors",
+        "mix",
+        "raindrops",
+        "bend",
+        "violet",
+        "behind",
+        "mist"
+      ],
+      "vocab": [
+        [
+          "rainbow",
+          "무지개"
+        ],
+        [
+          "mix",
+          "섞인 것, 혼합"
+        ],
+        [
+          "raindrops",
+          "빗방울"
+        ],
+        [
+          "bend",
+          "꺾다, 휘게 하다"
+        ],
+        [
+          "spread out",
+          "펼쳐지다"
+        ],
+        [
+          "violet",
+          "보라색"
+        ],
+        [
+          "indigo",
+          "남색"
+        ],
+        [
+          "behind",
+          "~의 뒤에"
+        ],
+        [
+          "garden hose",
+          "정원용 물 호스"
+        ],
+        [
+          "mist",
+          "아주 고운 물방울, 물안개"
+        ]
+      ],
       "sounds": [
-        ["Compound words", "RAIN-bow, RAIN-drops, SUN-light", "두 단어가 합쳐진 말은 앞 단어를 세게 읽어요: RAIN-bow (레인보우의 '레인'을 강하게)."],
-        ["v in violet", "violet, very, five", "v는 윗니를 아랫입술에 살짝 대고 목을 울려요. '바이올렛'처럼 b로 읽지 마요."],
-        ["List intonation", "orange↗, yellow↗, green↗, blue↗, and indigo↘", "여러 개를 나열할 때는 앞의 단어들은 살짝 올리고, 마지막 단어만 내려요."]
+        [
+          "Compound stress",
+          "RAINbow, RAINdrops, SUNlight",
+          "예시 복합명사는 앞 요소에 주강세가 흔하다. 모든 복합어에 적용하지 말고 문맥 및 단어별 강세를 확인한다. US·UK: ˈ (주강세)"
+        ],
+        [
+          "v / b",
+          "violet, very, five",
+          "/v/는 윗니와 아랫입술 사이 마찰+성대 진동, /b/는 두 입술을 닫았다가 연다. 별도 모음을 넣지 않는다. US·UK: /v/ ~ /b/"
+        ],
+        [
+          "List intonation",
+          "orange, yellow, green, blue, and indigo",
+          "나열 중간은 상승 또는 유지, 완료되는 마지막 항목은 하강이 흔하다. 모든 항목에 강제하지 않는다. US·UK: 억양·운율"
+        ]
       ],
       "expression": "Start with wonder on “a rainbow!”, explain the middle like a science teacher, and end with a warm, amazed voice.",
-      "practice": ["rainbow", "violet", "indigo", "sunlight"],
+      "practice": [
+        "rainbow",
+        "violet",
+        "indigo",
+        "sunlight"
+      ],
       "events": []
     },
     "4": {
@@ -101,15 +291,77 @@
         "Soon, | their whole table was *sharing* bites | and telling *stories* | about their families' favorite foods.",
         "Jun *still* held his lunch box | on the way to school— | but now he held it | *proudly*. ↘"
       ],
-      "targets": ["tightly", "pointed", "hide", "quietly", "seaweed", "offered", "chewed", "proudly"],
-      "vocab": [["tightly", "꽉, 단단히"], ["pointed at", "~을 가리켰다"], ["cheeks", "볼, 뺨"], ["hide", "숨기다"], ["quietly", "조용히, 작은 목소리로"], ["seaweed", "김, 해초"], ["offered", "(먹어 보라고) 권했다"], ["chewed", "씹었다"], ["proudly", "자랑스럽게"]],
+      "targets": [
+        "tightly",
+        "pointed",
+        "hide",
+        "quietly",
+        "seaweed",
+        "offered",
+        "chewed",
+        "proudly"
+      ],
+      "vocab": [
+        [
+          "tightly",
+          "꽉, 단단히"
+        ],
+        [
+          "pointed at",
+          "~을 가리켰다"
+        ],
+        [
+          "cheeks",
+          "볼, 뺨"
+        ],
+        [
+          "hide",
+          "숨기다"
+        ],
+        [
+          "quietly",
+          "조용히, 작은 목소리로"
+        ],
+        [
+          "seaweed",
+          "김, 해초"
+        ],
+        [
+          "offered",
+          "(먹어 보라고) 권했다"
+        ],
+        [
+          "chewed",
+          "씹었다"
+        ],
+        [
+          "proudly",
+          "자랑스럽게"
+        ]
+      ],
       "sounds": [
-        ["Character voices", "“What is that?” (curious), “It's... gimbap,” (shy), “That's so cool!” (excited)", "해설은 차분하게, 에이바의 질문은 궁금하게, 준은 처음엔 작고 수줍게, “That's so cool!”은 신나게 읽어요."],
-        ["-ly adverbs", "TIGHT-ly, QUI-et-ly, PROUD-ly", "-ly는 약하고 짧게 '리'. 강세는 앞부분에 둬요. quietly는 세 박자 QUI-et-ly예요."],
-        ["th in that, the", "that, the, breath", "혀끝을 윗니 사이로 살짝 내밀어요. that은 '댓'이 아니고, breath 끝은 바람만 '스-' 나와요."]
+        [
+          "Character voice",
+          "What is that? / It's gimbap / That's so cool!",
+          "화자의 감정과 상황에 맞게 피치, 속도, 강도를 조절한다. 표준 억양은 한 가지로 고정하지 않는다. US·UK: 억양·운율"
+        ],
+        [
+          "-ly adverbs",
+          "TIGHTly, QUIetly, PROUDly",
+          "-ly는 약한 /li/이고 어근의 강세를 보통 유지한다. quietly는 /ˈkwaɪətli/ 세 음절이 기본이다. US·UK: /li/"
+        ],
+        [
+          "th sounds",
+          "that, the, breath",
+          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
+        ]
       ],
       "expression": "Let your voice grow from nervous and quiet to warm and proud as Jun makes a new friend.",
-      "practice": ["“What is that?” (curious)", "“It's... gimbap,” (shy)", "“That's so cool!” (excited)"],
+      "practice": [
+        "“What is that?” (curious)",
+        "“It's... gimbap,” (shy)",
+        "“That's so cool!” (excited)"
+      ],
       "events": [
         "Jun held his lunch box tightly on his first day at a new school.",
         "His mom had made gimbap for his lunch that morning.",

@@ -76,17 +76,17 @@
         [
           "Short i",
           "pins, six, hit, it, big",
-          "입을 옆으로 살짝 벌리고 짧게 '이': pin '핀', six '식스'. 길게 '이-'로 늘이지 않아요."
+          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
         ],
         [
           "Short e",
           "set, ten, red, left",
-          "입을 조금 벌리고 짧게 '에': ten '텐', red '레드'. '이'나 '애'로 읽지 않아요."
+          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
         ],
         [
-          "Ending blends ft / st / mp",
-          "left, fast, jump",
-          "끝의 두 자음을 모두 살짝 소리 내요: left '레프트', fast '패스트', jump '점프'. 마지막 t·p를 빼먹지 않아요."
+          "Consonant sequences",
+          "left, fast (US /æ/, UK /ɑː/), jump",
+          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군 fast: US /fæst/, UK /fɑːst/. left /lɛft/, jump /dʒʌmp/."
         ]
       ],
       "expression": "Count calmly on “Dad and I set up ten pins,” say “Roll, ball, roll!” like a cheer, make each “Bam!” short and loud, let “Can I hit them?” rise with hope, speed up on “I roll it fast,” and end with a big, happy shout on “All ten are down!”",
@@ -177,19 +177,19 @@
       ],
       "sounds": [
         [
-          "-ed three ways",
-          "added, counted / pressed, looked / opened, stayed",
-          "t·d 뒤는 '이드' (added '애디드'), s·k 소리 뒤는 짧은 't' (pressed '프레스트', looked '룩트'), 그 밖에는 'd' (opened '오우펀드', stayed '스테이드')."
+          "Regular past -ed",
+          "pressed, looked / opened, stayed / added, counted",
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/ added /ˈædɪd/, counted /ˈkaʊntɪd/; pressed /prɛst/, looked /lʊkt/; opened US /ˈoʊpənd/, UK /ˈəʊpənd/; stayed /steɪd/."
         ],
         [
-          "Long o (o / ow / oa)",
+          "Long o (GOAT)",
           "no, snowy, groaned, hold",
-          "입술을 둥글게 모으며 '오우': no '노우', snowy '스노우이', groaned '그로운드'. 짧게 '오'로 끊지 않아요."
+          "한 음절 안에서 모음이 이동한다. US와 UK의 시작 모음이 다르며 한글 오우를 강제하지 않는다. US: /oʊ/ / UK: /əʊ/"
         ],
         [
           "Soft c and soft g",
-          "icing / gingerbread",
-          "c 뒤에 i·e가 오면 's' 소리 (icing '아이싱'), g 뒤에 i·e가 오면 '쥐' 소리가 많아요 (gingerbread '진저r브레드')."
+          "icing / gingerbread (g 두 개 모두 /dʒ/)",
+          "icing /ˈaɪsɪŋ/, gingerbread US /ˈdʒɪndʒɚbrɛd/, UK /ˈdʒɪndʒəbrɛd/. c는 /s/, 두 g는 /dʒ/. get, give, girl은 예외 /ɡ/. US·UK: /s/, /dʒ/"
         ]
       ],
       "expression": "Start in a cozy storyteller voice, sound pleased and confident on “So far, so good!”, slow down as the roof slides and lands, make Leo's “Oh, no!” a loud, groaning cry, give Ava a cheerful, giggly voice with a clever plan, count calmly and then sound proud on “it stayed up!”, and end with a sly, hopeful question on “Can we eat the extras?”",
@@ -287,19 +287,19 @@
       ],
       "sounds": [
         [
-          "Y at the end (long e)",
+          "Unstressed final y",
           "tummy, funny, heavy, bunny",
-          "단어 끝의 y는 짧은 '이' 소리: tummy '터미', funny '퍼니', heavy '헤비'. '와이'로 읽지 않아요."
+          "tummy, funny, heavy, bunny 끝의 약한 /i/. /ɪ/와 같은 것으로 설명하지 않으며 y가 항상 /i/인 것은 아니다. US·UK: /i/"
         ],
         [
-          "Long o (o / ow / o_e)",
-          "pillow, borrow, own, told, woke, home",
-          "입술을 둥글게 모으며 '오우': pillow '필로우', told '토울드', woke '워우크'. 짧게 '오'로 끊지 않아요."
+          "Long o (GOAT)",
+          "pillow, borrow, own, told, woke, home (borrow 첫 모음도 방언 차이)",
+          "한 음절 안에서 모음이 이동한다. US와 UK의 시작 모음이 다르며 한글 오우를 강제하지 않는다. US: /oʊ/ / UK: /əʊ/ borrow US /ˈbɑroʊ/ (또는 /ˈbɔroʊ/), UK /ˈbɒrəʊ/."
         ],
         [
-          "Two sounds of c",
+          "c spelling",
           "cousin, popcorn / noticed, success",
-          "c 뒤에 a·o·u가 오면 'k' (cousin '커즌'), e·i가 오면 's' (noticed '노우티스트'). success는 두 소리가 다 있어요: '썩세스'."
+          "c는 보통 /k/, e·i·y 앞에서는 흔히 /s/. circle 첫 c는 /s/, 둘째 c는 /k/; success는 /k/와 /s/. delicious의 ci는 /ʃ/. 예외를 단어별 확인한다. US·UK: /k/, /s/, /ʃ/"
         ]
       ],
       "expression": "Begin in a bright, excited voice as you pack and play, then slow down and get softer when the lights go off and the room looks strange, sound worried on “I had left my stuffed bear, Pudding, at home!”, make June's “Are you okay?” a gentle, caring whisper that rises, sound relieved and warm when June lends her bunny, read the jokes line sleepily, and end proud and happy on “My first sleepover was a success!”",
@@ -413,19 +413,19 @@
       ],
       "sounds": [
         [
-          "aw",
+          "THOUGHT vowel",
           "saws, sawdust, straw",
-          "입을 크게 벌리고 '아'와 '오' 사이 소리: saw '쏘-', straw '스트로-'. '사우'로 읽지 않아요."
+          "saw, straw는 UK /ɔː/. US에서는 cot–caught 합류 여부에 따라 /ɔ/ 또는 /ɑ/. /aʊ/가 아니다. US: /ɔ/ 또는 /ɑ/ / UK: /ɔː/"
         ],
         [
-          "Soft c",
+          "c spelling",
           "ice, icehouses, space, replaced",
-          "c 뒤에 e·i가 오면 's' 소리: ice '아이스', space '스페이스'. '아이크'로 읽지 않아요."
+          "c는 보통 /k/, e·i·y 앞에서는 흔히 /s/. circle 첫 c는 /s/, 둘째 c는 /k/; success는 /k/와 /s/. delicious의 ci는 /ʃ/. 예외를 단어별 확인한다. US·UK: /k/, /s/, /ʃ/"
         ],
         [
-          "-ed three ways",
-          "needed / checked, packed, chased, replaced / delivered, disappeared",
-          "t·d 뒤는 '이드' (needed '니-디드'), k·s 소리 뒤는 짧은 't' (packed '팩트', replaced '리플레이스트'), 그 밖에는 'd' (delivered '딜리버r드')."
+          "Regular past -ed",
+          "checked, packed, chased, replaced / delivered, disappeared / needed",
+          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
         ]
       ],
       "expression": "Read like a friendly history guide: start casually on today's refrigerator, sound surprised on “there were no refrigerators at all,” ask “How did people keep milk and meat fresh?” as a real question and answer it with excitement, read the cutting and packing lines with steady, hardworking energy, sound amazed on “all the way into summer!”, smile through the iceman and the children chasing the wagon, and end with warm respect on “remember the hardworking ice harvesters!”",
