@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Day 34 · Evergreens: Green All Winter Long · E&amp;L Audio</title><meta name="robots" content="noindex"><style>
+:root{--bg:#FBF8F2;--card:#fff;--ink:#22252B;--mut:#6B6F78;--line:#E6E1D6;--acc:#2F5D8A;--chip:#EEF2F7}
+@media (prefers-color-scheme:dark){:root{--bg:#16181C;--card:#1F2228;--ink:#ECEDEF;--mut:#A3A7AF;--line:#30343B;--acc:#8DB4E0;--chip:#262B33}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:20px 16px 40px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--acc);font-size:14px;letter-spacing:.02em}
+.brand a{color:inherit;text-decoration:none}
+h1{font-size:24px;line-height:1.25;margin:14px 0 4px}.sub{color:var(--mut);margin:0 0 18px;font-size:14px}
+.tabs{display:flex;gap:8px;margin:0 0 14px}.tabs button{flex:1;padding:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:600 15px inherit;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;margin:0 0 12px}
+.card h2{font-size:16px;margin:0 0 2px}.card p{margin:0 0 10px;color:var(--mut);font-size:13px}
+audio{width:100%}.text{white-space:pre-line;background:var(--chip);border-radius:12px;padding:14px;font-size:17px;line-height:1.8}
+.list a{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin:0 0 8px;background:var(--card);color:var(--ink);text-decoration:none}
+.list a span{color:var(--mut);font-size:13px;margin-left:6px}
+h3{font-size:15px;margin:22px 0 8px;color:var(--acc)}
+footer{margin-top:28px;font-size:11px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px}
+</style></head><body><div class="wrap">
+<div class="brand"><a href="../../">📖 E&amp;Languages Audio</a></div><h1>Day 34 · Evergreens: Green All Winter Long</h1><p class="sub">Shadow &amp; Shine Daily · Level 4 Tree · 상록수: 겨울 내내 푸른 나무 · 2026-12-05</p><div class="tabs" role="tablist"><button data-acc="US" aria-selected="true">🇺🇸 American</button><button data-acc="UK" aria-selected="false">🇬🇧 British</button></div><section data-acc="US"><div class="card"><h2>Track 1 · Listen &amp; Shadow</h2><p>Listen 3 times, then speak WITH the audio.</p><audio controls preload="none" src="us-1.mp3"></audio></div><div class="card"><h2>Track 2 · Repeat</h2><p>Say each part in the pause, then the whole line.</p><audio controls preload="none" src="us-2.mp3"></audio></div><div class="card"><h2>Slow · Listen</h2><p>Slow speed for the first listen or for dictation.</p><audio controls preload="none" src="us-slow.mp3"></audio></div></section><section data-acc="UK" hidden><div class="card"><h2>Track 1 · Listen &amp; Shadow</h2><p>Listen 3 times, then speak WITH the audio.</p><audio controls preload="none" src="uk-1.mp3"></audio></div><div class="card"><h2>Track 2 · Repeat</h2><p>Say each part in the pause, then the whole line.</p><audio controls preload="none" src="uk-2.mp3"></audio></div><div class="card"><h2>Slow · Listen</h2><p>Slow speed for the first listen or for dictation.</p><audio controls preload="none" src="uk-slow.mp3"></audio></div></section><h3>My Shadow Text</h3><div class="text">In winter, / many trees stand bare, / their branches empty against the gray sky.
+But pines, spruces, and firs / stay green all year long.
+These trees are called evergreens. / How do they keep their needles / through the coldest months?
+In winter, the ground often freezes, / so roots can hardly get any water.
+Broad, flat leaves would lose too much water / into the dry winter air, / so many trees drop them in fall.
+Evergreen needles are different. / They are thin and narrow, / so less water can escape.
+Each needle is also covered / with a waxy coating, / like a raincoat that keeps water in.
+Inside the needles, / natural sugars work a bit like antifreeze, / helping to protect them from freezing.
+Their shape helps, too. / Many evergreens are shaped like cones, / with bendy branches that let heavy snow slide off.
+Because they keep their needles, / evergreens can make food from sunlight / on mild, sunny winter days.
+Evergreens do lose needles, / but only a few at a time. / One needle can last for several years.
+Evergreen forests are also cozy shelters. / Birds roost in the thick branches, / and deer rest beneath them, out of the wind.
+Squirrels and birds feast on the seeds / hidden inside the trees&#x27; cones.
+There is even one surprising exception. / The larch looks like an evergreen, / but its needles turn gold and fall every autumn!
+Next time you see a green tree in the snow, / you&#x27;ll know how it survives the cold!</div>
+<footer>© 2026 EnL_language. All rights reserved. For personal and classroom use only. Do not copy, share, or redistribute without permission.</footer></div><script>
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+ document.querySelectorAll('[data-acc]').forEach(s=>s.hidden=s.dataset.acc!==b.dataset.acc);
+ document.querySelectorAll('audio').forEach(a=>a.pause());
+ try{localStorage.setItem('acc',b.dataset.acc)}catch(e){}
+});
+try{const a=localStorage.getItem('acc');if(a){const b=document.querySelector('.tabs button[data-acc="'+a+'"]');b&&b.click()}}catch(e){}
+</script></body></html>

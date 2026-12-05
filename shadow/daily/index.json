@@ -856,5 +856,31 @@
         "genre": "Mystery"
       }
     }
+  },
+  {
+    "day": 34,
+    "date": "2026-12-05",
+    "levels": {
+      "1": {
+        "title": "Drip, Drip, Snowman!",
+        "topic": "two children run out to play in the snow, roll a big ball and a little ball, add two sticks for arms and a red hat on top, say hi to their snowman, then the sun gets hot and it melts drip by drip, and they say bye until the next snow (winter, play, weather)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "I Can See Your Feet!",
+        "topic": "Mia plays hide-and-seek with her little brother Sam; she covers her eyes and counts to ten, looks under the bed and behind the door, spots two small feet under the wiggling, giggling curtain, pretends not to know, and Sam jumps out shouting “Here I am!” and they laugh together (family, siblings, play, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Patjuk on the Longest Night",
+        "topic": "on Dongji, the Korean winter solstice and longest night of the year, a child makes patjuk (red bean porridge) with Halmeoni: cooking red beans until mushy, rolling little sticky rice balls by hand, dropping them in the bubbling pot until they float, learning that long ago people believed the red color chased bad luck away and the custom of eating one rice ball for each year of your age, and Halmeoni joking she would need a much bigger bowl (Korean culture, family, food, winter, holidays)",
+        "genre": "Personal narrative"
+      },
+      "4": {
+        "title": "Evergreens: Green All Winter Long",
+        "topic": "why evergreen trees such as pines, spruces and firs stay green in winter: frozen ground means roots can hardly get water, so broad leaves that lose water are dropped in fall while thin, narrow needles lose less water and have a waxy coating like a raincoat; natural sugars inside work a bit like antifreeze; cone shapes and bendy branches let heavy snow slide off; keeping needles lets them make food on mild sunny days; needles fall a few at a time and can last several years; evergreen forests shelter roosting birds and resting deer, and squirrels and birds eat the seeds in their cones; the larch is a surprising exception whose needles turn gold and fall every autumn (plants, science, seasons, winter, nature)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
