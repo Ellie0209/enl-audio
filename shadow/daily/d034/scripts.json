@@ -1,0 +1,491 @@
+{
+    "day": 34,
+    "date": "2026-12-05",
+    "scripts": {
+        "1": {
+            "title": "Drip, Drip, Snowman!",
+            "title_kr": "\ub611, \ub611, \ub208\uc0ac\ub78c!",
+            "genre": "Pattern text",
+            "topic": "two children run out to play in the snow, roll a big ball and a little ball, add two sticks for arms and a red hat on top, say hi to their snowman, then the sun gets hot and it melts drip by drip, and they say bye until the next snow (winter, play, weather)",
+            "lines": [
+                "*Snow*! | We *run* out to *play*. \u2198",
+                "We *roll* a *big* *ball*. | We *roll* a *little* *ball*. \u2198",
+                "We *add* two *sticks* for *arms* | and a *red* *hat* on *top*. \u2198",
+                "*Hi*, *Snowman*! | Do you *like* your *hat*? \u2197",
+                "Then the *sun* gets *hot*. | *Drip*, *drip*, *drip*! \u2198",
+                "*Bye*, *Snowman*! | *See* you *next* *snow*! \u2198"
+            ],
+            "targets": [
+                "run",
+                "roll",
+                "big",
+                "sticks",
+                "red",
+                "hat",
+                "top",
+                "sun",
+                "drip"
+            ],
+            "vocab": [
+                [
+                    "snow",
+                    "\ub208"
+                ],
+                [
+                    "play",
+                    "\ub180\ub2e4"
+                ],
+                [
+                    "roll",
+                    "\uad74\ub9ac\ub2e4"
+                ],
+                [
+                    "big",
+                    "\ud070"
+                ],
+                [
+                    "little",
+                    "\uc791\uc740"
+                ],
+                [
+                    "add",
+                    "\ub354\ud558\ub2e4, \ubd99\uc774\ub2e4"
+                ],
+                [
+                    "stick",
+                    "\ub9c9\ub300\uae30, \ub098\ubb47\uac00\uc9c0"
+                ],
+                [
+                    "arm",
+                    "\ud314"
+                ],
+                [
+                    "top",
+                    "\ub9e8 \uc704, \uaf2d\ub300\uae30"
+                ],
+                [
+                    "snowman",
+                    "\ub208\uc0ac\ub78c"
+                ],
+                [
+                    "hot",
+                    "\ub728\uac70\uc6b4, \ub354\uc6b4"
+                ],
+                [
+                    "drip",
+                    "\ub611\ub611 \ub5a8\uc5b4\uc9c0\ub2e4"
+                ]
+            ],
+            "sounds": [
+                [
+                    "Short i",
+                    "big, sticks, drip, little",
+                    "\uc785\uc744 \uc0b4\uc9dd \ubc8c\ub9ac\uace0 \uc9e7\uac8c '\uc774': big '\ube45', drip '\ub4dc\ub9bd'. \uae38\uac8c '\uc774-'\ub85c \ub298\uc774\uc9c0 \uc54a\uc544\uc694."
+                ],
+                [
+                    "Short o",
+                    "hot, top",
+                    "\uc785\uc744 \ub3d9\uadf8\ub797\uac8c \ud06c\uac8c \ubc8c\ub9ac\uace0 \uc9e7\uac8c '\uc544': hot '\ud56b', top '\ud0d1'. '\uc624'\ub85c \uc77d\uc9c0 \uc54a\uc544\uc694."
+                ],
+                [
+                    "Long o (o / ow)",
+                    "roll, snow, Snowman",
+                    "'\uc624'\uc5d0\uc11c '\uc6b0'\ub85c \ubbf8\ub044\ub7ec\uc9c0\ub4ef '\uc624\uc6b0': snow '\uc2a4\ub178\uc6b0', roll '\ub85c\uc6b8'. \uc9e7\uac8c '\uc624'\ub85c \ub04a\uc9c0 \uc54a\uc544\uc694."
+                ]
+            ],
+            "expression": "Shout \u201cSnow!\u201d with big, happy surprise, read the rolling lines with a steady, pushing rhythm and make \u201cbig\u201d sound big and \u201clittle\u201d sound small, say \u201cHi, Snowman!\u201d in a friendly greeting and let \u201cDo you like your hat?\u201d rise like a real question, slow down and sound a little sad on \u201cDrip, drip, drip!\u201d, and end with a cheerful wave on \u201cSee you next snow!\u201d",
+            "practice": [
+                "We run out to play.",
+                "We roll a big ball.",
+                "We add two sticks for arms and a red hat on top.",
+                "Hi, Snowman! Do you like your hat?",
+                "Bye, Snowman! See you next snow!"
+            ],
+            "events": []
+        },
+        "2": {
+            "title": "I Can See Your Feet!",
+            "title_kr": "\ub124 \ubc1c\uc774 \ubcf4\uc5ec!",
+            "genre": "Story",
+            "topic": "Mia plays hide-and-seek with her little brother Sam; she covers her eyes and counts to ten, looks under the bed and behind the door, spots two small feet under the wiggling, giggling curtain, pretends not to know, and Sam jumps out shouting \u201cHere I am!\u201d and they laugh together (family, siblings, play, humor)",
+            "lines": [
+                "Mia *played* *hide-and-seek* | with her *little* *brother*, *Sam*. \u2198",
+                "She *covered* her *eyes* | and *counted* to *ten*. \u2198",
+                "\u201c*Ready* or *not*, | *here* I *come*!\u201d she *called*. \u2198",
+                "Mia *looked* under the *bed*. | She *checked* behind the *door*. \u2198",
+                "Then she *spotted* two *small* *feet* | under the *curtain*. \u2198",
+                "The *curtain* *wiggled*. | *Somebody* *giggled*. \u2198",
+                "\u201cIs *Sam* in the *kitchen*?\u201d \u2197 | Mia *asked* with a *smile*. \u2198",
+                "Sam *jumped* *out*. | \u201c*Here* I *am*!\u201d he *shouted*, | and they *laughed* and *laughed*. \u2198"
+            ],
+            "targets": [
+                "played",
+                "covered",
+                "counted",
+                "called",
+                "looked",
+                "checked",
+                "spotted",
+                "giggled",
+                "jumped"
+            ],
+            "vocab": [
+                [
+                    "hide-and-seek",
+                    "\uc228\ubc14\uaf2d\uc9c8"
+                ],
+                [
+                    "cover",
+                    "\uac00\ub9ac\ub2e4"
+                ],
+                [
+                    "count",
+                    "(\uc218\ub97c) \uc138\ub2e4"
+                ],
+                [
+                    "ready",
+                    "\uc900\ube44\ub41c"
+                ],
+                [
+                    "call",
+                    "\ubd80\ub974\ub2e4, \uc678\uce58\ub2e4"
+                ],
+                [
+                    "check",
+                    "\ud655\uc778\ud558\ub2e4, \uc0b4\ud3b4\ubcf4\ub2e4"
+                ],
+                [
+                    "behind",
+                    "~ \ub4a4\uc5d0"
+                ],
+                [
+                    "spot",
+                    "\ubc1c\uacac\ud558\ub2e4, \ucc3e\uc544\ub0b4\ub2e4"
+                ],
+                [
+                    "curtain",
+                    "\ucee4\ud2bc"
+                ],
+                [
+                    "wiggle",
+                    "\uaf3c\uc9c0\ub77d\uac70\ub9ac\ub2e4, \ud754\ub4e4\ub9ac\ub2e4"
+                ],
+                [
+                    "giggle",
+                    "\ud0a5\ud0a5 \uc6c3\ub2e4"
+                ],
+                [
+                    "jump out",
+                    "\ud280\uc5b4\ub098\uc624\ub2e4"
+                ]
+            ],
+            "sounds": [
+                [
+                    "-ed three ways",
+                    "counted, spotted, shouted / looked, checked, asked, jumped, laughed / played, covered, called, wiggled, giggled",
+                    "t\u00b7d \ub4a4\ub294 '\uc774\ub4dc' (counted '\uce74\uc6b4\ud2f0\ub4dc'), k\u00b7p\u00b7f \uc18c\ub9ac \ub4a4\ub294 \uc9e7\uc740 't' (looked '\ub8e9\ud2b8', jumped '\uc810\ud504\ud2b8', laughed '\ub798\ud504\ud2b8'), \uadf8 \ubc16\uc5d0\ub294 'd' (played '\ud50c\ub808\uc774\ub4dc', giggled '\uae30\uae00\ub4dc')."
+                ],
+                [
+                    "Long e (ee / ea / y)",
+                    "seek, feet, see, ready",
+                    "seek\u00b7feet\uc758 ee\ub294 \uc785\uc744 \uc606\uc73c\ub85c \ub2f9\uae30\uace0 \uae38\uac8c '\uc774-': seek '\uc2dc-\ud06c', feet '\ud53c-\ud2b8'. ready\uc758 \ub05d y\ub3c4 '\uc774' \uc18c\ub9ac\uc608\uc694."
+                ],
+                [
+                    "Short i",
+                    "wiggled, giggled, little, kitchen",
+                    "\uc785\uc744 \uc0b4\uc9dd \ubc8c\ub9ac\uace0 \uc9e7\uac8c '\uc774': wiggle '\uc704\uae00', kitchen '\ud0a4\uce5c'. \uae38\uac8c \ub298\uc774\uc9c0 \uc54a\uc544\uc694."
+                ]
+            ],
+            "expression": "Begin in a playful storyteller voice, count slowly like a real game, call \u201cReady or not, here I come!\u201d in a loud, sing-song voice, read the searching lines with a curious, sneaky tone, slow down and sound like you've found a secret on \u201ctwo small feet,\u201d make \u201cwiggled\u201d and \u201cgiggled\u201d bouncy and funny, let Mia's question rise with pretend surprise, and end with Sam's big, proud \u201cHere I am!\u201d and lots of laughter",
+            "practice": [
+                "She covered her eyes and counted to ten.",
+                "Ready or not, here I come!",
+                "Then she spotted two small feet under the curtain.",
+                "Is Sam in the kitchen?",
+                "Here I am!"
+            ],
+            "events": []
+        },
+        "3": {
+            "title": "Patjuk on the Longest Night",
+            "title_kr": "\uac00\uc7a5 \uae34 \ubc24\uc758 \ud325\uc8fd",
+            "genre": "Personal narrative",
+            "topic": "on Dongji, the Korean winter solstice and longest night of the year, a child makes patjuk (red bean porridge) with Halmeoni: cooking red beans until mushy, rolling little sticky rice balls by hand, dropping them in the bubbling pot until they float, learning that long ago people believed the red color chased bad luck away and the custom of eating one rice ball for each year of your age, and Halmeoni joking she would need a much bigger bowl (Korean culture, family, food, winter, holidays)",
+            "lines": [
+                "*Tonight* is *Dongji*, | the *longest* *night* of the *whole* *year*. \u2198",
+                "*Halmeoni* says it is *time* to make *patjuk*, | a *warm* *red* *bean* *porridge*. \u2198",
+                "*First*, she *cooks* the *red* *beans* | until they are *soft* and *mushy*. \u2198",
+                "*Then* we *mix* *sticky* *rice* *flour* with *water* | and *roll* *tiny* *balls* in our *hands*. \u2198",
+                "My *rice* *balls* are *lumpy*, | but Halmeoni *says* they are *perfect*. \u2198",
+                "We *drop* them into the *bubbling* *pot*, | and they *float* to the *top* when they are *done*. \u2198",
+                "\u201c*Why* is the *porridge* *red*?\u201d I *ask*. \u2198",
+                "\u201c*Long* *ago*, people *believed* | the *red* *color* *chased* *bad* *luck* *away*,\u201d | she *says*. \u2198",
+                "Then she *tells* me *another* *custom*: | *eat* *one* *rice* *ball* | for *each* *year* of your *age*. \u2198",
+                "I am *eight*, | so I *count* *eight* *chewy* *balls* into my *bowl*. \u2198",
+                "Halmeoni *laughs*. | \u201cI would *need* a *much* *bigger* *bowl*!\u201d \u2198",
+                "*Outside*, the *long* *night* is *cold* and *dark*, | but our *kitchen* feels *warm* and *bright*. \u2198"
+            ],
+            "targets": [
+                "longest",
+                "porridge",
+                "beans",
+                "sticky",
+                "flour",
+                "lumpy",
+                "float",
+                "believed",
+                "custom"
+            ],
+            "vocab": [
+                [
+                    "Dongji",
+                    "\ub3d9\uc9c0 (\uc77c \ub144 \uc911 \ubc24\uc774 \uac00\uc7a5 \uae34 \ub0a0)"
+                ],
+                [
+                    "longest",
+                    "\uac00\uc7a5 \uae34"
+                ],
+                [
+                    "Halmeoni",
+                    "\ud560\uba38\ub2c8 (\ud55c\uad6d\uc5b4)"
+                ],
+                [
+                    "red bean",
+                    "\ud325"
+                ],
+                [
+                    "porridge",
+                    "\uc8fd"
+                ],
+                [
+                    "mushy",
+                    "\ubb3c\ucef9\ud55c, \ud479 \ubb34\ub978"
+                ],
+                [
+                    "sticky rice flour",
+                    "\ucc39\uc300\uac00\ub8e8"
+                ],
+                [
+                    "roll",
+                    "(\uc190\uc73c\ub85c) \uad74\ub824 \ube5a\ub2e4"
+                ],
+                [
+                    "lumpy",
+                    "\uc6b8\ud241\ubd88\ud241\ud55c"
+                ],
+                [
+                    "perfect",
+                    "\uc644\ubcbd\ud55c"
+                ],
+                [
+                    "bubbling",
+                    "\ubcf4\uae00\ubcf4\uae00 \ub053\ub294"
+                ],
+                [
+                    "float",
+                    "(\ubb3c\uc5d0) \ub728\ub2e4"
+                ],
+                [
+                    "believe",
+                    "\ubbff\ub2e4"
+                ],
+                [
+                    "chase away",
+                    "\ucad3\uc544\ub0b4\ub2e4"
+                ],
+                [
+                    "bad luck",
+                    "\ub098\uc05c \uc6b4, \uc561\uc6b4"
+                ],
+                [
+                    "custom",
+                    "\ud48d\uc2b5"
+                ],
+                [
+                    "chewy",
+                    "\ucac4\uae43\ud55c"
+                ]
+            ],
+            "sounds": [
+                [
+                    "Short u",
+                    "mushy, lumpy, luck, bubbling, much",
+                    "\uc785\uc744 \uc0b4\uc9dd \ubc8c\ub9ac\uace0 \uc9e7\uac8c '\uc5b4': luck '\ub7ed', much '\uba38\uce58'. '\uc6b0'\ub85c \uc77d\uc9c0 \uc54a\uc544\uc694."
+                ],
+                [
+                    "Long o (o / oa / ow)",
+                    "roll, float, cold, bowl, ago",
+                    "'\uc624'\uc5d0\uc11c '\uc6b0'\ub85c \ubbf8\ub044\ub7ec\uc9c0\ub4ef '\uc624\uc6b0': float '\ud50c\ub85c\uc6b0\ud2b8', bowl '\ubcf4\uc6b8'. \uc9e7\uac8c '\uc624'\ub85c \ub04a\uc9c0 \uc54a\uc544\uc694."
+                ],
+                [
+                    "ch",
+                    "chased, chewy, each, much, kitchen",
+                    "\ud600\ub05d\uc744 \uc785\ucc9c\uc7a5\uc5d0 \ubd99\uc600\ub2e4\uac00 \ud130\ub728\ub9ac\uba70 '\ucde8': chewy '\uce04-\uc774', each '\uc774-\uce58'. '\ucbd4'\ub098 '\uc2a4'\ub85c \uc77d\uc9c0 \uc54a\uc544\uc694."
+                ]
+            ],
+            "expression": "Open in a calm, cozy storyteller voice on \u201cthe longest night of the whole year,\u201d say the Korean words Dongji, Halmeoni and patjuk clearly and proudly, read the cooking steps in order like a gentle recipe, sound a little shy on \u201cMy balls are lumpy\u201d and warm on \u201cperfect,\u201d let the bubbling pot line sound lively, ask \u201cWhy is the porridge red?\u201d with real curiosity, switch to Halmeoni's slow, wise voice for \u201cLong ago,\u201d count the eight balls carefully, make Halmeoni's \u201cmuch bigger bowl\u201d a playful joke, and end softly and warmly on \u201cwarm and bright\u201d",
+            "practice": [
+                "Tonight is Dongji, the longest night of the whole year.",
+                "We roll tiny balls in our hands.",
+                "They float to the top when they are done.",
+                "Why is the porridge red?",
+                "Eat one rice ball for each year of your age."
+            ],
+            "events": []
+        },
+        "4": {
+            "title": "Evergreens: Green All Winter Long",
+            "title_kr": "\uc0c1\ub85d\uc218: \uaca8\uc6b8 \ub0b4\ub0b4 \ud478\ub978 \ub098\ubb34",
+            "genre": "Nonfiction",
+            "topic": "why evergreen trees such as pines, spruces and firs stay green in winter: frozen ground means roots can hardly get water, so broad leaves that lose water are dropped in fall while thin, narrow needles lose less water and have a waxy coating like a raincoat; natural sugars inside work a bit like antifreeze; cone shapes and bendy branches let heavy snow slide off; keeping needles lets them make food on mild sunny days; needles fall a few at a time and can last several years; evergreen forests shelter roosting birds and resting deer, and squirrels and birds eat the seeds in their cones; the larch is a surprising exception whose needles turn gold and fall every autumn (plants, science, seasons, winter, nature)",
+            "lines": [
+                "In *winter*, | *many* *trees* stand *bare*, | their *branches* *empty* against the *gray* *sky*. \u2198",
+                "But *pines*, *spruces*, and *firs* | stay *green* all *year* *long*. \u2198",
+                "These trees are called *evergreens*. | *How* do they *keep* their *needles* | through the *coldest* *months*? \u2198",
+                "In *winter*, the *ground* often *freezes*, | so *roots* can *hardly* get any *water*. \u2198",
+                "*Broad*, *flat* *leaves* would *lose* too much *water* | into the *dry* winter *air*, | so *many* trees *drop* them in *fall*. \u2198",
+                "*Evergreen* *needles* are *different*. | They are *thin* and *narrow*, | so *less* *water* can *escape*. \u2198",
+                "Each *needle* is also *covered* | with a *waxy* *coating*, | like a *raincoat* that *keeps* water *in*. \u2198",
+                "*Inside* the needles, | *natural* *sugars* work a *bit* like *antifreeze*, | helping to *protect* them from *freezing*. \u2198",
+                "Their *shape* *helps*, *too*. | *Many* evergreens are *shaped* like *cones*, | with *bendy* *branches* that let *heavy* *snow* *slide* *off*. \u2198",
+                "Because they *keep* their *needles*, | evergreens can *make* *food* from *sunlight* | on *mild*, *sunny* winter *days*. \u2198",
+                "Evergreens *do* *lose* needles, | but *only* a *few* at a *time*. | *One* *needle* can *last* for *several* *years*. \u2198",
+                "Evergreen *forests* are also *cozy* *shelters*. | *Birds* *roost* in the *thick* *branches*, | and *deer* *rest* beneath them, out of the *wind*. \u2198",
+                "*Squirrels* and *birds* *feast* on the *seeds* | *hidden* inside the trees' *cones*. \u2198",
+                "There is even one *surprising* *exception*. | The *larch* *looks* like an evergreen, | but its *needles* turn *gold* and *fall* every *autumn*! \u2198",
+                "*Next* time you *see* a *green* tree in the *snow*, | you'll *know* *how* it *survives* the *cold*! \u2198"
+            ],
+            "targets": [
+                "evergreens",
+                "needles",
+                "freezes",
+                "narrow",
+                "escape",
+                "waxy",
+                "coating",
+                "shelters",
+                "exception"
+            ],
+            "vocab": [
+                [
+                    "bare",
+                    "\uc559\uc0c1\ud55c, \ud5d0\ubc97\uc740"
+                ],
+                [
+                    "branch",
+                    "\ub098\ubb47\uac00\uc9c0"
+                ],
+                [
+                    "spruce / fir",
+                    "\uac00\ubb38\ube44\ub098\ubb34 / \uc804\ub098\ubb34"
+                ],
+                [
+                    "evergreen",
+                    "\uc0c1\ub85d\uc218 (\ub298 \ud478\ub978 \ub098\ubb34)"
+                ],
+                [
+                    "needle",
+                    "\ubc14\ub298\uc78e (\uce68\uc5fd)"
+                ],
+                [
+                    "freeze",
+                    "\uc5bc\ub2e4"
+                ],
+                [
+                    "root",
+                    "\ubfcc\ub9ac"
+                ],
+                [
+                    "broad",
+                    "\ub113\uc740"
+                ],
+                [
+                    "narrow",
+                    "\uc881\uc740, \uac00\ub294"
+                ],
+                [
+                    "escape",
+                    "\ube60\uc838\ub098\uac00\ub2e4"
+                ],
+                [
+                    "waxy coating",
+                    "\ubc00\ub78d \uac19\uc740 \ub9c9"
+                ],
+                [
+                    "antifreeze",
+                    "\ubd80\ub3d9\uc561 (\uc5bc\uc9c0 \uc54a\uac8c \ud558\ub294 \ubb3c\uc9c8)"
+                ],
+                [
+                    "protect",
+                    "\ubcf4\ud638\ud558\ub2e4"
+                ],
+                [
+                    "bendy",
+                    "\uc798 \ud718\ub294"
+                ],
+                [
+                    "slide off",
+                    "\ubbf8\ub044\ub7ec\uc838 \ub5a8\uc5b4\uc9c0\ub2e4"
+                ],
+                [
+                    "mild",
+                    "\ud3ec\uadfc\ud55c, \uc628\ud654\ud55c"
+                ],
+                [
+                    "several",
+                    "\uba87\uba87\uc758, \uc5ec\ub7ec"
+                ],
+                [
+                    "shelter",
+                    "\uc27c\ud130, \ud53c\ub09c\ucc98"
+                ],
+                [
+                    "roost",
+                    "(\uc0c8\uac00) \uc549\uc544 \uc26c\ub2e4, \uc7a0\uc790\ub2e4"
+                ],
+                [
+                    "feast on",
+                    "~\uc744 \uc2e4\ucef7 \uba39\ub2e4"
+                ],
+                [
+                    "exception",
+                    "\uc608\uc678"
+                ],
+                [
+                    "larch",
+                    "\ub099\uc5fd\uc1a1"
+                ],
+                [
+                    "survive",
+                    "\uc0b4\uc544\ub0a8\ub2e4, \uacac\ub514\ub2e4"
+                ]
+            ],
+            "sounds": [
+                [
+                    "Long e (ee / ea)",
+                    "green, needles, keep, seeds, feast, beneath",
+                    "\uc785\uc744 \uc606\uc73c\ub85c \ub2f9\uae30\uace0 \uae38\uac8c '\uc774-': green '\uadf8\ub9ac-\uc778', feast '\ud53c-\uc2a4\ud2b8'. \uc9e7\uac8c '\uc774'\ub85c \ub04a\uc9c0 \uc54a\uc544\uc694."
+                ],
+                [
+                    "R-controlled ir / ur",
+                    "firs, birds, surprising, turn",
+                    "\ud600\ub97c \uc548\uc73c\ub85c \ub9d0\uba70 '\uc5b4r': birds '\ubc84r\uc988', turn '\ud130r\uc5b8'. '\uc774\ub974'\ub098 '\uc6b0\ub974'\ub85c \uc77d\uc9c0 \uc54a\uc544\uc694."
+                ],
+                [
+                    "Stress in long words",
+                    "EV\u00b7er\u00b7greens, ex\u00b7CEP\u00b7tion, sur\u00b7PRIS\u00b7ing, NAT\u00b7u\u00b7ral",
+                    "\uac15\uc138 \uc74c\uc808\ub9cc \ud06c\uace0 \uae38\uac8c, \ub098\uba38\uc9c0\ub294 \uc57d\ud558\uac8c: evergreens\ub294 \uc55e 'EV'\ub97c, exception\uc740 'CEP'\uc744, surprising\uc740 'PRIS'\ub97c \uc138\uac8c."
+                ]
+            ],
+            "expression": "Open with a quiet, wintry picture of bare branches and a gray sky, brighten your voice on \u201cstay green all year long,\u201d ask \u201cHow do they keep their needles?\u201d like a curious scientist, explain the water problem slowly and clearly, contrast broad leaves and narrow needles with a clear \u201cbut\u201d feeling, sound clever on \u201clike a raincoat\u201d and \u201clike antifreeze,\u201d make the snow slide off with a smooth, sliding voice, sound warm and cozy on the shelter lines, add real surprise on the larch exception, and finish with confident pride on \u201cyou'll know how it survives the cold!\u201d",
+            "practice": [
+                "These trees are called evergreens.",
+                "Evergreen needles are thin and narrow, so less water can escape.",
+                "Each needle is covered with a waxy coating, like a raincoat.",
+                "Many evergreens are shaped like cones.",
+                "There is even one surprising exception."
+            ],
+            "events": []
+        }
+    }
+}
