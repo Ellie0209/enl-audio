@@ -882,5 +882,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 35,
+    "date": "2026-12-06",
+    "levels": {
+      "1": {
+        "title": "Brush, Brush, Brush!",
+        "topic": "a child brushes their teeth at bedtime: a dab of toothpaste, brushing up, down, the top, the back and the front, swishing water and spitting it out, checking the teeth are clean with a big grin, and saying good night (routine, health, family)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "The Wobbly Gingerbread House",
+        "topic": "Ella and Dad make a gingerbread house; the roof wobbles, slips and crashes, Dad suggests waiting for the icing to get hard, they try again and the roof stays up, Ella adds candy buttons and a gumdrop path and asks to eat it, and Dad jokes maybe just one gumdrop (family, winter, food, patience, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Up, Up, and Away: How Hot Air Balloons Fly",
+        "topic": "how hot air balloons fly: the three parts (envelope, basket, burner), the burner's flame heats the air, hot air is lighter than cool air so it rises and lifts the balloon, the pilot uses the burner to go up and lets the air cool to come down, there is no steering wheel so the pilot changes height to find winds blowing in different directions, a chase crew follows in a truck, and calm, cool early mornings are the best time to fly (science, transportation, air)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Pickle Speaks Up",
+        "topic": "Sora understands almost everything in class but is too shy to speak English; when her teacher announces a favorite-thing share on Friday, she makes a sock puppet named Pickle from an old green sock, practices with him all week, and on Friday Pickle introduces her (she can write names in Hangul and draw cats that look real); the class laughs warmly, and the next week Sora raises her hand and answers in her own small voice without Pickle (school, feelings, courage, Korean students, friendship)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
