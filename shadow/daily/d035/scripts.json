@@ -1,0 +1,523 @@
+{
+    "day": 35,
+    "date": "2026-12-06",
+    "scripts": {
+        "1": {
+            "title": "Brush, Brush, Brush!",
+            "title_kr": "쓱쓱, 이를 닦아요!",
+            "genre": "Pattern text",
+            "topic": "a child brushes their teeth at bedtime: a dab of toothpaste, brushing up, down, the top, the back and the front, swishing water and spitting it out, checking the teeth are clean with a big grin, and saying good night (routine, health, family)",
+            "lines": [
+                "It is *bedtime*. | I *get* my *brush* | and a *dab* of *toothpaste*. ↘",
+                "*Brush* *up*. | *Brush* *down*. | *Brush* the *top*! ↘",
+                "*Brush* the *back*. | *Brush* the *front*. | *Brush*, *brush*, *brush*! ↘",
+                "*Swish* the *water*. | *Spit* it *out*. ↘",
+                "Are my *teeth* *clean*? ↗ | *Yes*! I *grin* a *big* *grin*. ↘",
+                "*Good* *night*, *teeth*! | *Good* *night*, *Mom*! ↘"
+            ],
+            "targets": [
+                "brush",
+                "dab",
+                "up",
+                "top",
+                "back",
+                "swish",
+                "spit",
+                "grin",
+                "big"
+            ],
+            "vocab": [
+                [
+                    "bedtime",
+                    "잘 시간"
+                ],
+                [
+                    "brush",
+                    "칫솔; 닦다"
+                ],
+                [
+                    "dab",
+                    "아주 조금 (묻힌 양)"
+                ],
+                [
+                    "toothpaste",
+                    "치약"
+                ],
+                [
+                    "up / down",
+                    "위로 / 아래로"
+                ],
+                [
+                    "top",
+                    "윗부분, 맨 위"
+                ],
+                [
+                    "back / front",
+                    "뒤쪽 / 앞쪽"
+                ],
+                [
+                    "swish",
+                    "(물을) 입 안에서 휘휘 돌리다"
+                ],
+                [
+                    "spit out",
+                    "뱉다"
+                ],
+                [
+                    "teeth",
+                    "이, 치아 (tooth의 복수)"
+                ],
+                [
+                    "clean",
+                    "깨끗한"
+                ],
+                [
+                    "grin",
+                    "활짝 웃다; 활짝 웃는 웃음"
+                ]
+            ],
+            "sounds": [
+                [
+                    "Short u",
+                    "brush, up, Mom",
+                    "입을 살짝 벌리고 짧게 '어': brush '브러쉬', up '업'. '우'로 읽지 않아요. Mom의 o도 짧게 '맘'에 가까워요."
+                ],
+                [
+                    "sh",
+                    "brush, swish",
+                    "입술을 앞으로 둥글게 내밀고 바람을 내보내며 '쉬-': brush '브러쉬', swish '스위쉬'. '시'나 '스'로 끊지 않아요."
+                ],
+                [
+                    "Short a / short i",
+                    "dab, back / spit, grin, big",
+                    "a는 입을 옆으로 크게 벌려 '애': dab '댑', back '백'. i는 짧게 '이': spit '스핏', grin '그린', big '빅'."
+                ]
+            ],
+            "expression": "Say “It is bedtime” in a calm, cozy voice, read the brushing lines with a quick, bouncy scrubbing rhythm, make “Swish the water” sound swishy and “Spit it out” short and funny, let “Are my teeth clean?” rise like a real question, answer “Yes!” with a big proud grin, and end softly and sleepily on “Good night, Mom!”",
+            "practice": [
+                "I get my brush.",
+                "Brush up. Brush down.",
+                "Swish the water. Spit it out.",
+                "Are my teeth clean?",
+                "Good night, Mom!"
+            ],
+            "events": []
+        },
+        "2": {
+            "title": "The Wobbly Gingerbread House",
+            "title_kr": "흔들흔들 생강빵 집",
+            "genre": "Story",
+            "topic": "Ella and Dad make a gingerbread house; the roof wobbles, slips and crashes, Dad suggests waiting for the icing to get hard, they try again and the roof stays up, Ella adds candy buttons and a gumdrop path and asks to eat it, and Dad jokes maybe just one gumdrop (family, winter, food, patience, humor)",
+            "lines": [
+                "On *Saturday*, Ella and *Dad* | *decided* to *make* a *gingerbread* *house*. ↘",
+                "They *glued* the *walls* together | with *thick* *white* *icing*. ↘",
+                "Then Ella *placed* the *roof* on *top*. | It *wobbled*. | It *slipped*. | *Crash*! ↘",
+                "“Oh *no*!” Ella *cried*. | “Our *house* *fell* *down*!” ↘",
+                "Dad *smiled*. | “Let's *wait* for the *icing* to get *hard*,” he *said*. ↘",
+                "They *waited* and *waited*. | Then they *tried* *again*. ↘",
+                "This *time*, the *roof* *stayed* *up*! | Ella *added* *candy* *buttons* | and a *path* of *gumdrops*. ↘",
+                "“Can we *eat* it *now*?” ↗ | she *asked*. | Dad *laughed*. | “*Maybe* *just* *one* *gumdrop*!” ↘"
+            ],
+            "targets": [
+                "decided",
+                "glued",
+                "placed",
+                "wobbled",
+                "slipped",
+                "cried",
+                "waited",
+                "stayed",
+                "added"
+            ],
+            "vocab": [
+                [
+                    "gingerbread",
+                    "생강 쿠키, 진저브레드"
+                ],
+                [
+                    "decide",
+                    "결정하다, 정하다"
+                ],
+                [
+                    "glue",
+                    "(풀처럼) 붙이다"
+                ],
+                [
+                    "wall",
+                    "벽"
+                ],
+                [
+                    "thick",
+                    "두꺼운, 걸쭉한"
+                ],
+                [
+                    "icing",
+                    "아이싱 (설탕 크림)"
+                ],
+                [
+                    "place",
+                    "놓다, 올려놓다"
+                ],
+                [
+                    "roof",
+                    "지붕"
+                ],
+                [
+                    "wobble",
+                    "흔들흔들하다"
+                ],
+                [
+                    "slip",
+                    "미끄러지다"
+                ],
+                [
+                    "crash",
+                    "와르르, 쾅"
+                ],
+                [
+                    "hard",
+                    "단단한, 딱딱한"
+                ],
+                [
+                    "try again",
+                    "다시 해 보다"
+                ],
+                [
+                    "candy button",
+                    "단추 모양 사탕"
+                ],
+                [
+                    "path",
+                    "길, 오솔길"
+                ],
+                [
+                    "gumdrop",
+                    "검드롭 (말랑한 젤리 사탕)"
+                ]
+            ],
+            "sounds": [
+                [
+                    "-ed three ways",
+                    "decided, waited, added / placed, slipped, asked, laughed / glued, wobbled, cried, stayed, smiled, tried",
+                    "t·d 뒤는 '이드' (waited '웨이티드', added '애디드'), s·p·k·f 소리 뒤는 짧은 't' (placed '플레이스트', slipped '슬립트', laughed '래프트'), 그 밖에는 'd' (glued '글루드', stayed '스테이드')."
+                ],
+                [
+                    "Long a (ai / ay / a_e)",
+                    "wait, waited, stayed, placed, make, maybe",
+                    "'에'에서 '이'로 미끄러지듯 '에이': wait '웨이트', stayed '스테이드', make '메이크'. 짧게 '에'로 끊지 않아요."
+                ],
+                [
+                    "Short u",
+                    "gumdrops, just, buttons, up",
+                    "입을 살짝 벌리고 짧게 '어': just '저스트', gumdrop '검드랍', up '업'. '우'로 읽지 않아요."
+                ]
+            ],
+            "expression": "Begin in a cheerful weekend storyteller voice, read the building lines carefully like a real project, make “It wobbled. It slipped.” slow and shaky, then shout “Crash!” with a big surprise, sound upset on “Oh no! Our house fell down!”, switch to Dad's calm, kind voice for “Let's wait,” stretch out “waited and waited,” sound proud and happy on “the roof stayed up!”, let “Can we eat it now?” rise hopefully, and end with Dad's playful, teasing “Maybe just one gumdrop!”",
+            "practice": [
+                "They glued the walls together with thick white icing.",
+                "It wobbled. It slipped. Crash!",
+                "Let's wait for the icing to get hard.",
+                "This time, the roof stayed up!",
+                "Can we eat it now?"
+            ],
+            "events": []
+        },
+        "3": {
+            "title": "Up, Up, and Away: How Hot Air Balloons Fly",
+            "title_kr": "둥실둥실: 열기구는 어떻게 날까?",
+            "genre": "Nonfiction",
+            "topic": "how hot air balloons fly: the three parts (envelope, basket, burner), the burner's flame heats the air, hot air is lighter than cool air so it rises and lifts the balloon, the pilot uses the burner to go up and lets the air cool to come down, there is no steering wheel so the pilot changes height to find winds blowing in different directions, a chase crew follows in a truck, and calm, cool early mornings are the best time to fly (science, transportation, air)",
+            "lines": [
+                "Have you ever *seen* a *giant* *balloon* | *floating* *high* in the *sky*? ↗",
+                "It is a *hot* *air* *balloon*, | and it can *carry* *people* *up*, *up*, and *away*! ↘",
+                "A hot air balloon has *three* *main* *parts*. ↘",
+                "The *big*, *colorful* *bag* is called the *envelope*. | The *basket* *hangs* *below* it, | and the *burner* sits in *between*. ↘",
+                "The *burner* *shoots* out a *roaring* *flame* | that *heats* the *air* inside the *envelope*. ↘",
+                "*Hot* *air* is *lighter* than *cool* *air*, | so it *rises*. | Soon the *whole* *balloon* *lifts* off the *ground*! ↘",
+                "To go *higher*, | the *pilot* *turns* on the *burner*. | To come *down*, | the pilot *lets* the air *cool*. ↘",
+                "But a balloon has *no* *steering* *wheel*. | It *goes* *wherever* the *wind* *blows*. ↘",
+                "The *wind* often *blows* in *different* *directions* | at *different* *heights*. ↘",
+                "So the *pilot* *moves* *up* or *down* | to *find* a *wind* going the *right* *way*. ↘",
+                "On the *ground*, | a *chase* *crew* *follows* in a *truck* | to *help* the balloon *land* *safely*. ↘",
+                "*Early* *morning* is the *best* time to *fly*, | when the *air* is *calm* and *cool*. ↘"
+            ],
+            "targets": [
+                "envelope",
+                "basket",
+                "burner",
+                "flame",
+                "lighter",
+                "rises",
+                "pilot",
+                "steering",
+                "crew"
+            ],
+            "vocab": [
+                [
+                    "giant",
+                    "거대한"
+                ],
+                [
+                    "float",
+                    "(공중에) 떠다니다"
+                ],
+                [
+                    "carry",
+                    "나르다, 태우다"
+                ],
+                [
+                    "main part",
+                    "주요 부분"
+                ],
+                [
+                    "colorful",
+                    "알록달록한"
+                ],
+                [
+                    "envelope",
+                    "엔벨로프 (열기구의 풍선 부분)"
+                ],
+                [
+                    "basket",
+                    "바구니"
+                ],
+                [
+                    "burner",
+                    "버너 (불을 내뿜는 장치)"
+                ],
+                [
+                    "roaring",
+                    "으르렁거리는, 요란한"
+                ],
+                [
+                    "flame",
+                    "불꽃"
+                ],
+                [
+                    "heat",
+                    "데우다"
+                ],
+                [
+                    "lighter",
+                    "더 가벼운"
+                ],
+                [
+                    "rise",
+                    "올라가다"
+                ],
+                [
+                    "lift off",
+                    "떠오르다"
+                ],
+                [
+                    "pilot",
+                    "조종사"
+                ],
+                [
+                    "steering wheel",
+                    "운전대"
+                ],
+                [
+                    "direction",
+                    "방향"
+                ],
+                [
+                    "height",
+                    "높이"
+                ],
+                [
+                    "chase crew",
+                    "추적팀 (열기구를 따라가는 지상 팀)"
+                ],
+                [
+                    "land",
+                    "착륙하다"
+                ],
+                [
+                    "safely",
+                    "안전하게"
+                ],
+                [
+                    "calm",
+                    "잔잔한, 고요한"
+                ]
+            ],
+            "sounds": [
+                [
+                    "Long i (i / igh / y)",
+                    "giant, high, sky, lighter, pilot, fly",
+                    "'아'에서 '이'로 미끄러지듯 '아이': high '하이', sky '스카이', pilot '파일럿'. 짧게 '이'로 읽지 않아요. igh의 gh는 소리가 나지 않아요."
+                ],
+                [
+                    "R-controlled er / ur",
+                    "burner, turns, lighter, higher",
+                    "혀를 안으로 말며 '어r': burner '버r너r', turns '터r언즈'. '어'로만 끝내지 말고 r 소리를 살려요."
+                ],
+                [
+                    "Long o (o / ow)",
+                    "blows, below, goes, floating",
+                    "'오'에서 '우'로 미끄러지듯 '오우': blows '블로우즈', below '빌로우', goes '고우즈'. 짧게 '오'로 끊지 않아요."
+                ]
+            ],
+            "expression": "Open with a curious, wonder-filled question about the giant balloon, let “up, up, and away!” climb higher and higher, name the three parts clearly like a tour guide, make “roaring flame” sound loud and strong, explain “Hot air is lighter than cool air” slowly like a scientist, sound excited on “lifts off the ground!”, contrast “To go higher” and “To come down” with your voice going up and down, add a surprised “but” feeling on “no steering wheel,” sound helpful on the chase crew line, and end calmly and peacefully on “calm and cool”",
+            "practice": [
+                "The big, colorful bag is called the envelope.",
+                "Hot air is lighter than cool air, so it rises.",
+                "To go higher, the pilot turns on the burner.",
+                "It goes wherever the wind blows.",
+                "Early morning is the best time to fly."
+            ],
+            "events": []
+        },
+        "4": {
+            "title": "Pickle Speaks Up",
+            "title_kr": "피클이 대신 말해요",
+            "genre": "Realistic fiction",
+            "topic": "Sora understands almost everything in class but is too shy to speak English; when her teacher announces a favorite-thing share on Friday, she makes a sock puppet named Pickle from an old green sock, practices with him all week, and on Friday Pickle introduces her (she can write names in Hangul and draw cats that look real); the class laughs warmly, and the next week Sora raises her hand and answers in her own small voice without Pickle (school, feelings, courage, Korean students, friendship)",
+            "lines": [
+                "*Sora* *understood* *almost* *everything* in Ms. *Reed's* *class*, | but she *hardly* ever *spoke*. ↘",
+                "*Whenever* she *thought* about *raising* her *hand*, | her *English* *words* seemed to *hide* | *behind* her *teeth*. ↘",
+                "On *Monday*, Ms. Reed *announced* | that *everyone* would *share* a *favorite* *thing* on *Friday*. ↘",
+                "Sora's *stomach* *flipped*. | *Talking* in *front* of the *whole* *class*? | She *couldn't* *imagine* it. ↘",
+                "That *night*, | she *found* an *old* *green* *sock* | in the *laundry* *basket*. ↘",
+                "She *sewed* on two *button* *eyes* | and a *red* *felt* *tongue*, | and she *named* him *Pickle*. ↘",
+                "*Pickle* was *nothing* like *Sora*. | He was *loud* and *silly*, | and he *never* *worried* about *mistakes*. ↘",
+                "All *week*, | Sora *practiced* with *Pickle* | in *front* of the *bathroom* *mirror*. ↘",
+                "On *Friday*, her *hands* were *shaking*, | but she *slipped* *Pickle* on | and *held* him *up* *high*. ↘",
+                "“*Hello*, *everybody*!” Pickle *squeaked*. | “Sora's *favorite* *thing* is *me*!” ↘",
+                "The *class* *burst* out *laughing*, | but it was a *warm*, *friendly* *laugh*. ↘",
+                "Pickle *told* them that Sora could *write* their *names* in *Hangul* | and *draw* *cats* that *looked* *real*. ↘",
+                "“Can *Pickle* come *back* on *Monday*?” ↗ | *asked* a boy named *Eli*. ↘",
+                "The *next* *week*, | Sora *raised* her *hand* to *answer* a *question*. | *Pickle* *stayed* in her *backpack*. ↘",
+                "Her *voice* was *small*, | but it was *all* her *own*. ↘"
+            ],
+            "targets": [
+                "hardly",
+                "announced",
+                "stomach",
+                "laundry",
+                "sewed",
+                "silly",
+                "mistakes",
+                "practiced",
+                "burst"
+            ],
+            "vocab": [
+                [
+                    "understand (understood)",
+                    "이해하다"
+                ],
+                [
+                    "hardly ever",
+                    "거의 ~하지 않다"
+                ],
+                [
+                    "raise one's hand",
+                    "손을 들다"
+                ],
+                [
+                    "hide",
+                    "숨다"
+                ],
+                [
+                    "announce",
+                    "발표하다, 알리다"
+                ],
+                [
+                    "share",
+                    "(친구들 앞에서) 소개하다, 나누다"
+                ],
+                [
+                    "My stomach flipped.",
+                    "(긴장해서) 배 속이 뒤집히는 것 같았다."
+                ],
+                [
+                    "imagine",
+                    "상상하다"
+                ],
+                [
+                    "laundry basket",
+                    "빨래 바구니"
+                ],
+                [
+                    "sew (sewed)",
+                    "바느질하다, 꿰매어 달다"
+                ],
+                [
+                    "felt",
+                    "펠트 (천의 한 종류)"
+                ],
+                [
+                    "tongue",
+                    "혀"
+                ],
+                [
+                    "silly",
+                    "엉뚱한, 우스꽝스러운"
+                ],
+                [
+                    "worry about",
+                    "~을 걱정하다"
+                ],
+                [
+                    "mistake",
+                    "실수"
+                ],
+                [
+                    "practice",
+                    "연습하다"
+                ],
+                [
+                    "mirror",
+                    "거울"
+                ],
+                [
+                    "shake",
+                    "떨리다"
+                ],
+                [
+                    "squeak",
+                    "찍찍 높은 소리로 말하다"
+                ],
+                [
+                    "burst out laughing",
+                    "웃음을 터뜨리다"
+                ],
+                [
+                    "Hangul",
+                    "한글"
+                ],
+                [
+                    "voice",
+                    "목소리"
+                ]
+            ],
+            "sounds": [
+                [
+                    "Diphthong ou / ow",
+                    "announced, found, loud, out",
+                    "'아'에서 '우'로 미끄러지듯 '아우': loud '라우드', found '파운드', out '아웃'. '오'나 '우'로만 읽지 않아요."
+                ],
+                [
+                    "Short u (u / o / ou)",
+                    "stomach, front, nothing, tongue, Monday",
+                    "철자가 o여도 짧은 '어' 소리가 나요: stomach '스터먹', front '프런트', nothing '너띵', tongue '텅'. '오'로 읽지 않아요."
+                ],
+                [
+                    "Stress in long words",
+                    "an·NOUNCED, PRAC·ticed, im·AG·ine, un·der·STOOD",
+                    "강세 음절만 크고 길게, 나머지는 약하게: announced는 'NOUNCED'를, practiced는 앞 'PRAC'을, imagine은 'AG'를, understood는 끝 'STOOD'를 세게."
+                ]
+            ],
+            "expression": "Begin in a gentle, understanding voice about quiet Sora, make the hiding words sound small and shy, read Ms. Reed's announcement brightly, let “Talking in front of the whole class?” rise with worry, sound thoughtful and hopeful while Sora makes Pickle, give Pickle a loud, silly, squeaky voice on “Hello, everybody!”, sound warm on the friendly laugh, let Eli's question rise eagerly, and slow down to finish softly and proudly on “but it was all her own”",
+            "practice": [
+                "She hardly ever spoke.",
+                "Sora's stomach flipped.",
+                "He never worried about mistakes.",
+                "The class burst out laughing.",
+                "Her voice was small, but it was all her own."
+            ],
+            "events": []
+        }
+    }
+}
