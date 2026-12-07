@@ -908,5 +908,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 36,
+    "date": "2026-12-07",
+    "levels": {
+      "1": {
+        "title": "Plop in the Box!",
+        "topic": "a child cleans up toys at clean-up time: toys are on the bed and the rug, the child picks up a bat, a pig and a bus and drops each one into the toy box with a plop, checks that the rug is clean, puts the lid on top, and Mom gives a hug (routine, home, responsibility)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "Jingle, Jangle, Clunk!",
+        "topic": "at the class winter concert, the narrator's friend Noah plays the jingle bells he practiced every day; in the middle of the song they slip out of his hands and roll to the edge of the stage, everyone gasps, the narrator whispers 'Are you okay?', Noah picks them up and rings them louder than ever, the audience laughs and cheers, and afterward Noah jokes 'I planned that!' (school, music, winter, mistakes, resilience, friendship)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "The Blue Tape Line",
+        "topic": "Jin and his little sister Yuna share a bedroom and argue, so Jin sticks a line of blue tape across the floor and says no crossing; Yuna has to cross to reach the door, so Jin makes her pay one joke, then he realizes the window is on her side; that night Yuna wakes him because it is snowing, lets him cross with no joke needed, they watch the yard turn white together, and in the morning the tape is in the trash (family, siblings, sharing, first snow, humor)",
+        "genre": "Realistic fiction"
+      },
+      "4": {
+        "title": "Your Hardworking Heart",
+        "topic": "how the human heart works: feeling your heartbeat, the heart is a muscle about the size of your fist that pumps blood through blood vessels carrying oxygen and food to the whole body, an adult's blood vessels could wrap around the Earth more than twice, the beat a doctor hears through a stethoscope is valves snapping shut like little doors, a child's resting heart beats about ninety times a minute and faster during exercise, it slows but never stops while you sleep, it beats about one hundred thousand times a day, and exercise, healthy food and sleep keep it strong (science, human body, health)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
