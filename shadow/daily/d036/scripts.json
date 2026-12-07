@@ -1,0 +1,555 @@
+{
+    "day": 36,
+    "date": "2026-12-07",
+    "scripts": {
+        "1": {
+            "title": "Plop in the Box!",
+            "title_kr": "퐁! 상자 속으로",
+            "genre": "Pattern text",
+            "topic": "a child cleans up toys at clean-up time: toys are on the bed and the rug, the child picks up a bat, a pig and a bus and drops each one into the toy box with a plop, checks that the rug is clean, puts the lid on top, and Mom gives a hug (routine, home, responsibility)",
+            "lines": [
+                "My *toys* are on the *bed* | and on the *rug*. | It is *time* to *clean* up! ↘",
+                "I *pick* up the *bat*. | *Plop*! | It is in the *box*. ↘",
+                "I *pick* up the *pig*. | *Plop*! | It is in the *box*. ↘",
+                "I *pick* up the *bus*. | *Plop*! | It is in the *box*. ↘",
+                "Is the *rug* *clean*? ↗ | *Yes*! | I *put* the *lid* on *top*. ↘",
+                "*Mom* *hugs* me. | *Good* *job*! ↘"
+            ],
+            "targets": [
+                "bed",
+                "rug",
+                "pick",
+                "bat",
+                "pig",
+                "bus",
+                "plop",
+                "box",
+                "lid"
+            ],
+            "vocab": [
+                [
+                    "toys",
+                    "장난감들"
+                ],
+                [
+                    "bed",
+                    "침대"
+                ],
+                [
+                    "rug",
+                    "깔개, 러그"
+                ],
+                [
+                    "clean up",
+                    "치우다, 정리하다"
+                ],
+                [
+                    "pick up",
+                    "집어 들다, 줍다"
+                ],
+                [
+                    "bat",
+                    "야구 방망이"
+                ],
+                [
+                    "pig",
+                    "돼지 (인형)"
+                ],
+                [
+                    "bus",
+                    "버스 (장난감)"
+                ],
+                [
+                    "plop",
+                    "퐁, 툭 (떨어지는 소리)"
+                ],
+                [
+                    "box",
+                    "상자"
+                ],
+                [
+                    "lid",
+                    "뚜껑"
+                ],
+                [
+                    "top",
+                    "맨 위"
+                ],
+                [
+                    "hug",
+                    "껴안다"
+                ],
+                [
+                    "Good job!",
+                    "잘했어!"
+                ]
+            ],
+            "sounds": [
+                [
+                    "Short i",
+                    "pick, pig, it, is, lid",
+                    "짧고 가볍게 '이': pick '픽', pig '피그', lid '리드'. 길게 '이-'로 늘이지 않아요."
+                ],
+                [
+                    "Short o",
+                    "plop, box, top, Mom, job",
+                    "입을 크게 벌려 '아'에 가깝게: box '박스', top '탑', job '잡'. '오'로 읽지 않아요."
+                ],
+                [
+                    "Short u",
+                    "rug, bus, up, hugs",
+                    "입을 살짝 벌리고 짧게 '어': rug '러그', bus '버스', hugs '허그즈'. '우'로 읽지 않아요."
+                ]
+            ],
+            "expression": "Start with a little “oh dear” voice when you see the toys everywhere, say “It is time to clean up!” brightly, read each “I pick up…” line with the same steady rhythm and make every “Plop!” short, bouncy and fun, let “Is the rug clean?” rise like a real question, answer “Yes!” proudly, and end warmly on “Good job!”",
+            "practice": [
+                "It is time to clean up!",
+                "I pick up the bat.",
+                "Plop! It is in the box.",
+                "Is the rug clean?",
+                "I put the lid on top."
+            ],
+            "events": []
+        },
+        "2": {
+            "title": "Jingle, Jangle, Clunk!",
+            "title_kr": "딸랑딸랑, 쿵!",
+            "genre": "Story",
+            "topic": "at the class winter concert, the narrator's friend Noah plays the jingle bells he practiced every day; in the middle of the song they slip out of his hands and roll to the edge of the stage, everyone gasps, the narrator whispers 'Are you okay?', Noah picks them up and rings them louder than ever, the audience laughs and cheers, and afterward Noah jokes 'I planned that!' (school, music, winter, mistakes, resilience, friendship)",
+            "lines": [
+                "On *Thursday* *night*, | our *class* *performed* at the *winter* *concert*. ↘",
+                "My *friend* *Noah* *played* the *jingle* *bells*. | He *practiced* *every* *day*. ↘",
+                "We *walked* onto the *stage* | and *waved* to our *families*. ↘",
+                "In the *middle* of the *song*, | Noah *lifted* his *bells* up *high*, | and they *slipped* out of his *hands*! ↘",
+                "*Jingle*, *jangle*, *clunk*! | The *bells* *rolled* to the *edge* of the *stage*. | *Everyone* *gasped*. ↘",
+                "“Are you *okay*?” ↗ I *whispered*. | Noah *nodded* | and *picked* them *up*. ↘",
+                "Then he *rang* them *louder* than *ever*! | The *audience* *laughed*, *clapped*, and *cheered*. ↘",
+                "After the *show*, | Noah *grinned* at me. | “I *planned* that!” he *joked*. ↘"
+            ],
+            "targets": [
+                "performed",
+                "played",
+                "practiced",
+                "waved",
+                "slipped",
+                "rolled",
+                "gasped",
+                "whispered",
+                "nodded"
+            ],
+            "vocab": [
+                [
+                    "perform",
+                    "공연하다"
+                ],
+                [
+                    "concert",
+                    "음악회, 콘서트"
+                ],
+                [
+                    "jingle bells",
+                    "징글벨 (방울 악기)"
+                ],
+                [
+                    "practice",
+                    "연습하다"
+                ],
+                [
+                    "stage",
+                    "무대"
+                ],
+                [
+                    "wave",
+                    "손을 흔들다"
+                ],
+                [
+                    "family (families)",
+                    "가족 (가족들)"
+                ],
+                [
+                    "middle",
+                    "한가운데, 중간"
+                ],
+                [
+                    "lift",
+                    "들어 올리다"
+                ],
+                [
+                    "slip",
+                    "미끄러지다"
+                ],
+                [
+                    "clunk",
+                    "쿵, 덜컹 (부딪히는 소리)"
+                ],
+                [
+                    "roll",
+                    "굴러가다"
+                ],
+                [
+                    "edge",
+                    "가장자리, 끝"
+                ],
+                [
+                    "gasp",
+                    "(놀라서) 헉 하고 숨을 들이쉬다"
+                ],
+                [
+                    "whisper",
+                    "속삭이다"
+                ],
+                [
+                    "nod",
+                    "고개를 끄덕이다"
+                ],
+                [
+                    "louder than ever",
+                    "그 어느 때보다 더 크게"
+                ],
+                [
+                    "audience",
+                    "관객, 청중"
+                ],
+                [
+                    "cheer",
+                    "환호하다"
+                ],
+                [
+                    "plan",
+                    "계획하다"
+                ],
+                [
+                    "joke",
+                    "농담하다"
+                ]
+            ],
+            "sounds": [
+                [
+                    "-ed three ways",
+                    "practiced, slipped, walked, gasped, laughed / played, waved, rolled, whispered, cheered / nodded",
+                    "p·k·s·f 소리 뒤는 짧은 't' (practiced '프랙티스트', slipped '슬립트', gasped '개습트'), 그 밖에는 'd' (played '플레이드', rolled '로울드'), t·d 뒤는 '이드' (nodded '나디드')."
+                ],
+                [
+                    "J sound",
+                    "jingle, jangle, joked",
+                    "입술을 앞으로 내밀며 '쥬'처럼 터뜨려요: jingle '징글', jangle '쟁글', joked '조욱트'. '지'를 너무 약하게 하지 않아요."
+                ],
+                [
+                    "Long o (o / o_e / ow)",
+                    "rolled, show, okay, joked",
+                    "'오'에서 '우'로 미끄러지듯 '오우': rolled '로울드', show '쇼우', joked '조욱트'. 짧게 '오'로 끊지 않아요."
+                ]
+            ],
+            "expression": "Begin in an excited, proud voice about the concert night, sound careful and hardworking on “He practiced every day,” wave happily in your voice on “waved to our families,” build up the tension in the middle of the song and sound surprised on “they slipped out of his hands!”, make “Jingle, jangle, clunk!” loud and clumsy, whisper “Are you okay?” softly and let it rise with worry, read “louder than ever!” with big energy, and end with Noah's cheeky, joking “I planned that!”",
+            "practice": [
+                "Our class performed at the winter concert.",
+                "He practiced every day.",
+                "They slipped out of his hands!",
+                "Are you okay?",
+                "I planned that!"
+            ],
+            "events": []
+        },
+        "3": {
+            "title": "The Blue Tape Line",
+            "title_kr": "파란 테이프 선",
+            "genre": "Realistic fiction",
+            "topic": "Jin and his little sister Yuna share a bedroom and argue, so Jin sticks a line of blue tape across the floor and says no crossing; Yuna has to cross to reach the door, so Jin makes her pay one joke, then he realizes the window is on her side; that night Yuna wakes him because it is snowing, lets him cross with no joke needed, they watch the yard turn white together, and in the morning the tape is in the trash (family, siblings, sharing, first snow, humor)",
+            "lines": [
+                "Jin and his little sister *Yuna* | *shared* a *bedroom*, | and they *argued* about *almost* *everything*. ↘",
+                "One *rainy* *Saturday*, | Jin *stuck* a *long* *strip* of *blue* *tape* | *across* the *floor*. ↘",
+                "“*This* side is *mine*, | and *that* side is *yours*,” he *declared*. | “*No* *crossing*!” ↘",
+                "The *plan* *worked* | until Yuna *realized* | that the *door* was on *Jin's* *side*. ↘",
+                "“Can I *please* *cross* to go to the *bathroom*?” ↗ | she *asked* *sweetly*. ↘",
+                "Jin *thought* for a *moment*. | “*Okay*, | but you have to *pay* me *one* *joke*.” ↘",
+                "Then *Jin* *realized* something, *too*. | The *window* was on *Yuna's* *side*. ↘",
+                "That *night*, Yuna *whispered*, | “Jin, *wake* up! | It's *snowing*! | *Big*, *fluffy* *flakes*!” ↘",
+                "Jin *jumped* out of *bed*, | but he *stopped* at the *blue* *tape*. ↘",
+                "“You can *cross*,” Yuna *giggled*. | “*No* *joke* *needed*.” ↘",
+                "They *pressed* their *noses* to the *cold* *glass* | and *watched* the *yard* turn *white*. ↘",
+                "In the *morning*, | the *blue* *tape* was in the *trash*. ↘"
+            ],
+            "targets": [
+                "shared",
+                "argued",
+                "strip",
+                "tape",
+                "crossing",
+                "realized",
+                "whispered",
+                "fluffy",
+                "pressed"
+            ],
+            "vocab": [
+                [
+                    "share",
+                    "같이 쓰다, 함께 나누다"
+                ],
+                [
+                    "argue",
+                    "말다툼하다"
+                ],
+                [
+                    "stick (stuck)",
+                    "붙이다"
+                ],
+                [
+                    "strip",
+                    "(가늘고 긴) 조각, 띠"
+                ],
+                [
+                    "tape",
+                    "테이프"
+                ],
+                [
+                    "across",
+                    "가로질러"
+                ],
+                [
+                    "declare",
+                    "선언하다"
+                ],
+                [
+                    "cross",
+                    "건너다, 넘어가다"
+                ],
+                [
+                    "realize",
+                    "깨닫다"
+                ],
+                [
+                    "sweetly",
+                    "상냥하게, 귀엽게"
+                ],
+                [
+                    "moment",
+                    "잠깐, 순간"
+                ],
+                [
+                    "joke",
+                    "농담, 웃긴 이야기"
+                ],
+                [
+                    "whisper",
+                    "속삭이다"
+                ],
+                [
+                    "fluffy",
+                    "폭신폭신한"
+                ],
+                [
+                    "flake",
+                    "(눈) 송이"
+                ],
+                [
+                    "giggle",
+                    "킥킥 웃다"
+                ],
+                [
+                    "press",
+                    "꾹 누르다, 대다"
+                ],
+                [
+                    "glass",
+                    "유리 (창)"
+                ],
+                [
+                    "yard",
+                    "마당"
+                ],
+                [
+                    "trash",
+                    "쓰레기통"
+                ]
+            ],
+            "sounds": [
+                [
+                    "Long a (a_e / ay)",
+                    "tape, wake, flakes, pay, okay",
+                    "'에'에서 '이'로 미끄러지듯 '에이': tape '테이프', flakes '플레익스', pay '페이'. 짧게 '에'로 끊지 않아요."
+                ],
+                [
+                    "Consonant blends",
+                    "strip, stuck, flakes, glass, pressed",
+                    "두 자음을 모음 없이 붙여서: strip '스트립' (스-트-립이 한 박자), flakes '플레익스', glass '글래스'. 자음 사이에 '으'를 크게 넣지 않아요."
+                ],
+                [
+                    "Hard g vs. j",
+                    "giggled / Jin, joke, jumped",
+                    "g는 목 안쪽에서 '그': giggle '기글' (두 g 모두 '그' 소리). j는 입술을 내밀고 '쥬': Jin '진', joke '조욱', jumped '점프트'. 두 소리를 섞지 않아요."
+                ]
+            ],
+            "expression": "Begin like a storyteller who knows siblings argue, make Jin sound bossy and serious on “This side is mine” and “No crossing!”, sound sneaky and funny when Yuna realizes the door is on Jin's side, let her polite question rise very sweetly, give Jin a thinking pause before “Okay,” whisper Yuna's excited snow news with growing wonder, slow down at the blue tape, giggle on “No joke needed,” sound calm and amazed while they watch the yard turn white, and end with a small smile on “the blue tape was in the trash”",
+            "practice": [
+                "Jin stuck a long strip of blue tape across the floor.",
+                "No crossing!",
+                "Can I please cross to go to the bathroom?",
+                "It's snowing! Big, fluffy flakes!",
+                "They watched the yard turn white."
+            ],
+            "events": []
+        },
+        "4": {
+            "title": "Your Hardworking Heart",
+            "title_kr": "쉬지 않고 일하는 우리 심장",
+            "genre": "Nonfiction",
+            "topic": "how the human heart works: feeling your heartbeat, the heart is a muscle about the size of your fist that pumps blood through blood vessels carrying oxygen and food to the whole body, an adult's blood vessels could wrap around the Earth more than twice, the beat a doctor hears through a stethoscope is valves snapping shut like little doors, a child's resting heart beats about ninety times a minute and faster during exercise, it slows but never stops while you sleep, it beats about one hundred thousand times a day, and exercise, healthy food and sleep keep it strong (science, human body, health)",
+            "lines": [
+                "*Place* your *hand* on your *chest*, | just a *little* to the *left*, | and hold *very* *still*. ↘",
+                "Can you *feel* a *steady* *beat*? ↗ | That is your *heart* at *work*! ↘",
+                "Your *heart* is a *muscle* | about the *size* of your *fist*. ↘",
+                "Its *job* is to *pump* *blood* | to *every* *part* of your *body*, | from your *brain* to your *toes*. ↘",
+                "*Blood* *carries* *oxygen* and *food* | that your body *needs* to *grow* and *move*. ↘",
+                "Your heart *pushes* the blood through *tubes* | called *blood* *vessels*. ↘",
+                "If you could *lay* an *adult's* blood vessels *end* to *end*, | they would *wrap* around the *Earth* | *more* than *twice*! ↘",
+                "The *beat* a *doctor* *hears* through a *stethoscope* | is the *sound* of tiny *valves*, | like *doors*, | *snapping* *shut*. ↘",
+                "When you are *resting*, | a *child's* heart *beats* about *ninety* times a *minute*. ↘",
+                "When you *run*, *jump*, or *dance*, | your *muscles* need *more* *oxygen*, | so your heart *beats* *faster*. ↘",
+                "When you *sleep*, | your heart *slows* *down*, | but it *never* *stops*. ↘",
+                "In *one* *day*, | it *beats* about *one* *hundred* *thousand* *times*! ↘",
+                "*Exercise* makes your heart *stronger*, | just as it *does* for your *arm* and *leg* *muscles*. ↘",
+                "So *play* *outside*, | *eat* *healthy* *food*, | and get *plenty* of *sleep*. ↘",
+                "Your *hardworking* *heart* will *thank* you! ↘"
+            ],
+            "targets": [
+                "steady",
+                "muscle",
+                "pump",
+                "oxygen",
+                "vessels",
+                "valves",
+                "resting",
+                "faster",
+                "exercise"
+            ],
+            "vocab": [
+                [
+                    "chest",
+                    "가슴"
+                ],
+                [
+                    "hold still",
+                    "가만히 있다"
+                ],
+                [
+                    "steady",
+                    "꾸준한, 일정한"
+                ],
+                [
+                    "beat",
+                    "(심장) 박동; 뛰다"
+                ],
+                [
+                    "muscle",
+                    "근육"
+                ],
+                [
+                    "fist",
+                    "주먹"
+                ],
+                [
+                    "pump",
+                    "(펌프처럼) 뿜어 보내다"
+                ],
+                [
+                    "blood",
+                    "피, 혈액"
+                ],
+                [
+                    "carry",
+                    "나르다, 운반하다"
+                ],
+                [
+                    "oxygen",
+                    "산소"
+                ],
+                [
+                    "tube",
+                    "관, 통로"
+                ],
+                [
+                    "blood vessel",
+                    "혈관"
+                ],
+                [
+                    "lay end to end",
+                    "끝과 끝을 이어 늘어놓다"
+                ],
+                [
+                    "wrap around",
+                    "~을 둘러 감다"
+                ],
+                [
+                    "stethoscope",
+                    "청진기"
+                ],
+                [
+                    "valve",
+                    "판막 (심장 속 작은 문)"
+                ],
+                [
+                    "snap shut",
+                    "탁 닫히다"
+                ],
+                [
+                    "resting",
+                    "쉬고 있는"
+                ],
+                [
+                    "faster",
+                    "더 빨리"
+                ],
+                [
+                    "slow down",
+                    "느려지다"
+                ],
+                [
+                    "hundred thousand",
+                    "10만"
+                ],
+                [
+                    "exercise",
+                    "운동; 운동하다"
+                ],
+                [
+                    "stronger",
+                    "더 튼튼한"
+                ],
+                [
+                    "plenty of",
+                    "충분한, 많은"
+                ],
+                [
+                    "hardworking",
+                    "열심히 일하는"
+                ]
+            ],
+            "sounds": [
+                [
+                    "Silent c",
+                    "muscle, muscles",
+                    "muscle의 c는 소리가 나지 않아요: '머슬'. '머스클'로 읽지 않아요."
+                ],
+                [
+                    "Short u (u / o / oo)",
+                    "muscle, pump, jump, blood, does",
+                    "철자가 oo나 o여도 짧은 '어' 소리: blood '블러드', does '더즈', pump '펌프'. '우'나 '오'로 읽지 않아요."
+                ],
+                [
+                    "Stress in long words",
+                    "OX·y·gen, EX·er·cise, STETH·o·scope, HARD·work·ing",
+                    "첫 음절을 크고 길게, 나머지는 약하게: oxygen은 'OX'(악), exercise는 'EX'(엑), stethoscope는 'STETH'(스테쓰)를 세게 읽어요."
+                ]
+            ],
+            "expression": "Open like a friendly science guide inviting listeners to try it, pause and sound curious on “Can you feel a steady beat?”, say “That is your heart at work!” with a smile, read the facts clearly and steadily like a heartbeat, sound amazed on “more than twice!” and “one hundred thousand times!”, make “snapping shut” crisp, speed up a little on “run, jump, or dance… beats faster,” slow down and soften on the sleep line, and end warmly and encouragingly on “will thank you!”",
+            "practice": [
+                "Your heart is a muscle about the size of your fist.",
+                "Blood carries oxygen and food.",
+                "Your heart beats faster.",
+                "It slows down, but it never stops.",
+                "Your hardworking heart will thank you!"
+            ],
+            "events": []
+        }
+    }
+}
