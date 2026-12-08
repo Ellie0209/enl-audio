@@ -1,0 +1,587 @@
+{
+  "day": 37,
+  "date": "2026-12-08",
+  "scripts": {
+    "1": {
+      "title": "Red Bug, Hop Up!",
+      "title_kr": "빨간 벌레야, 올라와!",
+      "genre": "Rhyme",
+      "topic": "a child finds a little red ladybug sitting on a cup, holds out a hand, the bug hops up, the child looks at its six legs and black spots, the bug lifts its wings and zips off toward the sun, and the child waves bye (animals, insects, nature)",
+      "lines": [
+        "A *red* *bug* | *sits* on my *cup*. ↘",
+        "I *hold* out my *hand*. | It *hops* *up*! ↘",
+        "It has *six* *legs* | and *spots* on its *back*. ↘",
+        "*Spots*, *spots*, | *red* and *black*! ↘",
+        "Can it *fly*? ↗ | *Yes*! | It *lifts* its *wings*. ↘",
+        "*Zip*! | It is *off* to the *sun*. | *Bye*, *red* *bug*! ↘"
+      ],
+      "targets": [
+        "bug",
+        "cup",
+        "hand",
+        "hops",
+        "legs",
+        "spots",
+        "back",
+        "black",
+        "wings"
+      ],
+      "vocab": [
+        [
+          "red",
+          "빨간"
+        ],
+        [
+          "bug",
+          "벌레 (여기서는 무당벌레)"
+        ],
+        [
+          "sit",
+          "앉다"
+        ],
+        [
+          "cup",
+          "컵"
+        ],
+        [
+          "hold out",
+          "내밀다"
+        ],
+        [
+          "hand",
+          "손"
+        ],
+        [
+          "hop up",
+          "폴짝 올라오다"
+        ],
+        [
+          "six",
+          "여섯"
+        ],
+        [
+          "legs",
+          "다리들"
+        ],
+        [
+          "spots",
+          "점들, 무늬"
+        ],
+        [
+          "back",
+          "등"
+        ],
+        [
+          "black",
+          "검은"
+        ],
+        [
+          "fly",
+          "날다"
+        ],
+        [
+          "lift",
+          "들어 올리다"
+        ],
+        [
+          "wings",
+          "날개들"
+        ],
+        [
+          "zip",
+          "휙 (빠르게 가는 소리)"
+        ],
+        [
+          "sun",
+          "해, 태양"
+        ],
+        [
+          "Bye!",
+          "안녕! (헤어질 때)"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short u",
+          "bug, cup, up, sun",
+          "입을 살짝 벌리고 짧게 '어': bug '버그', cup '컵', sun '썬'. '우'로 읽지 않아요."
+        ],
+        [
+          "Short a",
+          "hand, back, black",
+          "입을 옆으로 크게 벌려 '애': hand '핸드', back '백', black '블랙'. '에'로 작게 읽지 않아요."
+        ],
+        [
+          "Ending -s",
+          "sits, hops, legs, spots, wings",
+          "끝의 s를 꼭 살려요: hops '합스', spots '스팟츠'는 '스', legs '렉즈', wings '윙즈'는 '즈'. 빠뜨리지 않아요."
+        ]
+      ],
+      "expression": "Start softly and gently as if a real little bug might fly away, sound delighted on “It hops up!”, read the spots lines with a bouncy, sing-song rhythm, let “Can it fly?” rise with real curiosity, answer “Yes!” happily, make “Zip!” quick and sharp, and end with a friendly, waving “Bye, red bug!”",
+      "practice": [
+        "A red bug sits on my cup.",
+        "I hold out my hand.",
+        "It hops up!",
+        "It has six legs.",
+        "Can it fly?"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "A Note in My Lunchbox",
+      "title_kr": "도시락 속 쪽지",
+      "genre": "Story",
+      "topic": "a child opens their lunchbox at school and finds a folded good-luck note from Mom before a spelling test, tucks it in a pocket, tells a friend it helped them feel brave, spells every word carefully and passes, then writes a thank-you note and packs it in Mom's lunch bag, and the next day Mom hugs them and thanks them (family, school, feelings, kindness)",
+      "lines": [
+        "On *Monday*, | I *opened* my *lunchbox* at *school*. ↘",
+        "*Next* to my *sandwich*, | I *found* a *folded* *note*. ↘",
+        "It *said*, | “*Good* *luck* on your *spelling* *test*! | *Love*, *Mom*.” ↘",
+        "I *smiled* | and *tucked* the *note* | into my *pocket*. ↘",
+        "“Is that a *note* from your *mom*?” ↗ | my *friend* *Ava* *asked*. ↘",
+        "I *nodded*. | “It *helped* me *feel* *brave*!” ↘",
+        "After *lunch*, | I *spelled* *every* *word* *carefully*. | I *passed*! ↘",
+        "That *night*, | I *wrote* a *note* for *Mom* | and *packed* it in *her* *lunch* *bag*. ↘",
+        "The *next* *day*, | *Mom* *hugged* me *tight*. | “*Thank* you for my *note*!” she *laughed*. ↘"
+      ],
+      "targets": [
+        "opened",
+        "folded",
+        "smiled",
+        "tucked",
+        "nodded",
+        "helped",
+        "spelled",
+        "passed",
+        "packed"
+      ],
+      "vocab": [
+        [
+          "open",
+          "열다"
+        ],
+        [
+          "lunchbox",
+          "도시락 통"
+        ],
+        [
+          "sandwich",
+          "샌드위치"
+        ],
+        [
+          "find (found)",
+          "찾다, 발견하다"
+        ],
+        [
+          "fold",
+          "접다"
+        ],
+        [
+          "note",
+          "쪽지, 메모"
+        ],
+        [
+          "Good luck!",
+          "행운을 빌어!"
+        ],
+        [
+          "spelling test",
+          "받아쓰기 시험, 철자 시험"
+        ],
+        [
+          "smile",
+          "미소 짓다"
+        ],
+        [
+          "tuck",
+          "(쏙) 집어넣다"
+        ],
+        [
+          "pocket",
+          "주머니"
+        ],
+        [
+          "nod",
+          "고개를 끄덕이다"
+        ],
+        [
+          "help",
+          "돕다"
+        ],
+        [
+          "brave",
+          "용감한"
+        ],
+        [
+          "carefully",
+          "조심스럽게, 꼼꼼하게"
+        ],
+        [
+          "pass",
+          "(시험에) 통과하다"
+        ],
+        [
+          "write (wrote)",
+          "쓰다"
+        ],
+        [
+          "pack",
+          "(가방에) 싸다, 넣다"
+        ],
+        [
+          "lunch bag",
+          "점심 가방"
+        ],
+        [
+          "hug",
+          "껴안다"
+        ],
+        [
+          "tight",
+          "꽉"
+        ],
+        [
+          "laugh",
+          "웃다"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways",
+          "tucked, helped, passed, packed, laughed / opened, smiled, spelled, hugged / folded, nodded",
+          "p·k·s·f 소리 뒤는 짧은 't' (tucked '턱트', passed '패스트', laughed '래프트'), 그 밖에는 'd' (opened '오우픈드', smiled '스마일드'), t·d 뒤는 '이드' (folded '포울디드', nodded '나디드')."
+        ],
+        [
+          "Long o (o / o_e)",
+          "opened, folded, note, wrote",
+          "'오'에서 '우'로 미끄러지듯 '오우': note '노우트', wrote '로우트', folded '포울디드'. 짧게 '오'로 끊지 않아요."
+        ],
+        [
+          "Short u",
+          "lunch, luck, tucked, hugged",
+          "입을 살짝 벌리고 짧게 '어': lunch '런치', luck '럭', hugged '허그드'. '우'로 읽지 않아요."
+        ]
+      ],
+      "expression": "Begin in a curious, everyday voice as you open the lunchbox, sound surprised and pleased when you find the folded note, read Mom's note warmly like her real voice, let Ava's question rise with friendly curiosity, say “It helped me feel brave!” proudly, slow down and sound careful on “I spelled every word carefully,” burst out happily on “I passed!”, sound sneaky and kind when packing the note for Mom, and end with Mom's warm, laughing “Thank you for my note!”",
+      "practice": [
+        "I opened my lunchbox at school.",
+        "I found a folded note.",
+        "Good luck on your spelling test!",
+        "It helped me feel brave!",
+        "Thank you for my note!"
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "Camels: Built for the Desert",
+      "title_kr": "낙타: 사막에 딱 맞게 태어난 동물",
+      "genre": "Nonfiction",
+      "topic": "how camels survive in the hot desert: the hump stores fat (not water) used for energy, a thirsty camel can drink about thirty gallons of water in less than fifteen minutes and then go more than a week without drinking, two rows of long eyelashes keep out blowing sand, it can close its nostrils in a sandstorm, wide padded feet keep it from sinking in soft sand, and people have ridden camels and used them to carry loads for thousands of years, so they are called ships of the desert (animals, science, habitats)",
+      "lines": [
+        "*Hot* *sand* *stretches* | as *far* as you can *see*. | *Who* can *live* *here*? ↘",
+        "A *camel* *can*! | It is *built* for *life* in the *desert*. ↘",
+        "*Many* people *think* | a camel's *hump* is *full* of *water*. ↘",
+        "*Really*, | the *hump* *stores* *fat*. ↘",
+        "When *food* is *hard* to *find*, | the camel *uses* the *fat* for *energy*, | and the *hump* gets *smaller*. ↘",
+        "A *thirsty* camel | can *drink* about *thirty* *gallons* of *water* | in *less* than *fifteen* *minutes*! ↘",
+        "*Then* it can *go* for *more* than a *week* | *without* *drinking*. ↘",
+        "*Two* *rows* of *long* *eyelashes* | keep *blowing* *sand* out of its *eyes*. ↘",
+        "It can even *close* its *nostrils* | during a *sandstorm*! ↘",
+        "*Wide*, *padded* *feet* | help it *walk* on *soft* *sand* | *without* *sinking*. ↘",
+        "For *thousands* of *years*, | people have *ridden* camels | and used them to *carry* *heavy* *loads*. ↘",
+        "*No* *wonder* | they are called the *ships* of the *desert*! ↘"
+      ],
+      "targets": [
+        "stretches",
+        "desert",
+        "hump",
+        "stores",
+        "energy",
+        "thirsty",
+        "eyelashes",
+        "nostrils",
+        "padded"
+      ],
+      "vocab": [
+        [
+          "stretch",
+          "(넓게) 펼쳐지다"
+        ],
+        [
+          "as far as you can see",
+          "눈이 닿는 데까지"
+        ],
+        [
+          "camel",
+          "낙타"
+        ],
+        [
+          "be built for",
+          "~에 알맞게 만들어져 있다"
+        ],
+        [
+          "desert",
+          "사막"
+        ],
+        [
+          "hump",
+          "(낙타의) 혹"
+        ],
+        [
+          "store",
+          "저장하다"
+        ],
+        [
+          "fat",
+          "지방"
+        ],
+        [
+          "energy",
+          "에너지, 힘"
+        ],
+        [
+          "thirsty",
+          "목마른"
+        ],
+        [
+          "gallon",
+          "갤런 (약 3.8리터)"
+        ],
+        [
+          "without",
+          "~없이"
+        ],
+        [
+          "row",
+          "줄, 열"
+        ],
+        [
+          "eyelashes",
+          "속눈썹"
+        ],
+        [
+          "blowing",
+          "날리는, 불어오는"
+        ],
+        [
+          "nostrils",
+          "콧구멍"
+        ],
+        [
+          "sandstorm",
+          "모래 폭풍"
+        ],
+        [
+          "padded",
+          "푹신한 살이 있는"
+        ],
+        [
+          "sink",
+          "(아래로) 가라앉다, 빠지다"
+        ],
+        [
+          "ride (ridden)",
+          "타다"
+        ],
+        [
+          "carry",
+          "나르다"
+        ],
+        [
+          "heavy load",
+          "무거운 짐"
+        ],
+        [
+          "No wonder",
+          "그러니 ~할 만도 하지"
+        ],
+        [
+          "ship",
+          "배"
+        ]
+      ],
+      "sounds": [
+        [
+          "Stress in two-syllable words",
+          "DES·ert, CAM·el, THIR·sty, NOS·trils, PAD·ded",
+          "앞 음절을 크고 길게, 뒤는 약하게: desert는 'DEZ-ert'(데저트, 앞을 세게). 강세를 뒤에 두면 dessert(디저트, 후식)가 돼요!"
+        ],
+        [
+          "Short u (u / o)",
+          "hump, sun, wonder",
+          "입을 살짝 벌리고 짧게 '어': hump '험프', wonder '원더' (o로 써도 '어' 소리). '우'나 '오'로 읽지 않아요."
+        ],
+        [
+          "Consonant blends",
+          "stretches, stores, sand, storm, blowing",
+          "두 자음을 모음 없이 붙여서: stores '스토어즈'의 st, blowing '블로잉'의 bl을 한 박자로. 자음 사이에 '으'를 크게 넣지 않아요."
+        ]
+      ],
+      "expression": "Open slowly and dramatically like a nature-show host looking out over hot sand, let “Who can live here?” sound curious, answer “A camel can!” with pride, lower your voice like sharing a secret on “Many people think…” and correct it clearly on “Really, the hump stores fat,” sound amazed on “thirty gallons” and “more than a week,” read the eyelash, nostril and feet facts in a steady, clear rhythm, slow down on “For thousands of years,” and end with a smile on “the ships of the desert!”",
+      "practice": [
+        "A camel is built for life in the desert.",
+        "The hump stores fat.",
+        "It can go for more than a week without drinking.",
+        "It can even close its nostrils!",
+        "They are called the ships of the desert!"
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Hello with My Hands",
+      "title_kr": "손으로 건네는 인사",
+      "genre": "Realistic fiction",
+      "topic": "Ruby's new classmate Talia is deaf and talks in American Sign Language with an interpreter beside her; at recess Ruby wants to ask her to play but does not know how, so that night she learns signs from a video with her dad, practices in the mirror, fingerspells her name to Talia the next morning, Talia teaches her the signs for play, snow and friend, and soon half the class joins them at recess to learn signs too (school, friendship, inclusion, communication, feelings)",
+      "lines": [
+        "On a *snowy* *Monday*, | a *new* *girl* named *Talia* | *joined* our *class*. ↘",
+        "Talia is *deaf*, | so she *talks* with her *hands* | in *American* *Sign* *Language*. ↘",
+        "An *interpreter* named Ms. *Rivera* | *sat* *beside* her | and *signed* *everything* our *teacher* *said*. ↘",
+        "At *recess*, | I *wanted* to *ask* Talia to *play*, | but I *didn't* *know* *how*. ↘",
+        "I *waved* and *smiled*. | She *smiled* *back*, | and then we *both* just *stood* there. ↘",
+        "That *night*, | I *asked* my *dad* to help me *find* a *video* | about *sign* *language*. ↘",
+        "I *practiced* in the *mirror* | until my *fingers* felt *tired*. ↘",
+        "The *next* *morning*, | I *walked* *right* up to Talia | and *spelled* my *name* with my *fingers*: | R, U, B, Y. ↘",
+        "Her *eyes* *lit* up! | She *signed* *back* so *fast* | that I *laughed* and *shook* my *head*. ↘",
+        "So she *slowed* *down* | and *taught* me *three* *new* *signs*: | *play*, *snow*, and *friend*. ↘",
+        "For *friend*, | you *hook* your *pointer* *fingers* *together*, | *first* *one* *way*, | *then* the *other*. ↘",
+        "*Soon*, | *half* our *class* *joined* us at *recess* | to *learn* *signs*, *too*. ↘",
+        "Now I *know* | that *talking* doesn't *always* *need* a *voice*. ↘",
+        "*Sometimes* | it just *needs* a *friend* | who is *ready* to *learn*. ↘"
+      ],
+      "targets": [
+        "joined",
+        "deaf",
+        "interpreter",
+        "recess",
+        "practiced",
+        "mirror",
+        "spelled",
+        "slowed",
+        "pointer"
+      ],
+      "vocab": [
+        [
+          "snowy",
+          "눈 오는"
+        ],
+        [
+          "join",
+          "함께하다, 들어오다"
+        ],
+        [
+          "deaf",
+          "귀가 들리지 않는, 농인의"
+        ],
+        [
+          "American Sign Language",
+          "미국 수어 (ASL)"
+        ],
+        [
+          "interpreter",
+          "통역사 (여기서는 수어 통역사)"
+        ],
+        [
+          "beside",
+          "~옆에"
+        ],
+        [
+          "sign",
+          "수어로 말하다; 수어 단어"
+        ],
+        [
+          "recess",
+          "쉬는 시간"
+        ],
+        [
+          "wave",
+          "손을 흔들다"
+        ],
+        [
+          "stand (stood)",
+          "서 있다"
+        ],
+        [
+          "video",
+          "영상"
+        ],
+        [
+          "practice",
+          "연습하다"
+        ],
+        [
+          "mirror",
+          "거울"
+        ],
+        [
+          "tired",
+          "피곤한, 지친"
+        ],
+        [
+          "spell",
+          "철자를 말하다"
+        ],
+        [
+          "light up (lit up)",
+          "(눈이) 반짝이다"
+        ],
+        [
+          "shake (shook) my head",
+          "고개를 젓다"
+        ],
+        [
+          "slow down",
+          "속도를 늦추다"
+        ],
+        [
+          "teach (taught)",
+          "가르치다"
+        ],
+        [
+          "hook",
+          "걸다, 고리처럼 걸다"
+        ],
+        [
+          "pointer finger",
+          "검지 손가락"
+        ],
+        [
+          "half",
+          "절반"
+        ],
+        [
+          "voice",
+          "목소리"
+        ],
+        [
+          "ready",
+          "준비가 된"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short e (e / ea / ie)",
+          "deaf, next, then, ready, friend",
+          "철자가 달라도 짧은 '에' 소리: deaf '데프', ready '레디', friend '프렌드'. deaf를 '디프'로 읽지 않아요."
+        ],
+        [
+          "-ed three ways",
+          "practiced, walked, laughed / joined, signed, spelled, slowed / wanted",
+          "p·k·s·f 소리 뒤는 짧은 't' (practiced '프랙티스트', walked '웍트'), 그 밖에는 'd' (joined '조인드', slowed '슬로우드'), t·d 뒤는 '이드' (wanted '원티드')."
+        ],
+        [
+          "Stress in long words",
+          "in·TER·pre·ter, a·MER·i·can, MIR·ror, RE·cess",
+          "강세 음절을 크고 길게: interpreter는 둘째 음절 'TER'(터), American은 'MER'(메), mirror는 'MIR'(미), recess는 'RE'(리)를 세게 읽어요."
+        ]
+      ],
+      "expression": "Begin like a storyteller remembering a special winter day, explain how Talia talks with her hands in a calm, respectful voice, sound wishful and a little unsure on “but I didn't know how,” let the awkward moment hang with a short pause after “stood there,” sound determined and hardworking about the video and the mirror, spell R-U-B-Y slowly and clearly, sound joyful on “Her eyes lit up!” and laugh on “so fast,” read the friend sign steps slowly like giving directions, sound proud on “half our class,” and end thoughtfully and warmly on “a friend who is ready to learn”",
+      "practice": [
+        "Talia talks with her hands.",
+        "I wanted to ask Talia to play.",
+        "I practiced in the mirror.",
+        "She taught me three new signs.",
+        "Talking doesn't always need a voice."
+      ],
+      "events": []
+    }
+  }
+}
