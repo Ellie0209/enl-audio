@@ -934,5 +934,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 37,
+    "date": "2026-12-08",
+    "levels": {
+      "1": {
+        "title": "Red Bug, Hop Up!",
+        "topic": "a child finds a little red ladybug sitting on a cup, holds out a hand, the bug hops up, the child looks at its six legs and black spots, the bug lifts its wings and zips off toward the sun, and the child waves bye (animals, insects, nature)",
+        "genre": "Rhyme"
+      },
+      "2": {
+        "title": "A Note in My Lunchbox",
+        "topic": "a child opens their lunchbox at school and finds a folded good-luck note from Mom before a spelling test, tucks it in a pocket, tells a friend it helped them feel brave, spells every word carefully and passes, then writes a thank-you note and packs it in Mom's lunch bag, and the next day Mom hugs them and thanks them (family, school, feelings, kindness)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Camels: Built for the Desert",
+        "topic": "how camels survive in the hot desert: the hump stores fat (not water) used for energy, a thirsty camel can drink about thirty gallons of water in less than fifteen minutes and then go more than a week without drinking, two rows of long eyelashes keep out blowing sand, it can close its nostrils in a sandstorm, wide padded feet keep it from sinking in soft sand, and people have ridden camels and used them to carry loads for thousands of years, so they are called ships of the desert (animals, science, habitats)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Hello with My Hands",
+        "topic": "Ruby's new classmate Talia is deaf and talks in American Sign Language with an interpreter beside her; at recess Ruby wants to ask her to play but does not know how, so that night she learns signs from a video with her dad, practices in the mirror, fingerspells her name to Talia the next morning, Talia teaches her the signs for play, snow and friend, and soon half the class joins them at recess to learn signs too (school, friendship, inclusion, communication, feelings)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
