@@ -1,0 +1,657 @@
+{
+  "day": 38,
+  "date": "2026-12-09",
+  "scripts": {
+    "1": {
+      "title": "Tick, Tock, Clock!",
+      "title_kr": "똑딱똑딱, 시계야!",
+      "genre": "Pattern text",
+      "topic": "a ticking clock follows Ben's day: at six he gets up and hops out of bed, at ten he digs in the sand, at one he has a hot bun and a cup of milk, at five it is bath time and he scrubs, and at night he is in bed and says good night (daily routine, telling time, family)",
+      "lines": [
+        "*Tick*, *tock*! | *Look* at the *clock*. ↘",
+        "It is *six*. | *Get* *up*, *Ben*! | *Hop* out of *bed*. ↘",
+        "It is *ten*. | *Ben* can *dig* | in the *sand*. ↘",
+        "It is *one*. | *Ben* has a *hot* *bun* | and a *cup* of *milk*. ↘",
+        "It is *five*. | Is it *bath* *time*? ↗ | *Yes*! | *Scrub*, *scrub*! ↘",
+        "*Tick*, *tock*. | *Ben* is in *bed*. | *Good* *night*, *Ben*! ↘"
+      ],
+      "targets": [
+        "clock",
+        "six",
+        "bed",
+        "ten",
+        "dig",
+        "sand",
+        "hot",
+        "bun",
+        "milk"
+      ],
+      "vocab": [
+        [
+          "tick, tock",
+          "똑딱똑딱 (시계 소리)"
+        ],
+        [
+          "look at",
+          "~을 보다"
+        ],
+        [
+          "clock",
+          "시계"
+        ],
+        [
+          "six",
+          "여섯, 6시"
+        ],
+        [
+          "get up",
+          "일어나다"
+        ],
+        [
+          "hop",
+          "폴짝 뛰다"
+        ],
+        [
+          "out of",
+          "~에서 밖으로"
+        ],
+        [
+          "bed",
+          "침대"
+        ],
+        [
+          "ten",
+          "열, 10시"
+        ],
+        [
+          "dig",
+          "땅을 파다"
+        ],
+        [
+          "sand",
+          "모래"
+        ],
+        [
+          "one",
+          "하나, 1시"
+        ],
+        [
+          "hot",
+          "뜨거운, 따끈한"
+        ],
+        [
+          "bun",
+          "동그란 빵"
+        ],
+        [
+          "a cup of milk",
+          "우유 한 컵"
+        ],
+        [
+          "five",
+          "다섯, 5시"
+        ],
+        [
+          "bath time",
+          "목욕 시간"
+        ],
+        [
+          "Yes!",
+          "응! 네!"
+        ],
+        [
+          "scrub",
+          "문질러 씻다"
+        ],
+        [
+          "Good night!",
+          "잘 자!"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short o",
+          "tock, clock, hop, hot",
+          "입을 세로로 크게 벌려 '아'에 가깝게: clock '클락', hot '핫', hop '합'. '오'로 읽지 않아요."
+        ],
+        [
+          "Short e",
+          "Ben, bed, ten, get",
+          "입을 살짝 옆으로 벌려 짧게 '에': bed '베드', ten '텐', get '겟'. bed와 bad(배드)를 구별해요."
+        ],
+        [
+          "Ending -ck",
+          "tick, tock, clock",
+          "ck는 'ㅋ' 소리 하나로 짧게 끝내요: tick '틱', tock '탁', clock '클락'. 끝에 '으'를 붙여 '클라크'라고 하지 않아요."
+        ]
+      ],
+      "expression": "Read “Tick, tock!” with a steady, even beat like a real clock, call “Get up, Ben!” in a bright wake-up voice, make each “It is …” time sound clear like an announcement, sound happy and hungry on “a hot bun,” let “Is it bath time?” rise and answer “Yes!” cheerfully, scrub with a bouncy rhythm, and end softly and sleepily on “Good night, Ben!”",
+      "practice": [
+        "Look at the clock.",
+        "Get up, Ben!",
+        "Ben can dig in the sand.",
+        "Is it bath time?",
+        "Good night, Ben!"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "Open Wide!",
+      "title_kr": "아~ 크게 벌려요!",
+      "genre": "Story",
+      "topic": "a child walks to the dentist with Dad and feels a little nervous in the big blue chair, Dr. Lee says open wide, counts twenty teeth with a tiny mirror, cleans and polishes them, says there are no holes because the child brushed well, then the child rinses, picks a dinosaur sticker and shows Dad shiny teeth on the way home (health, community helpers, feelings)",
+      "lines": [
+        "On *Tuesday*, | *Dad* and I *walked* to the *dentist*. ↘",
+        "I *waited* in a *big* *blue* *chair*. | I felt a *little* *nervous*. ↘",
+        "“*Open* *wide*!” | Dr. *Lee* *said* with a *smile*. ↘",
+        "She *counted* my *teeth* | with a *tiny* *mirror*. | *Twenty*! ↘",
+        "*Then* she *cleaned* and *polished* them. | It *tickled*! ↘",
+        "“Do I have *any* *holes*?” ↗ | I *asked*. ↘",
+        "“*No* *holes*! | You *brushed* *very* *well*,” | she *said*. ↘",
+        "I *rinsed* my *mouth* | and *picked* a *dinosaur* *sticker*. ↘",
+        "On the *way* *home*, | I *smiled* *big* | and *showed* *Dad* my *shiny* *teeth*! ↘"
+      ],
+      "targets": [
+        "walked",
+        "waited",
+        "counted",
+        "cleaned",
+        "polished",
+        "asked",
+        "brushed",
+        "rinsed",
+        "picked"
+      ],
+      "vocab": [
+        [
+          "Tuesday",
+          "화요일"
+        ],
+        [
+          "walk (walked)",
+          "걸어가다"
+        ],
+        [
+          "dentist",
+          "치과 의사, 치과"
+        ],
+        [
+          "wait (waited)",
+          "기다리다"
+        ],
+        [
+          "chair",
+          "의자"
+        ],
+        [
+          "a little",
+          "조금"
+        ],
+        [
+          "nervous",
+          "긴장한, 떨리는"
+        ],
+        [
+          "Open wide!",
+          "입을 크게 벌리세요!"
+        ],
+        [
+          "smile",
+          "미소; 웃다"
+        ],
+        [
+          "count (counted)",
+          "세다"
+        ],
+        [
+          "teeth",
+          "이, 치아 (tooth의 복수)"
+        ],
+        [
+          "tiny",
+          "아주 작은"
+        ],
+        [
+          "mirror",
+          "거울"
+        ],
+        [
+          "twenty",
+          "스물, 20"
+        ],
+        [
+          "clean (cleaned)",
+          "깨끗이 하다"
+        ],
+        [
+          "polish (polished)",
+          "반짝반짝 닦다"
+        ],
+        [
+          "tickle (tickled)",
+          "간지럽다, 간질이다"
+        ],
+        [
+          "hole",
+          "구멍 (여기서는 충치 구멍)"
+        ],
+        [
+          "ask (asked)",
+          "묻다"
+        ],
+        [
+          "brush (brushed)",
+          "(이를) 닦다"
+        ],
+        [
+          "rinse (rinsed)",
+          "헹구다"
+        ],
+        [
+          "pick (picked)",
+          "고르다"
+        ],
+        [
+          "sticker",
+          "스티커"
+        ],
+        [
+          "show (showed)",
+          "보여 주다"
+        ],
+        [
+          "shiny",
+          "반짝이는"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways",
+          "walked, asked, brushed, polished, rinsed, picked / cleaned, smiled, showed, tickled / waited, counted",
+          "p·k·s·sh 소리 뒤는 짧은 't' (walked '웍트', brushed '브러쉬트', rinsed '린스트'), 그 밖에는 'd' (cleaned '클린드', showed '쇼우드'), t·d 뒤는 '이드' (waited '웨이티드', counted '카운티드')."
+        ],
+        [
+          "Long i (i_e / y)",
+          "wide, smile, tiny, shiny",
+          "'아'에서 '이'로 미끄러지듯 '아이': wide '와이드', tiny '타이니', shiny '샤이니'. '이'로 짧게 읽지 않아요."
+        ],
+        [
+          "th (voiceless)",
+          "teeth, mouth, then",
+          "혀끝을 윗니와 아랫니 사이에 살짝 물고 바람을 내보내요: teeth '티쓰', mouth '마우쓰'. 'ㅅ'이나 'ㄷ'으로 바꾸지 않아요."
+        ]
+      ],
+      "expression": "Begin in a calm, everyday voice walking with Dad, sound a little shaky and quiet on “I felt a little nervous,” say “Open wide!” in Dr. Lee's kind, cheerful voice, count slowly and then announce “Twenty!” with surprise, giggle on “It tickled!”, let the worried question “Do I have any holes?” rise, answer “No holes!” with happy relief, and end proudly and brightly on “my shiny teeth!”",
+      "practice": [
+        "Dad and I walked to the dentist.",
+        "Open wide!",
+        "She counted my teeth.",
+        "Do I have any holes?",
+        "You brushed very well."
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "The Wrong Note",
+      "title_kr": "틀린 음 하나",
+      "genre": "Realistic fiction",
+      "topic": "Hana practices the piano every day for a month for her winter recital and knows her song by heart, but on stage her hands feel cold and shaky, she hits a wrong note and wants to run off the stage, then remembers her teacher Mr. Ortiz saying to keep going because the music is bigger than one note, finishes the song as the room fills with clapping, and her little brother says he didn't even hear a mistake (music, feelings, courage, family)",
+      "lines": [
+        "*Hana* *practiced* the *piano* | *every* *day* for a *month*. ↘",
+        "Her *song* was called “*Snow* *Waltz*,” | and she *knew* it by *heart*. ↘",
+        "On the *night* of the *recital*, | her *hands* felt *cold* and *shaky*. ↘",
+        "She *walked* onto the *stage*, | *sat* *down*, | and *took* a *deep* *breath*. ↘",
+        "The *first* *part* *went* *smoothly*. | *Then*, | *plink*! | She *hit* a *wrong* *note*. ↘",
+        "Hana's *cheeks* *turned* *hot*. | She *wanted* to *stop* | and *run* off the *stage*. ↘",
+        "*Then* she *remembered* | what her *teacher*, Mr. *Ortiz*, | *always* *said*: ↘",
+        "“If you *make* a *mistake*, | *keep* *going*. | The *music* is *bigger* than *one* *note*.” ↘",
+        "So Hana *kept* *playing*, | and her *fingers* *found* their *way* *again*. ↘",
+        "When she *played* the *last* *note*, | the *room* *filled* with *clapping*. ↘",
+        "*Afterward*, | her *little* *brother* *hugged* her. | “I *didn't* even *hear* a *mistake*!” ↘",
+        "Hana *laughed*. | *Maybe* one *wrong* *note* | wasn't such a *big* *deal* after *all*. ↘"
+      ],
+      "targets": [
+        "practiced",
+        "piano",
+        "recital",
+        "shaky",
+        "stage",
+        "breath",
+        "remembered",
+        "mistake",
+        "clapping"
+      ],
+      "vocab": [
+        [
+          "practice (practiced)",
+          "연습하다"
+        ],
+        [
+          "piano",
+          "피아노"
+        ],
+        [
+          "every day",
+          "매일"
+        ],
+        [
+          "month",
+          "한 달"
+        ],
+        [
+          "be called",
+          "~라고 불리다, 제목이 ~이다"
+        ],
+        [
+          "waltz",
+          "왈츠 (춤곡)"
+        ],
+        [
+          "know ~ by heart",
+          "~을 외워서 알다"
+        ],
+        [
+          "recital",
+          "발표회, 연주회"
+        ],
+        [
+          "shaky",
+          "떨리는"
+        ],
+        [
+          "stage",
+          "무대"
+        ],
+        [
+          "take a deep breath",
+          "숨을 크게 들이쉬다"
+        ],
+        [
+          "smoothly",
+          "매끄럽게, 순조롭게"
+        ],
+        [
+          "plink",
+          "띵 (피아노 건반 소리)"
+        ],
+        [
+          "hit a wrong note",
+          "틀린 음을 치다"
+        ],
+        [
+          "cheeks",
+          "볼, 뺨"
+        ],
+        [
+          "turn hot",
+          "뜨거워지다, 화끈거리다"
+        ],
+        [
+          "remember (remembered)",
+          "기억하다, 떠올리다"
+        ],
+        [
+          "mistake",
+          "실수"
+        ],
+        [
+          "keep going",
+          "계속하다, 멈추지 않다"
+        ],
+        [
+          "find their way",
+          "길을 찾다, 제자리를 찾아가다"
+        ],
+        [
+          "fill with",
+          "~로 가득 차다"
+        ],
+        [
+          "clapping",
+          "박수 (소리)"
+        ],
+        [
+          "afterward",
+          "그 후에, 끝나고 나서"
+        ],
+        [
+          "hug (hugged)",
+          "안아 주다"
+        ],
+        [
+          "not a big deal",
+          "별일 아닌, 큰일이 아닌"
+        ],
+        [
+          "after all",
+          "결국, 생각해 보니"
+        ]
+      ],
+      "sounds": [
+        [
+          "Stress in long words",
+          "pi·AN·o, re·CI·tal, re·MEM·bered, mis·TAKE",
+          "강세 음절을 크고 길게: piano는 둘째 음절 'AN'(애), recital은 'CI'(사이), remembered는 'MEM'(멤), mistake는 뒤 'TAKE'(테이크)를 세게 읽어요."
+        ],
+        [
+          "Long e (ee / ea)",
+          "deep, keep, cheeks, teacher, deal",
+          "입을 옆으로 당겨 길게 '이-': deep '디-프', cheeks '치-크스', deal '디-일'. 짧은 i(hit '힛')와 구별해요."
+        ],
+        [
+          "-ed three ways",
+          "practiced, walked, laughed / turned, played, filled, hugged / wanted",
+          "p·k·s·f 소리 뒤는 짧은 't' (practiced '프랙티스트', laughed '래프트'), 그 밖에는 'd' (played '플레이드', filled '필드'), t·d 뒤는 '이드' (wanted '원티드')."
+        ]
+      ],
+      "expression": "Begin in a steady, hardworking voice about a month of practice, sound proud on “she knew it by heart,” slow down and sound nervous on “cold and shaky,” take a real pause after “took a deep breath,” read the first part smoothly and then make “plink!” sudden and sharp, sound embarrassed and rushed on “run off the stage,” read Mr. Ortiz's advice slowly and kindly, pick up confidence on “kept playing,” sound joyful on the clapping, read the brother's line with surprised happiness, and end with a relieved, thoughtful smile",
+      "practice": [
+        "Hana practiced the piano every day.",
+        "She took a deep breath.",
+        "She hit a wrong note.",
+        "If you make a mistake, keep going.",
+        "The room filled with clapping."
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Snowflakes: Tiny Stars of Ice",
+      "title_kr": "눈송이: 얼음으로 만든 작은 별",
+      "genre": "Nonfiction",
+      "topic": "how snowflakes form and why they look the way they do: a snowflake begins high in a freezing cloud when a tiny drop of water freezes onto a speck of dust, water vapor freezes onto the ice so the crystal grows, most snow crystals have six sides or six arms, the weather shapes them into flat plates, thin needles or feathery branches, each crystal takes its own path so no two are likely to be exactly alike, each crystal is clear but snow looks white because crystals bounce light in every direction, and Vermont farmer Wilson Bentley took the first photo of a single snowflake more than a hundred years ago and photographed thousands of them (science, weather, seasons)",
+      "lines": [
+        "*Catch* a *snowflake* on a *dark* *mitten*, | and *look* *closely* *before* it *melts*. ↘",
+        "You may *see* a *tiny* *star* | with *six* *lacy* *arms*. ↘",
+        "*How* does *something* so *beautiful* | *form* in the *sky*? ↘",
+        "A *snowflake* *begins* *high* *up* | in a *freezing* *cloud*. ↘",
+        "*There*, | a *tiny* *drop* of *water* *freezes* | onto a *speck* of *dust*. ↘",
+        "*Water* *vapor*, | which is *water* in the *air* as a *gas*, | *freezes* onto the *ice*, | and the *crystal* *grows*. ↘",
+        "*Because* of the *way* *water* *freezes*, | *most* *snow* *crystals* | have *six* *sides* or *six* *arms*. ↘",
+        "The *weather* *shapes* *each* *one*. | In *some* *clouds*, | a *crystal* *becomes* a *flat* *plate* or a *thin* *needle*. ↘",
+        "In *very* *cold*, *damp* *air*, | it *grows* *long*, *feathery* *branches*. ↘",
+        "As it *falls*, | *each* *crystal* *takes* its *own* *path* | through the *clouds*. ↘",
+        "*That* is *why* *scientists* *say* | *no* *two* *snowflakes* are *likely* | to be *exactly* *alike*. ↘",
+        "Here is *another* *surprise*: | *each* *crystal* is *clear*, | like *glass*. ↘",
+        "*Snow* *looks* *white* | *because* *millions* of *crystals* | *bounce* *light* in *every* *direction*. ↘",
+        "*More* than a *hundred* *years* *ago*, | a *Vermont* *farmer* named *Wilson* *Bentley* | *took* the *first* *photo* of a *single* *snowflake*. ↘",
+        "He *photographed* *thousands* *more* | and *shared* their *hidden* *beauty* with the *world*. ↘",
+        "So *next* *time* it *snows*, | *catch* a *flake* and *look* *closely*. | You are *holding* a *one-of-a-kind* *star*! ↘"
+      ],
+      "targets": [
+        "lacy",
+        "freezing",
+        "speck",
+        "vapor",
+        "crystal",
+        "needle",
+        "feathery",
+        "scientists",
+        "photographed"
+      ],
+      "vocab": [
+        [
+          "catch",
+          "잡다, 받다"
+        ],
+        [
+          "snowflake",
+          "눈송이"
+        ],
+        [
+          "mitten",
+          "벙어리장갑"
+        ],
+        [
+          "closely",
+          "자세히"
+        ],
+        [
+          "melt",
+          "녹다"
+        ],
+        [
+          "lacy",
+          "레이스 같은, 섬세한 무늬의"
+        ],
+        [
+          "beautiful",
+          "아름다운"
+        ],
+        [
+          "form",
+          "생기다, 만들어지다"
+        ],
+        [
+          "freezing",
+          "몹시 차가운, 얼어붙는"
+        ],
+        [
+          "freeze (freezes)",
+          "얼다"
+        ],
+        [
+          "speck",
+          "아주 작은 알갱이, 티끌"
+        ],
+        [
+          "dust",
+          "먼지"
+        ],
+        [
+          "water vapor",
+          "수증기"
+        ],
+        [
+          "gas",
+          "기체"
+        ],
+        [
+          "crystal",
+          "결정 (얼음 알갱이의 규칙적인 모양)"
+        ],
+        [
+          "side",
+          "면, 변"
+        ],
+        [
+          "shape",
+          "모양을 만들다; 모양"
+        ],
+        [
+          "plate",
+          "납작한 판"
+        ],
+        [
+          "needle",
+          "바늘"
+        ],
+        [
+          "damp",
+          "축축한, 습한"
+        ],
+        [
+          "feathery",
+          "깃털 같은"
+        ],
+        [
+          "branch",
+          "나뭇가지 (모양)"
+        ],
+        [
+          "path",
+          "길, 경로"
+        ],
+        [
+          "scientist",
+          "과학자"
+        ],
+        [
+          "likely",
+          "~일 것 같은"
+        ],
+        [
+          "exactly alike",
+          "똑같은"
+        ],
+        [
+          "clear",
+          "투명한"
+        ],
+        [
+          "bounce",
+          "튕기다, 반사하다"
+        ],
+        [
+          "direction",
+          "방향"
+        ],
+        [
+          "farmer",
+          "농부"
+        ],
+        [
+          "single",
+          "단 하나의"
+        ],
+        [
+          "photograph (photographed)",
+          "사진을 찍다"
+        ],
+        [
+          "hidden",
+          "숨겨진"
+        ],
+        [
+          "one-of-a-kind",
+          "세상에 하나뿐인"
+        ]
+      ],
+      "sounds": [
+        [
+          "Stress in long words",
+          "CRYS·tal, VA·por, FEATH·er·y, SCI·en·tists, di·REC·tion",
+          "강세 음절을 크고 길게: crystal은 'CRYS'(크리스), vapor는 'VA'(베이), scientists는 'SCI'(사이), direction은 둘째 'REC'(렉)을 세게 읽어요."
+        ],
+        [
+          "ph = f",
+          "photo, photographed",
+          "ph는 'f' 소리예요: 윗니를 아랫입술에 살짝 대고 바람을 내보내요. photo '포우토우', photographed '포우터그래프트'. 'ㅍ'으로 세게 터뜨리지 않아요."
+        ],
+        [
+          "Long a (a_e / ay)",
+          "shapes, plate, takes, way, say",
+          "'에'에서 '이'로 미끄러지듯 '에이': plate '플레이트', shapes '셰이프스', way '웨이'. 짧게 '에'로 끊지 않아요."
+        ]
+      ],
+      "expression": "Open in a quiet, wondering voice as if a snowflake is really landing on your mitten, let the question “How does something so beautiful form in the sky?” sound curious, then explain each step of how a snowflake grows in a clear, steady science-show voice, slow down on “six sides or six arms,” sound amazed on “no two snowflakes are likely to be exactly alike” and on the surprise that each crystal is clear, tell the Wilson Bentley part like a true story from long ago, and end warmly and with wonder on “a one-of-a-kind star!”",
+      "practice": [
+        "A snowflake begins high up in a freezing cloud.",
+        "Most snow crystals have six sides or six arms.",
+        "No two snowflakes are likely to be exactly alike.",
+        "Snow looks white because crystals bounce light.",
+        "You are holding a one-of-a-kind star!"
+      ],
+      "events": []
+    }
+  }
+}
