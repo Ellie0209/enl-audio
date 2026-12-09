@@ -960,5 +960,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 38,
+    "date": "2026-12-09",
+    "levels": {
+      "1": {
+        "title": "Tick, Tock, Clock!",
+        "topic": "a ticking clock follows Ben's day: at six he gets up and hops out of bed, at ten he digs in the sand, at one he has a hot bun and a cup of milk, at five it is bath time and he scrubs, and at night he is in bed and says good night (daily routine, telling time, family)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "Open Wide!",
+        "topic": "a child walks to the dentist with Dad and feels a little nervous in the big blue chair, Dr. Lee says open wide, counts twenty teeth with a tiny mirror, cleans and polishes them, says there are no holes because the child brushed well, then the child rinses, picks a dinosaur sticker and shows Dad shiny teeth on the way home (health, community helpers, feelings)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "The Wrong Note",
+        "topic": "Hana practices the piano every day for a month for her winter recital and knows her song by heart, but on stage her hands feel cold and shaky, she hits a wrong note and wants to run off the stage, then remembers her teacher Mr. Ortiz saying to keep going because the music is bigger than one note, finishes the song as the room fills with clapping, and her little brother says he didn't even hear a mistake (music, feelings, courage, family)",
+        "genre": "Realistic fiction"
+      },
+      "4": {
+        "title": "Snowflakes: Tiny Stars of Ice",
+        "topic": "how snowflakes form and why they look the way they do: a snowflake begins high in a freezing cloud when a tiny drop of water freezes onto a speck of dust, water vapor freezes onto the ice so the crystal grows, most snow crystals have six sides or six arms, the weather shapes them into flat plates, thin needles or feathery branches, each crystal takes its own path so no two are likely to be exactly alike, each crystal is clear but snow looks white because crystals bounce light in every direction, and Vermont farmer Wilson Bentley took the first photo of a single snowflake more than a hundred years ago and photographed thousands of them (science, weather, seasons)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
