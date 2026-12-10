@@ -1,0 +1,641 @@
+{
+  "day": 39,
+  "date": "2026-12-10",
+  "scripts": {
+    "1": {
+      "title": "Can a Pig Quack?",
+      "title_kr": "돼지가 꽥꽥할 수 있을까?",
+      "genre": "Pattern text",
+      "topic": "a silly question-and-answer animal rhyme: can a pig quack? no, a pig can dig; can a dog hop? no, a dog can jog; can a hen swim? no, a hen can peck; can a bug hum? yes, a bug can buzz and hum; can a duck quack? yes, quack, quack, quack; and what can you do? I can sing and clap (animals, actions, humor)",
+      "lines": [
+        "Can a *pig* *quack*? ↗ | *No*, *no*! | A *pig* can *dig*. ↘",
+        "Can a *dog* *hop*? ↗ | *No*, *no*! | A *dog* can *jog*. ↘",
+        "Can a *hen* *swim*? ↗ | *No*, *no*! | A *hen* can *peck*. ↘",
+        "Can a *bug* *hum*? ↗ | *Yes*, *yes*! | A *bug* can *buzz* and *hum*. ↘",
+        "Can a *duck* *quack*? ↗ | *Yes*! | *Quack*, *quack*, *quack*! ↘",
+        "And *what* can *you* *do*? ↘ | I can *sing* and *clap*! ↘"
+      ],
+      "targets": [
+        "pig",
+        "quack",
+        "dig",
+        "dog",
+        "jog",
+        "hen",
+        "peck",
+        "bug",
+        "hum"
+      ],
+      "vocab": [
+        [
+          "pig",
+          "돼지"
+        ],
+        [
+          "quack",
+          "꽥꽥 울다 (오리 소리)"
+        ],
+        [
+          "No!",
+          "아니!"
+        ],
+        [
+          "dig",
+          "땅을 파다"
+        ],
+        [
+          "dog",
+          "개"
+        ],
+        [
+          "hop",
+          "깡충 뛰다"
+        ],
+        [
+          "jog",
+          "천천히 달리다"
+        ],
+        [
+          "hen",
+          "암탉"
+        ],
+        [
+          "swim",
+          "헤엄치다"
+        ],
+        [
+          "peck",
+          "(부리로) 콕콕 쪼다"
+        ],
+        [
+          "bug",
+          "벌레"
+        ],
+        [
+          "hum",
+          "윙윙 소리를 내다"
+        ],
+        [
+          "buzz",
+          "붕붕 날다, 윙 소리 내다"
+        ],
+        [
+          "Yes!",
+          "응! 그래!"
+        ],
+        [
+          "duck",
+          "오리"
+        ],
+        [
+          "What can you do?",
+          "너는 뭘 할 수 있니?"
+        ],
+        [
+          "sing",
+          "노래하다"
+        ],
+        [
+          "clap",
+          "손뼉을 치다"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short u",
+          "bug, hum, buzz, duck",
+          "입을 힘 빼고 살짝 벌려 짧게 '어': bug '버그', hum '험', duck '덕'. '우'로 읽지 않아요."
+        ],
+        [
+          "Short i",
+          "pig, dig, swim",
+          "입을 살짝만 벌려 짧고 가볍게 '이': pig '피그', dig '디그'. 길게 '이-'로 늘이지 않아요."
+        ],
+        [
+          "Short o",
+          "dog, hop, jog",
+          "입을 세로로 크게 벌려 '아'에 가깝게: hop '합', jog '자그'. '오'로 읽지 않아요."
+        ]
+      ],
+      "expression": "Ask each “Can a …?” question with a curious, rising voice, shake your head and laugh on “No, no!”, say each answer (“A pig can dig.”) proudly and clearly, make the bug buzz and hum softly, quack loudly and happily on the duck line, then ask the reader “And what can you do?” in a friendly voice and finish with a big, bouncy “I can sing and clap!”",
+      "practice": [
+        "Can a pig quack?",
+        "A pig can dig.",
+        "A dog can jog.",
+        "A hen can peck.",
+        "What can you do?"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "Too Many Marshmallows!",
+      "title_kr": "마시멜로가 너무 많아!",
+      "genre": "Story",
+      "topic": "on a snowy afternoon a child and Dad make hot cocoa; Dad pours warm milk and the child stirs in the cocoa and asks to add marshmallows, Dad says just a few, but the child drops in ten, they puff up and float over the top, sticky cocoa drips down the mug onto the table, they look at the mess and laugh, and Dad wipes the table and says with a wink 'Next time, just a few!' (home, family, winter, cooking, humor)",
+      "lines": [
+        "On a *snowy* *afternoon*, | *Dad* and I *made* *hot* *cocoa*. ↘",
+        "*Dad* *poured* the *warm* *milk*, | and I *stirred* in the *cocoa*. ↘",
+        "“Can I *add* *marshmallows*?” ↗ | I *asked*. ↘",
+        "“*Sure*!” Dad *said*. | “*Just* a *few*.” ↘",
+        "I *dropped* in *one*, | *two*, | *three*… | *ten* *marshmallows*! ↘",
+        "They *puffed* *up* | and *floated* *over* the *top*. ↘",
+        "*Sticky* *cocoa* *dripped* | *down* the *mug* | and onto the *table*! ↘",
+        "We *looked* at the *mess* | and *laughed* and *laughed*. ↘",
+        "Dad *wiped* the *table*. | “*Next* *time*, | *just* a *few*!” | he *said* with a *wink*. ↘"
+      ],
+      "targets": [
+        "poured",
+        "stirred",
+        "asked",
+        "dropped",
+        "puffed",
+        "floated",
+        "dripped",
+        "laughed",
+        "wiped"
+      ],
+      "vocab": [
+        [
+          "snowy",
+          "눈이 오는"
+        ],
+        [
+          "afternoon",
+          "오후"
+        ],
+        [
+          "hot cocoa",
+          "핫초코, 코코아"
+        ],
+        [
+          "pour (poured)",
+          "붓다, 따르다"
+        ],
+        [
+          "warm",
+          "따뜻한"
+        ],
+        [
+          "stir (stirred)",
+          "젓다, 휘젓다"
+        ],
+        [
+          "add",
+          "더하다, 넣다"
+        ],
+        [
+          "marshmallow",
+          "마시멜로"
+        ],
+        [
+          "ask (asked)",
+          "묻다, 물어보다"
+        ],
+        [
+          "Sure!",
+          "그럼! 좋아!"
+        ],
+        [
+          "just a few",
+          "딱 몇 개만"
+        ],
+        [
+          "drop (dropped)",
+          "떨어뜨리다, 넣다"
+        ],
+        [
+          "puff up",
+          "부풀어 오르다"
+        ],
+        [
+          "float (floated)",
+          "둥둥 뜨다"
+        ],
+        [
+          "over the top",
+          "위로 넘쳐서"
+        ],
+        [
+          "sticky",
+          "끈적끈적한"
+        ],
+        [
+          "drip (dripped)",
+          "뚝뚝 떨어지다, 흘러내리다"
+        ],
+        [
+          "mug",
+          "머그잔"
+        ],
+        [
+          "mess",
+          "엉망, 어질러진 것"
+        ],
+        [
+          "laugh (laughed)",
+          "웃다"
+        ],
+        [
+          "wipe (wiped)",
+          "닦다"
+        ],
+        [
+          "next time",
+          "다음번에"
+        ],
+        [
+          "wink",
+          "윙크"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways",
+          "asked, dropped, puffed, laughed, wiped / poured, stirred / floated, added",
+          "p·k·f 소리 뒤는 짧은 't' (dropped '드랍트', laughed '래프트'), 그 밖에는 'd' (poured '포어드', stirred '스터드'), t·d 뒤는 '이드' (floated '플로우티드')."
+        ],
+        [
+          "Long o (o / oa / ow)",
+          "cocoa, floated, snowy, over",
+          "입을 둥글게 '오'에서 '우'로 미끄러지듯 '오우': cocoa '코우코우', snowy '스노우이', over '오우버'. 짧게 '오'로 끊지 않아요."
+        ],
+        [
+          "Blends st · dr · fl",
+          "stirred, dropped, dripped, floated",
+          "두 자음을 모음 없이 붙여 한 번에: stirred '스터드'(스-터 사이에 '으' 넣지 않기), dropped '드랍트', floated '플로우티드'."
+        ]
+      ],
+      "expression": "Start in a cozy, happy voice about the snowy afternoon, ask “Can I add marshmallows?” with a hopeful rising voice, make Dad's “Just a few.” calm and gentle, count the marshmallows faster and more excited until “ten marshmallows!”, sound surprised as they puff up and float over the top, say “Sticky cocoa dripped…” with an “uh-oh” voice, laugh for real on “laughed and laughed,” and read Dad's last line in a playful, teasing voice with a wink",
+      "practice": [
+        "Dad and I made hot cocoa.",
+        "I stirred in the cocoa.",
+        "Can I add marshmallows?",
+        "They puffed up and floated over the top.",
+        "We looked at the mess and laughed."
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "Sea Otters: Cozy in the Cold",
+      "title_kr": "해달: 차가운 바다 속 포근한 털옷",
+      "genre": "Nonfiction",
+      "topic": "how sea otters live in the cold ocean: a sea otter floats on its back cracking a clam on a rock on its belly; it has no thick layer of fat like whales and seals, so it stays warm with the thickest fur of any animal, a stamp-sized patch has more hairs than a person has on their whole head; otters spend hours cleaning their fur and blowing air into it to keep their skin dry and warm; they are clever tool users that dive to the sea floor for clams and sea urchins, bang shells on a flat rock until they crack, and keep a favorite rock in a pocket of skin under their arm; at nap time they wrap themselves in seaweed or hold paws so they do not drift apart (animals, ocean, science, habitats)",
+      "lines": [
+        "*Picture* a *furry* *animal* | *floating* on its *back* | in the *cold* *ocean*. ↘",
+        "It is *cracking* a *clam* | on a *rock* on its *belly*. | *Meet* the *sea* *otter*! ↘",
+        "Sea *otters* *live* in *chilly* *water*, | but they have *no* *thick* *layer* of *fat* | to *keep* them *warm*. ↘",
+        "*Instead*, | they have the *thickest* *fur* | of *any* *animal* on *Earth*. ↘",
+        "A *patch* of *fur* the *size* of a *stamp* | has *more* *hairs* | than you have on your *whole* *head*! ↘",
+        "Otters *spend* *hours* *cleaning* their *fur* | and *blowing* *air* into it, | so their *skin* *stays* *dry* and *warm*. ↘",
+        "Sea otters are *also* *clever* *tool* *users*. ↘",
+        "They *dive* to the *sea* *floor* | for *clams* and *sea* *urchins* | and *bring* up a *flat* *rock*, *too*. ↘",
+        "*Floating* on their *backs*, | they *bang* each *shell* on the *rock* | *until* it *cracks* *open*. ↘",
+        "An otter even *keeps* a *favorite* *rock* | in a *pocket* of *skin* | *under* its *arm*! ↘",
+        "At *nap* *time*, | otters *wrap* themselves in *seaweed* | or *hold* *paws* with each *other*. ↘",
+        "*That* *way*, | they *don't* *drift* *apart* | while they *sleep*. ↘"
+      ],
+      "targets": [
+        "furry",
+        "floating",
+        "chilly",
+        "layer",
+        "thickest",
+        "clever",
+        "urchins",
+        "favorite",
+        "seaweed"
+      ],
+      "vocab": [
+        [
+          "picture",
+          "떠올려 보다, 상상하다"
+        ],
+        [
+          "furry",
+          "털이 복슬복슬한"
+        ],
+        [
+          "float (floating)",
+          "둥둥 뜨다"
+        ],
+        [
+          "ocean",
+          "바다"
+        ],
+        [
+          "crack",
+          "깨다; 금이 가다"
+        ],
+        [
+          "clam",
+          "조개"
+        ],
+        [
+          "belly",
+          "배"
+        ],
+        [
+          "sea otter",
+          "해달"
+        ],
+        [
+          "chilly",
+          "쌀쌀한, 차가운"
+        ],
+        [
+          "layer",
+          "층, 겹"
+        ],
+        [
+          "fat",
+          "지방"
+        ],
+        [
+          "instead",
+          "대신에"
+        ],
+        [
+          "thickest",
+          "가장 빽빽한, 가장 두꺼운"
+        ],
+        [
+          "fur",
+          "털"
+        ],
+        [
+          "patch",
+          "작은 부분, 조각"
+        ],
+        [
+          "stamp",
+          "우표"
+        ],
+        [
+          "spend hours",
+          "몇 시간씩 보내다"
+        ],
+        [
+          "skin",
+          "피부"
+        ],
+        [
+          "clever",
+          "영리한, 똑똑한"
+        ],
+        [
+          "tool",
+          "도구"
+        ],
+        [
+          "dive",
+          "잠수하다"
+        ],
+        [
+          "sea floor",
+          "바다 밑바닥, 해저"
+        ],
+        [
+          "sea urchin",
+          "성게"
+        ],
+        [
+          "bang",
+          "쾅 내리치다"
+        ],
+        [
+          "shell",
+          "껍데기"
+        ],
+        [
+          "favorite",
+          "가장 좋아하는"
+        ],
+        [
+          "pocket",
+          "주머니"
+        ],
+        [
+          "seaweed",
+          "해초, 미역 같은 바닷말"
+        ],
+        [
+          "paw",
+          "(동물의) 발"
+        ],
+        [
+          "drift apart",
+          "떠내려가 서로 멀어지다"
+        ]
+      ],
+      "sounds": [
+        [
+          "Stress in long words",
+          "AN·i·mal, O·cean, LAY·er, CLEV·er, FA·vor·ite, in·STEAD",
+          "강세 음절을 크고 길게: animal은 'AN'(애), ocean은 'O'(오우), favorite는 'FA'(페이), instead는 뒤 'STEAD'(스테드)를 세게 읽어요."
+        ],
+        [
+          "Th (voiceless)",
+          "thick, thickest, Earth",
+          "혀끝을 윗니와 아랫니 사이에 살짝 내밀고 바람만 '스-': thick '띡'에 가깝게, Earth '얼th'. 's'(sick)나 't'(tick)로 바꾸지 않아요."
+        ],
+        [
+          "R-controlled ur",
+          "fur, urchins",
+          "ur은 혀끝을 안쪽으로 말고 '어r' 하나로: fur '퍼r', urchins '어r친스'. '푸르'나 '우르'처럼 두 소리로 나누지 않아요."
+        ]
+      ],
+      "expression": "Open slowly in a calm, picture-it voice as if you are watching an otter float, sound cheerful on “Meet the sea otter!”, explain the cold water and fur facts in a clear, steady science-show voice, sound amazed on “more hairs than you have on your whole head!”, read the tool-using part with energy and give “bang” and “cracks open” a little punch, sound delighted on the favorite rock in its pocket, and finish softly and gently, like a lullaby, on otters holding paws while they sleep",
+      "practice": [
+        "Meet the sea otter!",
+        "Sea otters have the thickest fur of any animal.",
+        "Sea otters are also clever tool users.",
+        "They bang each shell on the rock until it cracks open.",
+        "They don't drift apart while they sleep."
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Captain Bubbles",
+      "title_kr": "캡틴 버블스",
+      "genre": "Realistic fiction",
+      "topic": "a new orange goldfish arrives in Ms. Rivera's classroom and the class decides to vote on its name on Friday; Ava wants Bubbles because it blows tiny bubbles all day and Marco wants Captain because it seems to be in charge of the tank; all week they make posters, on Friday each gives a short speech, then everyone writes a name on a slip of paper in a secret ballot; the votes are counted aloud and it is a tie, twelve to twelve; Ava suggests using both names, Captain Bubbles, the class cheers and everyone agrees, and the fish becomes the only fish with two names and twenty-four fans (school, voting, compromise, friendship, humor)",
+      "lines": [
+        "On *Monday*, | a *new* *goldfish* *arrived* | in Ms. *Rivera's* *classroom*. ↘",
+        "It was *bright* *orange* | and *swam* in *quick* *little* *circles*. ↘",
+        "“Our *fish* *needs* a *name*,” | Ms. *Rivera* *said*. | “*Let's* *vote* on it *Friday*.” ↘",
+        "*Two* *names* *quickly* *became* the *favorites*: | *Bubbles* | and *Captain*. ↘",
+        "*Ava* *wanted* *Bubbles*, | *because* the *fish* *blew* *tiny* *bubbles* | all *day* *long*. ↘",
+        "*Marco* *wanted* *Captain*, | *because* the *fish* *seemed* to be in *charge* | of the *whole* *tank*. ↘",
+        "All *week*, | the *two* *friends* *made* *colorful* *posters* | and *hung* them on the *wall*. ↘",
+        "On *Friday*, | *each* of them *gave* a *short* *speech* | to the *class*. ↘",
+        "*Then* *everyone* *wrote* a *name* on a *slip* of *paper* | and *dropped* it into a *box*. ↘",
+        "Ms. *Rivera* *called* it a *secret* *ballot*, | which *means* *no* *one* *sees* your *choice*. ↘",
+        "She *counted* the *votes* *out* *loud*. | The *room* was so *quiet* | you could *hear* the *tank* *bubble*. ↘",
+        "*Twelve* for *Bubbles*. | *Twelve* for *Captain*. | It was a *tie*! ↘",
+        "*Ava* and *Marco* *looked* at each *other*. | *Then* *Ava* *grinned*. ↘",
+        "“What if we *use* *both*?” ↗ | she *said*. | “*Captain* *Bubbles*!” ↘",
+        "The *whole* *class* *cheered*, | and *this* *time* the *vote* was *easy*: | *everyone* *agreed*. ↘",
+        "From then on, | Captain Bubbles *swam* *proudly* *around* his *tank*, | the *only* *fish* with *two* *names* | and *twenty-four* *fans*. ↘"
+      ],
+      "targets": [
+        "arrived",
+        "circles",
+        "favorites",
+        "charge",
+        "posters",
+        "speech",
+        "ballot",
+        "counted",
+        "agreed"
+      ],
+      "vocab": [
+        [
+          "goldfish",
+          "금붕어"
+        ],
+        [
+          "arrive (arrived)",
+          "도착하다"
+        ],
+        [
+          "bright",
+          "밝은, 선명한"
+        ],
+        [
+          "swim (swam)",
+          "헤엄치다"
+        ],
+        [
+          "circle",
+          "원, 동그라미"
+        ],
+        [
+          "vote",
+          "투표하다; 표"
+        ],
+        [
+          "quickly",
+          "빨리, 금세"
+        ],
+        [
+          "become (became)",
+          "~이 되다"
+        ],
+        [
+          "favorite",
+          "인기 있는 것, 가장 좋아하는 것"
+        ],
+        [
+          "blow (blew)",
+          "(불어서) 만들다, 불다"
+        ],
+        [
+          "bubble",
+          "거품, 물방울"
+        ],
+        [
+          "seem",
+          "~처럼 보이다"
+        ],
+        [
+          "in charge of",
+          "~을 책임지는, ~의 대장인"
+        ],
+        [
+          "tank",
+          "수조, 어항"
+        ],
+        [
+          "colorful",
+          "알록달록한"
+        ],
+        [
+          "poster",
+          "포스터"
+        ],
+        [
+          "hang (hung)",
+          "걸다"
+        ],
+        [
+          "give a speech",
+          "연설하다, 발표하다"
+        ],
+        [
+          "slip of paper",
+          "작은 종이 쪽지"
+        ],
+        [
+          "secret ballot",
+          "비밀 투표"
+        ],
+        [
+          "choice",
+          "선택"
+        ],
+        [
+          "count (counted)",
+          "세다"
+        ],
+        [
+          "out loud",
+          "소리 내어"
+        ],
+        [
+          "tie",
+          "동점, 무승부"
+        ],
+        [
+          "grin (grinned)",
+          "씩 웃다"
+        ],
+        [
+          "What if …?",
+          "~하면 어때?"
+        ],
+        [
+          "cheer (cheered)",
+          "환호하다"
+        ],
+        [
+          "agree (agreed)",
+          "동의하다"
+        ],
+        [
+          "proudly",
+          "자랑스럽게, 당당하게"
+        ],
+        [
+          "fan",
+          "팬"
+        ]
+      ],
+      "sounds": [
+        [
+          "Stress in long words",
+          "ar·RIVED, FA·vor·ites, CAP·tain, BAL·lot, a·GREED",
+          "강세 음절을 크고 길게: arrived는 뒤 'RIVED'(라이브드), favorites는 'FA'(페이), ballot은 'BAL'(밸), agreed는 뒤 'GREED'(그리-드)를 세게 읽어요."
+        ],
+        [
+          "Long e (ee / ea)",
+          "needs, week, speech, agreed, each, means",
+          "입을 옆으로 당겨 길게 '이-': speech '스피-치', week '위-크', agreed '어그리-드'. 짧은 i(fish '피쉬')와 구별해요."
+        ],
+        [
+          "ch vs. sh",
+          "charge, speech, each, choice / fish, short",
+          "ch는 혀를 붙였다 떼며 '취' (charge '차-r지', choice '초이스'), sh는 입술을 내밀고 바람만 '쉬' (fish '피쉬', short '쇼-r트'). 둘을 섞지 않아요."
+        ]
+      ],
+      "expression": "Begin in a bright, news-of-the-day voice about the new goldfish, read Ms. Rivera's lines in a calm teacher voice, give Ava's reason a cheerful, bubbly sound and Marco's reason a strong, important sound, speed up a little on the busy week of posters and speeches, explain the secret ballot clearly, then slow down and grow quiet and suspenseful while the votes are counted, pause before “It was a tie!” and say it with surprise, let Ava's idea rise with excitement into a proud “Captain Bubbles!”, cheer on “everyone agreed,” and end with a warm, funny smile on “twenty-four fans”",
+      "practice": [
+        "Our fish needs a name.",
+        "Let's vote on it Friday.",
+        "Each of them gave a short speech.",
+        "It was a tie!",
+        "What if we use both?"
+      ],
+      "events": []
+    }
+  }
+}
