@@ -986,5 +986,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 39,
+    "date": "2026-12-10",
+    "levels": {
+      "1": {
+        "title": "Can a Pig Quack?",
+        "topic": "a silly question-and-answer animal rhyme: can a pig quack? no, a pig can dig; can a dog hop? no, a dog can jog; can a hen swim? no, a hen can peck; can a bug hum? yes, a bug can buzz and hum; can a duck quack? yes, quack, quack, quack; and what can you do? I can sing and clap (animals, actions, humor)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "Too Many Marshmallows!",
+        "topic": "on a snowy afternoon a child and Dad make hot cocoa; Dad pours warm milk and the child stirs in the cocoa and asks to add marshmallows, Dad says just a few, but the child drops in ten, they puff up and float over the top, sticky cocoa drips down the mug onto the table, they look at the mess and laugh, and Dad wipes the table and says with a wink 'Next time, just a few!' (home, family, winter, cooking, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Sea Otters: Cozy in the Cold",
+        "topic": "how sea otters live in the cold ocean: a sea otter floats on its back cracking a clam on a rock on its belly; it has no thick layer of fat like whales and seals, so it stays warm with the thickest fur of any animal, a stamp-sized patch has more hairs than a person has on their whole head; otters spend hours cleaning their fur and blowing air into it to keep their skin dry and warm; they are clever tool users that dive to the sea floor for clams and sea urchins, bang shells on a flat rock until they crack, and keep a favorite rock in a pocket of skin under their arm; at nap time they wrap themselves in seaweed or hold paws so they do not drift apart (animals, ocean, science, habitats)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Captain Bubbles",
+        "topic": "a new orange goldfish arrives in Ms. Rivera's classroom and the class decides to vote on its name on Friday; Ava wants Bubbles because it blows tiny bubbles all day and Marco wants Captain because it seems to be in charge of the tank; all week they make posters, on Friday each gives a short speech, then everyone writes a name on a slip of paper in a secret ballot; the votes are counted aloud and it is a tie, twelve to twelve; Ava suggests using both names, Captain Bubbles, the class cheers and everyone agrees, and the fish becomes the only fish with two names and twenty-four fans (school, voting, compromise, friendship, humor)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
