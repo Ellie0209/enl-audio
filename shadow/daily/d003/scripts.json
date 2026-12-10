@@ -72,12 +72,12 @@
         [
           "Short u",
           "run, sun, pup, fun, rug, hug",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "US·UK /rʌn/, /sʌn/, /pʌp/, /fʌn/, /rʌɡ/, /hʌɡ/. /ʌ/와 /uː/를 구별한다. run, sun, fun의 끝 /n/, pup의 /p/, rug, hug의 /ɡ/를 유지한다."
         ],
         [
           "Rhyme",
           "run, sun, fun / rug, hug",
-          "강세 모음 이후 소리를 비교한다. get/set은 운율이 맞지만 let’s는 /ts/여서 정확한 운율 짝이 아니다. everyone 끝 음절과 fun은 소리가 맞지만 강세 구조는 다르다. US·UK: 강세 모음+끝소리"
+          "US·UK: run /rʌn/, sun /sʌn/, fun /fʌn/은 /ʌn/ 운율 짝이다. rug /rʌɡ/, hug /hʌɡ/는 /ʌɡ/ 운율 짝이다. 두 그룹의 끝 자음을 구별한다."
         ],
         [
           "Yes/no questions",
@@ -159,17 +159,17 @@
         [
           "-ed /t/",
           "picked, pressed, cracked, looked",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "picked US·UK /pɪkt/; pressed US /prɛst/, UK /prest/; cracked US·UK /krækt/; looked US·UK /lʊkt/. 어간 끝 /k,s,k,k/ 뒤 /t/. 한 음절을 유지한다."
         ],
         [
           "-ed /d/",
           "opened, sighed, smiled, colored",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+          "opened US /ˈoʊpənd/, UK /ˈəʊpənd/; sighed US·UK /saɪd/; smiled US·UK /smaɪld/; colored US /ˈkʌlɚd/, UK /ˈkʌləd/. 어간 끝 /n,aɪ,l,r/ 또는 영국식 colored의 /ə/ 뒤 /d/. 음절 수는 증가하지 않는다. 원문 US 철자 colored 유지."
         ],
         [
           "-ed /ɪd/",
           "handed",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "handed US·UK /ˈhændɪd/. 어간 hand의 /d/ 뒤 한 음절 /ɪd/를 붙인다. 약화 [əd] 가능."
         ]
       ],
       "expression": "Say “Snap!” sharply, sigh sadly on “Oh no,” then let Sam sound kind and playful when he asks to borrow one.",
@@ -244,14 +244,14 @@
       ],
       "sounds": [
         [
-          "Long i",
-          "night, light, right",
-          "한 음절 안에서 열린 모음에서 높은 앞모음 방향으로 이동한다. 철자와 발음을 구분한다. US·UK: /aɪ/"
+          "Long i (PRICE)",
+          "night",
+          "본문 night US·UK /naɪt/. 본문 외 비교 light /laɪt/, right /raɪt/. 세 단어는 /aɪt/ 운율을 공유한다. /aɪ/를 한 음절 안에서 연결한다."
         ],
         [
           "th sounds",
           "Earth, the, smoothly",
-          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
+          "Earth US /ɝθ/, UK /ɜːθ/; the US·UK /ðə/; smoothly US·UK /ˈsmuːðli/. Earth의 /θ/는 무성, the·smoothly의 /ð/는 유성이다. the는 모음 앞이나 강조 시 /ði/ 또는 /ðiː/도 가능하다. 본문 외 비교어는 이 행에서 제거한다."
         ],
         [
           "Contrast and focus",
@@ -354,13 +354,13 @@
         ],
         [
           "Silent l",
-          "calm, calmly, half, talk",
-          "calm, calmly, half, talk의 l은 대표 발음에서 묵음이다. calm의 /l/ 변이와 talk의 US LOT–THOUGHT 합류도 인정한다. US: /kɑm/, /hæf/, /tɔk/ / UK: /kɑːm/, /hɑːf/, /tɔːk/"
+          "calmly",
+          "본문 calmly US /ˈkɑmli/, UK /ˈkɑːmli/: calm의 l은 대표 발음에서 묵음, -ly의 l은 발음한다. 본문 외 비교 calm US /kɑm/, UK /kɑːm/; half US /hæf/, UK /hɑːf/; talk US /tɑk/, UK /tɔːk/. 지역에 따른 모음 및 /l/ 변이를 허용한다."
         ],
         [
           "Consonant sequences",
           "flickered, flashlight, flashed, blinked",
-          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
+          "flickered US /ˈflɪkɚd/, UK /ˈflɪkəd/; flashlight /ˈflæʃlaɪt/; flashed /flæʃt/; blinked /blɪŋkt/. /fl/, /bl/, /ʃt/, /ŋkt/를 모음 삽입 없이 연결한다."
         ]
       ],
       "expression": "Start slow and spooky as the lights go out, let the middle grow warm and playful with the shadow animals, and end with Minu's disappointed “Aww.”",

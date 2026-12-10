@@ -78,19 +78,19 @@
       ],
       "sounds": [
         [
-          "Short e",
+          "Short e (DRESS)",
           "red, sled, get, Meg, fell",
-          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
+          "US: red /rɛd/, sled /slɛd/, get /ɡɛt/, Meg /mɛɡ/, fell /fɛl/. UK: red /red/, sled /sled/, get /ɡet/, Meg /meɡ/, fell /fel/. /eɪ/로 미끄러지지 않고 끝 자음을 보존한다. Meg는 일반 영어 이름 발음 모델이다."
         ],
         [
-          "Short u",
+          "Short u (STRUT)",
           "up, bump, run, us",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "US·UK: up /ʌp/, bump /bʌmp/, run /rʌn/, us 강형 /ʌs/, 약형 /əs/. /uː/와 구분하며 /p/, /mp/, /n/, /s/를 보존한다. us는 문맥에 따라 약형이 가능하다."
         ],
         [
           "Consonant sequences",
           "sled",
-          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
+          "US /slɛd/, UK /sled/. 첫 /sl/을 모음 삽입 없이 연결하고 끝 /d/를 유지한다."
         ]
       ],
       "expression": "Say “Get the red sled!” with excitement, make “Sit, Meg, sit!” a quick little order, read “Go, sled, go! Fast, fast, fast!” faster and faster, say “Bump!” loud and sudden, let “Is Meg sad?” go up like a real question, answer “No!” with a laugh, and end happily on “Let's go again!”",
@@ -187,17 +187,17 @@
         [
           "-ed /t/",
           "washed, laughed, looked, barked, picked, asked",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "US: /wɑʃt/, /læft/, /lʊkt/, /bɑrkt/, /pɪkt/, /æskt/. UK: /wɒʃt/, /lɑːft/, /lʊkt/, /bɑːkt/, /pɪkt/, /ɑːskt/. 순서는 예시와 같다. 어간 끝 /t/ 이외 무성음 뒤 /t/를 붙인다. 영국 일부 지역은 laugh, ask에 /æ/도 사용한다."
         ],
         [
           "-ed /d/",
           "covered, cheered, filled, scrubbed, turned, sprayed",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+          "US: /ˈkʌvɚd/, /tʃɪrd/, /fɪld/, /skrʌbd/, /tɝnd/, /spreɪd/. UK: /ˈkʌvəd/, /tʃɪəd/, /fɪld/, /skrʌbd/, /tɜːnd/, /spreɪd/. 어간 끝 /d/ 이외 유성음 또는 모음 뒤 /d/를 붙인다. 별도 음절을 더하지 않는다."
         ],
         [
           "-ed /ɪd/",
           "darted",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "US /ˈdɑrtɪd/, UK /ˈdɑːtɪd/. 어간 끝 /t/ 또는 /d/ 뒤 /ɪd/가 붙어 한 음절 늘어난다. 미국식 [ɾ] 및 약모음 [ə] 실현도 가능하다."
         ]
       ],
       "expression": "Start like a calm Saturday, make Dad's “Let's wash it together!” bright and friendly, read the scrubbing lines like busy helpers, make “Splash!” big and wet, sound surprised when Biscuit darts through the spray, let Dad laugh on “Oops!”, and make Lily's last question go up playfully.",
@@ -301,17 +301,17 @@
         [
           "Word stress",
           "NOticed, CIRcle, CREScent, PATtern, aROUND, aWAY",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "US: /ˈnoʊtɪst/, /ˈsɝkəl/, /ˈkrɛsənt/, /ˈpætɚn/, /əˈraʊnd/, /əˈweɪ/. UK: /ˈnəʊtɪst/, /ˈsɜːkəl/, /ˈkresənt/, /ˈpætən/, /əˈraʊnd/, /əˈweɪ/. 앞 네 단어는 첫 음절, 마지막 두 단어는 둘째 음절 강세. US noticed와 pattern의 중간 /t/는 [ɾ]로 실현될 수 있다. noticed의 마지막 -ed는 /t/."
         ],
         [
           "whole = hole",
-          "whole, hole",
-          "whole의 w는 묵음이고 h는 발음한다. hole과 동음이다. 일반 wh=/w/ 규칙으로 처리하지 않는다. US: /hoʊl/ / UK: /həʊl/"
+          "whole",
+          "whole US /hoʊl/, UK /həʊl/. 첫 w는 묵음이고 h는 발음한다. 본문 외 비교어 hole도 같은 IPA이다."
         ],
         [
           "c spelling",
           "circle, crescent, once",
-          "c는 보통 /k/, e·i·y 앞에서는 흔히 /s/. circle 첫 c는 /s/, 둘째 c는 /k/; success는 /k/와 /s/. delicious의 ci는 /ʃ/. 예외를 단어별 확인한다. US·UK: /k/, /s/, /ʃ/ circle /s/ + /k/, crescent /k/ + /s/, once /s/."
+          "US: /ˈsɝkəl/, /ˈkrɛsənt/, /wʌns/. UK: /ˈsɜːkəl/, /ˈkresənt/, /wʌns/. circle의 두 c는 /s/, /k/; crescent의 첫 c는 /k/, sc는 /s/; once의 c는 /s/. c 철자의 발음은 단어별로 확인한다."
         ]
       ],
       "expression": "Open with a curious question that goes up at the end, describe the round circle and the thin curve like you are pointing at the sky, make “But the moon does not really change its shape.” sound like a surprising secret, explain the sunlight lines clearly like a teacher, slow down on the names full moon and crescent moon, and finish with an inviting, excited challenge.",
@@ -423,17 +423,17 @@
         [
           "Word stress",
           "exPLAINED, deVELoped, SPEcial, MOments, ENvelope",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "US: /ɪkˈspleɪnd/, /dɪˈvɛləpt/, /ˈspɛʃəl/, /ˈmoʊmənts/, /ˈɛnvəloʊp/ 또는 /ˈɑnvəloʊp/. UK: /ɪkˈspleɪnd/, /dɪˈveləpt/, /ˈspeʃəl/, /ˈməʊmənts/, /ˈenvələʊp/ 또는 /ˈɒnvələʊp/. 앞 두 단어는 둘째 음절, 나머지는 첫 음절 강세."
         ],
         [
-          "Vowel spelling contrasts",
-          "leather (/ɛ/, /ð/)",
-          "heavy와 leather는 /ɛ/, dreaming과 team은 /iː/, weight의 eigh는 /eɪ/. 예시에 해당하는 철자만 분류한다. US·UK: /ɛ/, /iː/, /eɪ/"
+          "Vowel spelling and voiced th",
+          "leather",
+          "US /ˈlɛðɚ/, UK /ˈleðə/. ea는 DRESS 모음이고 th는 유성 /ð/이다. 철자가 같은 모든 ea가 같은 모음은 아니다."
         ],
         [
           "Coda l",
           "film, roll, shelf, old",
-          "film은 표준적으로 한 음절 /fɪlm/. l 뒤에 모음을 넣지 않고 m으로 잇는다. 어두운 l은 혀 뒤를 올리며 방언별 실현 차이를 인정한다. US·UK: /l/ [ɫ]"
+          "US: /fɪlm/, /roʊl/, /ʃɛlf/, /oʊld/. UK: /fɪlm/, /rəʊl/, /ʃelf/, /əʊld/. 각 단어는 표준적으로 한 음절이다. 음절 끝 /l/은 흔히 [ɫ]이며 뒤 자음 앞에 모음을 추가하지 않는다."
         ]
       ],
       "expression": "Tell it like a warm family memory: sound curious when the dusty box comes down, give Grandpa a slow, proud voice, sound shocked on “Only twenty-four?”, read the list of special moments gently with a small pause at each comma, stretch “It felt like forever!”, smile on the blurry thumb picture, and end softly and thoughtfully on “but I remember every one.”",

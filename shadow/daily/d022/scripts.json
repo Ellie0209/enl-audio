@@ -70,19 +70,19 @@
       ],
       "sounds": [
         [
-          "Short i",
+          "Short i (KIT)",
           "big, gift, snip, rip",
-          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
+          "US·UK: big /bɪɡ/, gift /ɡɪft/, snip /snɪp/, rip /rɪp/. /ɪ/는 /iː/와 모음의 질이 다르다. big의 /ɡ/와 gift의 /ft/를 유지하고 끝에 모음을 넣지 않는다."
         ],
         [
           "Short o (LOT)",
           "box, Mom, on",
-          "US는 입을 벌리고 입술을 둥글게 하지 않는다. UK는 입술을 약간 둥글게 한다. dog, log, fog 등은 US /ɔ/도 허용되며 on도 지역차가 있다. US: /ɑ/ / UK: /ɒ/"
+          "box US /bɑks/, UK /bɒks/; Mom US /mɑm/, UK /mɒm/; on US /ɑn/ (일부 /ɔn/), UK /ɒn/. US LOT은 보통 비원순, UK LOT은 원순이다. dog, log, fog는 본문 밖 비교어이므로 여기서는 제외한다."
         ],
         [
-          "Short u",
+          "Short u (STRUT)",
           "cuts, hug",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "US·UK: cuts /kʌts/, hug /hʌɡ/. /ʌ/와 /uː/를 구별하고 cuts의 /ts/와 hug의 /ɡ/를 유지한다."
         ]
       ],
       "expression": "Sound excited on “It is a gift for Mom,” say “Snip, snip!” quick like scissors, sound surprised on “Rip! Oh, no!”, ask “A gift for me?” with a rising voice, and end warm on “I love it!” and “Hug!”",
@@ -181,19 +181,19 @@
       ],
       "sounds": [
         [
-          "-ed /t/",
-          "bumped, rushed, looked, asked, watched, blinked, hopped, flapped",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "Past -ed /t/",
+          "bumped, rushed, looked, asked, watched, blinked, hopped, fluffed, flapped",
+          "US·UK: bumped /bʌmpt/, rushed /rʌʃt/, looked /lʊkt/, blinked /blɪŋkt/, fluffed /flʌft/, flapped /flæpt/. asked US /æskt/, UK /ɑːskt/; watched US /wɑtʃt/, UK /wɒtʃt/; hopped US /hɑpt/, UK /hɒpt/. 어간 끝이 /t/ 아닌 무성음이면 /t/를 붙이고 음절을 늘리지 않는다. fluffed도 본문 예시이다."
         ],
         [
-          "-ed /d/",
+          "Past -ed /d/",
           "cheered",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+          "cheered US /tʃɪrd/, UK /tʃɪəd/. 어간 끝이 /d/ 아닌 유성음 또는 모음이면 /d/를 붙인다. 한 음절이다. UK에서는 cheer의 r이 단어 내부의 d 앞에서 발음되지 않는다."
         ],
         [
-          "-ed /ɪd/",
+          "Past -ed /ɪd/",
           "waited",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "US·UK /ˈweɪtɪd/; US의 자연 발화에서는 [ˈweɪɾɪd]도 가능하다. 어간 끝 /t, d/ 뒤에서는 한 음절이 추가된다. 약모음 [ə] 변이도 가능하다."
         ]
       ],
       "expression": "Say “Thump!” with a sudden, loud pop, sound worried and quick on “Is it hurt?”, whisper Mom's “Shh. Let it rest” slowly and gently, read “They waited and watched” quietly with pauses, then speed up and sound joyful on “and flew away!” and “Lily cheered.”",
@@ -295,19 +295,19 @@
       ],
       "sounds": [
         [
-          "sh sound",
+          "sh /ʃ/",
           "shelves, sharks, showed, shark",
-          "혀 앞부분을 입천장 가까이 두고 바람을 낸다. /s/와 구별한다. sh 또는 parachute의 ch, sugar의 s, delicious의 ci가 이 소리를 낸다. US·UK: /ʃ/"
+          "shelves US /ʃɛlvz/, UK /ʃelvz/; sharks US /ʃɑrks/, UK /ʃɑːks/; showed US /ʃoʊd/, UK /ʃəʊd/; shark US /ʃɑrk/, UK /ʃɑːk/. 모두 어두 /ʃ/. shelves의 /vz/와 sharks의 /ks/를 유지한다. DRESS의 US /ɛ/와 UK /e/는 이 자료의 표기 관습 차이이다."
         ],
         [
           "START vowel",
           "card, sharks, shark",
-          "US에서는 모음 뒤 r을 유지한다. UK 단독 단어는 r 없이 모음을 길게 한다. 모음 앞 연결 r은 가능하다. US: /ɑr/ / UK: /ɑː/"
+          "card US /kɑrd/, UK /kɑːd/; sharks US /ʃɑrks/, UK /ʃɑːks/; shark US /ʃɑrk/, UK /ʃɑːk/. US는 r을 유지하고 UK 표준 비권설 발음에서는 이 예시 모두 뒤에 자음이 있어 r을 발음하지 않는다."
         ],
         [
-          "Long i",
+          "Long i (PRICE)",
           "library, finally, write, five, time, bright",
-          "한 음절 안에서 열린 모음에서 높은 앞모음 방향으로 이동한다. 철자와 발음을 구분한다. US·UK: /aɪ/"
+          "library US /ˈlaɪbrɛri/, UK /ˈlaɪbrəri/; finally US·UK /ˈfaɪnəli/; write /raɪt/, five /faɪv/, time /taɪm/, bright /braɪt/ (US·UK). library와 finally의 첫 음절에 /aɪ/가 있다. write의 w와 bright의 gh는 묵음이다."
         ]
       ],
       "expression": "Sound proud and excited on “my very own library card!”, read Mr. Diaz's line in a calm, friendly voice, ask “Five books?” with a surprised, happy rise, list “three shark books, one joke book, and a dragon story” with a small pause after each, and end with big excitement on “choose five more!”",
@@ -413,19 +413,19 @@
       ],
       "sounds": [
         [
-          "th sounds",
+          "Voiceless th /θ/",
           "thunder, thunderstorm, thirty",
-          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
+          "thunder US /ˈθʌndɚ/, UK /ˈθʌndə/; thunderstorm US /ˈθʌndɚstɔrm/, UK /ˈθʌndəstɔːm/; thirty US /ˈθɝti/, UK /ˈθɜːti/ (US [ˈθɝɾi] 가능). 세 단어 어두는 모두 /θ/. 혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다."
         ],
         [
           "Unstressed final -er",
           "thunder, faster, closer, fewer, after",
-          "US는 r색 약모음, UK는 단어 단독 발음에서 r 없는 약모음. 다음 단어가 모음이면 UK linking r이 가능하다. water의 US [ɾ]도 자연스럽다. US: /ɚ/ / UK: /ə/"
+          "thunder US /ˈθʌndɚ/, UK /ˈθʌndə/; faster US /ˈfæstɚ/, UK /ˈfɑːstə/; closer US /ˈkloʊsɚ/, UK /ˈkləʊsə/; fewer US /ˈfjuːɚ/, UK /ˈfjuːə/; after US /ˈæftɚ/, UK /ˈɑːftə/. closer는 본문에서 close의 비교급이므로 /s/. UK 단독형은 r 없이, 모음 앞에서는 연결 r이 가능하다."
         ],
         [
           "Connected speech",
           "bits of ice, pushes outward",
-          "단어 끝 자음과 다음 모음을 자연스럽게 연결하되 음소를 임의로 바꾸거나 한글 음절을 강제하지 않는다. /w,j/ 시작은 모음 시작이 아니다. US flap과 UK linking r은 선택적 모델로 구분한다. US·UK: 음소 경계 연결"
+          "bits of ice US·UK /bɪts əv aɪs/; pushes outward US /ˈpʊʃɪz ˈaʊtwɚd/, UK /ˈpʊʃɪz ˈaʊtwəd/. /s/→/ə/, /v/→/aɪ/, /z/→/aʊ/ 경계를 연결할 수 있다. of의 약형 /əv/는 모델이며 실제 음원의 실현으로 확정하지 않는다."
         ]
       ],
       "expression": "Start with a loud, sharp “Crack! Boom!”, ask “what is really happening up in those dark clouds?” with curiosity, sound amazed on “five times hotter than the surface of the sun!”, slow down and count clearly in the seconds part, read the safety rule “When thunder roars, go indoors!” strong and firm like a coach, and end bright and playful on “splash in the puddles!”",

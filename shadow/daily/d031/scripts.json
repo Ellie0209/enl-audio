@@ -74,19 +74,19 @@
       ],
       "sounds": [
         [
-          "Short i",
+          "Short i (KIT)",
           "pins, six, hit, it, big",
-          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
+          "pins US·UK /pɪnz/; six US·UK /sɪks/; hit US·UK /hɪt/; it US·UK /ɪt/; big US·UK /bɪɡ/. /ɪ/. pins의 /z/와 big의 /ɡ/를 유지한다."
         ],
         [
-          "Short e",
+          "Short e (DRESS)",
           "set, ten, red, left",
-          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
+          "set US /sɛt/, UK /set/; ten US /tɛn/, UK /ten/; red US /rɛd/, UK /red/; left US /lɛft/, UK /left/. US /ɛ/, UK /e/는 넓은 IPA 관례. /eɪ/로 바꾸지 않는다."
         ],
         [
           "Consonant sequences",
-          "left, fast (US /æ/, UK /ɑː/), jump",
-          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군 fast: US /fæst/, UK /fɑːst/. left /lɛft/, jump /dʒʌmp/."
+          "left, fast, jump",
+          "left US /lɛft/, UK /left/; fast US /fæst/, UK /fɑːst/; jump US·UK /dʒʌmp/. /ft/, /st/, /mp/. fast는 TRAP–BATH 방언 차이를 허용한다."
         ]
       ],
       "expression": "Count calmly on “Dad and I set up ten pins,” say “Roll, ball, roll!” like a cheer, make each “Bam!” short and loud, let “Can I hit them?” rise with hope, speed up on “I roll it fast,” and end with a big, happy shout on “All ten are down!”",
@@ -178,18 +178,18 @@
       "sounds": [
         [
           "Regular past -ed",
-          "pressed, looked / opened, stayed / added, counted",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/ added /ˈædɪd/, counted /ˈkaʊntɪd/; pressed /prɛst/, looked /lʊkt/; opened US /ˈoʊpənd/, UK /ˈəʊpənd/; stayed /steɪd/."
+          "pressed, looked, asked / opened, groaned, giggled, stayed / added, landed, counted, decorated",
+          "pressed US /prɛst/, UK /prest/; looked US·UK /lʊkt/; asked US /æskt/, UK /ɑːskt/; opened US /ˈoʊpənd/, UK /ˈəʊpənd/; groaned US /ɡroʊnd/, UK /ɡrəʊnd/; giggled US·UK /ˈɡɪɡəld/; stayed US·UK /steɪd/; added US·UK /ˈædɪd/; landed US·UK /ˈlændɪd/; counted US·UK /ˈkaʊntɪd/; decorated US /ˈdɛkəreɪtɪd/, UK /ˈdekəreɪtɪd/. 그룹 순서 /t/, /d/, /ɪd/. 어간 끝 /t,d/ 뒤에만 음절 추가. 나머지는 끝소리의 유성 여부로 결정한다."
         ],
         [
           "Long o (GOAT)",
           "no, snowy, groaned, hold",
-          "한 음절 안에서 모음이 이동한다. US와 UK의 시작 모음이 다르며 한글 오우를 강제하지 않는다. US: /oʊ/ / UK: /əʊ/"
+          "no US /noʊ/, UK /nəʊ/; snowy US /ˈsnoʊi/, UK /ˈsnəʊi/; groaned US /ɡroʊnd/, UK /ɡrəʊnd/; hold US /hoʊld/, UK /həʊld/. US /oʊ/, UK /əʊ/. groaned 끝 /nd/와 hold 끝 /ld/를 유지한다."
         ],
         [
           "Soft c and soft g",
-          "icing / gingerbread (g 두 개 모두 /dʒ/)",
-          "icing /ˈaɪsɪŋ/, gingerbread US /ˈdʒɪndʒɚbrɛd/, UK /ˈdʒɪndʒəbrɛd/. c는 /s/, 두 g는 /dʒ/. get, give, girl은 예외 /ɡ/. US·UK: /s/, /dʒ/"
+          "icing / gingerbread",
+          "icing US·UK /ˈaɪsɪŋ/; gingerbread US /ˈdʒɪndʒɚbrɛd/, UK /ˈdʒɪndʒəbred/. icing의 c는 /s/, gingerbread의 두 g는 /dʒ/. c와 g의 발음은 철자 환경만으로 항상 결정되지 않는다."
         ]
       ],
       "expression": "Start in a cozy storyteller voice, sound pleased and confident on “So far, so good!”, slow down as the roof slides and lands, make Leo's “Oh, no!” a loud, groaning cry, give Ava a cheerful, giggly voice with a clever plan, count calmly and then sound proud on “it stayed up!”, and end with a sly, hopeful question on “Can we eat the extras?”",
@@ -287,19 +287,19 @@
       ],
       "sounds": [
         [
-          "Unstressed final y",
+          "Unstressed final y (HAPPY)",
           "tummy, funny, heavy, bunny",
-          "tummy, funny, heavy, bunny 끝의 약한 /i/. /ɪ/와 같은 것으로 설명하지 않으며 y가 항상 /i/인 것은 아니다. US·UK: /i/"
+          "tummy US·UK /ˈtʌmi/; funny US·UK /ˈfʌni/; heavy US /ˈhɛvi/, UK /ˈhevi/; bunny US·UK /ˈbʌni/. 끝의 약한 /i/를 KIT /ɪ/와 구별한다. y가 항상 /i/인 것은 아니다."
         ],
         [
           "Long o (GOAT)",
-          "pillow, borrow, own, told, woke, home (borrow 첫 모음도 방언 차이)",
-          "한 음절 안에서 모음이 이동한다. US와 UK의 시작 모음이 다르며 한글 오우를 강제하지 않는다. US: /oʊ/ / UK: /əʊ/ borrow US /ˈbɑroʊ/ (또는 /ˈbɔroʊ/), UK /ˈbɒrəʊ/."
+          "pillow, borrow, own, told, woke, home",
+          "pillow US /ˈpɪloʊ/, UK /ˈpɪləʊ/; borrow US /ˈbɑroʊ; ˈbɔroʊ/, UK /ˈbɒrəʊ/; own US /oʊn/, UK /əʊn/; told US /toʊld/, UK /təʊld/; woke US /woʊk/, UK /wəʊk/; home US /hoʊm/, UK /həʊm/. US /oʊ/, UK /əʊ/. borrow 첫 모음은 US /ɑ/ 또는 /ɔ/ 변이가 가능하다."
         ],
         [
           "c spelling",
           "cousin, popcorn / noticed, success",
-          "c는 보통 /k/, e·i·y 앞에서는 흔히 /s/. circle 첫 c는 /s/, 둘째 c는 /k/; success는 /k/와 /s/. delicious의 ci는 /ʃ/. 예외를 단어별 확인한다. US·UK: /k/, /s/, /ʃ/"
+          "cousin US·UK /ˈkʌzən/; popcorn US /ˈpɑpˌkɔrn/, UK /ˈpɒpˌkɔːn/; noticed US /ˈnoʊtɪst/, UK /ˈnəʊtɪst/; success US /səkˈsɛs/, UK /səkˈses/. cousin, popcorn의 c=/k/, noticed의 c=/s/. success의 두 c는 /k/와 /s/."
         ]
       ],
       "expression": "Begin in a bright, excited voice as you pack and play, then slow down and get softer when the lights go off and the room looks strange, sound worried on “I had left my stuffed bear, Pudding, at home!”, make June's “Are you okay?” a gentle, caring whisper that rises, sound relieved and warm when June lends her bunny, read the jokes line sleepily, and end proud and happy on “My first sleepover was a success!”",
@@ -415,17 +415,17 @@
         [
           "THOUGHT vowel",
           "saws, sawdust, straw",
-          "saw, straw는 UK /ɔː/. US에서는 cot–caught 합류 여부에 따라 /ɔ/ 또는 /ɑ/. /aʊ/가 아니다. US: /ɔ/ 또는 /ɑ/ / UK: /ɔː/"
+          "saws US /sɔz; sɑz/, UK /sɔːz/; sawdust US /ˈsɔˌdʌst; ˈsɑˌdʌst/, UK /ˈsɔːdʌst/; straw US /strɔ; strɑ/, UK /strɔː/. US /ɔ/ 또는 합류 방언 /ɑ/, UK /ɔː/. saws 끝 /z/."
         ],
         [
-          "c spelling",
+          "Soft c",
           "ice, icehouses, space, replaced",
-          "c는 보통 /k/, e·i·y 앞에서는 흔히 /s/. circle 첫 c는 /s/, 둘째 c는 /k/; success는 /k/와 /s/. delicious의 ci는 /ʃ/. 예외를 단어별 확인한다. US·UK: /k/, /s/, /ʃ/"
+          "ice US·UK /aɪs/; icehouses US·UK /ˈaɪsˌhaʊzɪz/; space US·UK /speɪs/; replaced US·UK /rɪˈpleɪst/. 모든 예시에서 c=/s/. icehouses의 houses 부분 /haʊzɪz/."
         ],
         [
           "Regular past -ed",
-          "checked, packed, chased, replaced / delivered, disappeared / needed",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+          "checked, packed, chased, replaced / used, delivered, disappeared / needed",
+          "checked US /tʃɛkt/, UK /tʃekt/; packed US·UK /pækt/; chased US·UK /tʃeɪst/; replaced US·UK /rɪˈpleɪst/; used US·UK /juːzd/; delivered US /dɪˈlɪvɚd/, UK /dɪˈlɪvəd/; disappeared US /ˌdɪsəˈpɪrd/, UK /ˌdɪsəˈpɪəd/; needed US·UK /ˈniːdɪd/. 그룹 순서 /t/, /d/, /ɪd/. used는 본문에서 일반 과거 동사로 /juːzd/. 어간 끝 /t,d/ 뒤에만 음절 추가."
         ]
       ],
       "expression": "Read like a friendly history guide: start casually on today's refrigerator, sound surprised on “there were no refrigerators at all,” ask “How did people keep milk and meat fresh?” as a real question and answer it with excitement, read the cutting and packing lines with steady, hardworking energy, sound amazed on “all the way into summer!”, smile through the iceman and the children chasing the wagon, and end with warm respect on “remember the hardworking ice harvesters!”",

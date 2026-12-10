@@ -70,19 +70,19 @@
       ],
       "sounds": [
         [
-          "Short e",
+          "Short e (DRESS)",
           "leg, get, vet, pets, red",
-          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
+          "leg US /lɛɡ/, UK /leɡ/; get US /ɡɛt/, UK /ɡet/; vet US /vɛt/, UK /vet/; pets US /pɛts/, UK /pets/; red US /rɛd/, UK /red/. /ɛ/와 /e/는 이 자료의 DRESS 표기 관습이다. /eɪ/로 늘리지 않고 pets의 끝 /ts/를 보존한다."
         ],
         [
-          "Short u",
+          "Short u (STRUT)",
           "Gus, cut, run, hug",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "Gus US·UK /ɡʌs/; cut US·UK /kʌt/; run US·UK /rʌn/; hug US·UK /hʌɡ/. 끝소리는 각각 /s/, /t/, /n/, /ɡ/이다. 본문에 없는 /b/ 대신 실제 끝소리를 연습한다. Gus는 통상적인 영어 이름 발음이며 이 음원의 실현은 미확인이다."
         ],
         [
           "v / b",
           "van, vet / bad",
-          "/v/는 윗니와 아랫입술 사이 마찰+성대 진동, /b/는 두 입술을 닫았다가 연다. 별도 모음을 넣지 않는다. US·UK: /v/ ~ /b/"
+          "van US·UK /væn/; vet US /vɛt/, UK /vet/; bad US·UK /bæd/. /v/는 윗니와 아랫입술 사이의 유성 마찰음, /b/는 두 입술을 닫았다 여는 유성 파열음이다. 예시 모두 첫소리 대비이며 최소대립쌍은 아니다."
         ]
       ],
       "expression": "Sound worried and slow on “His leg is bad.”, get moving on “We get in the van.”, lift your voice on the question “Is it a cut?”, sound gentle and calm while the vet helps, praise Gus warmly on “Good dog, Gus!” and finish happy and cozy on “I hug my dog.”",
@@ -171,17 +171,17 @@
         [
           "-ed /t/",
           "raced, reached, stomped, looked, walked, pushed",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "raced US·UK /reɪst/; reached US·UK /riːtʃt/; stomped US /stɑmpt/, UK /stɒmpt/; looked US·UK /lʊkt/; walked US /wɑkt/, UK /wɔːkt/; pushed US·UK /pʊʃt/. 어간 끝 /s/, /tʃ/, /p/, /k/, /k/, /ʃ/ 뒤에 /t/가 붙는다. 음절 수는 그대로다. walked는 US /wɔkt/ 변이도 허용한다."
         ],
         [
           "-ed /d/",
           "grabbed, pulled, frowned, smiled",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+          "grabbed US·UK /ɡræbd/; pulled US·UK /pʊld/; frowned US·UK /fraʊnd/; smiled US·UK /smaɪld/. 어간 끝 /b/, /l/, /n/, /l/ 뒤에 /d/를 붙인다. 음절을 추가하지 않는다. opened는 본문 예시가 아니므로 이 항목에서 제외한다."
         ],
         [
           "-ed /ɪd/",
           "shouted",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "shouted US·UK /ˈʃaʊtɪd/. 어간 shout의 끝 /t/ 뒤 /ɪd/가 붙어 두 음절이 된다. 약모음 [ə]나 미국식 [ɾ] 실현은 허용 가능한 변이이며 필수는 아니다."
         ]
       ],
       "expression": "Start fast and excited as Noah races to the swing, sound sharp and upset on “Hey! I was here first!”, make “stomped away” heavy and grumpy, slow down and sound quiet and lonely in the middle, say “I'm sorry I grabbed it” softly and honestly, let Ava's question go up kindly, and end bright and happy as they push each other.",
@@ -284,18 +284,18 @@
       "sounds": [
         [
           "Word stress",
-          "MAGnet, inVISible, PLAS tic, toGETHer",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "MAGnet, inVISible, PLAStic, toGETHer",
+          "magnet US·UK /ˈmæɡnət/; invisible US·UK /ɪnˈvɪzəbəl/; plastic US·UK /ˈplæstɪk/; together US /təˈɡɛðɚ/, UK /təˈɡeðə/. magnet과 plastic은 첫 음절, invisible과 together는 둘째 음절 주강세. plastic의 철자에 불필요한 공백을 넣지 않는다. perfect는 본문 밖 비교어이므로 제외한다."
         ],
         [
           "iron",
           "iron",
-          "US는 r색 모음이 남고 UK는 비-r음이다. 철자 순서대로 /aɪrən/을 강제하지 않는다. US /aɪrn/ 표기도 가능하다. US: /ˈaɪɚn/ / UK: /aɪən/"
+          "iron US /aɪrn/, UK /aɪən/. US는 /aɪɚn/ 표기도 허용한다. UK는 단독형에 /r/이 없으며 /aɪrən/처럼 철자 순서대로 발음을 강요하지 않는다."
         ],
         [
           "th sounds",
           "things, north, south, without, together",
-          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
+          "things US·UK /θɪŋz/; north US /nɔrθ/, UK /nɔːθ/; south US·UK /saʊθ/; without US /wɪˈðaʊt/ 또는 /wɪˈθaʊt/, UK /wɪˈðaʊt/; together US /təˈɡɛðɚ/, UK /təˈɡeðə/. 앞 세 단어는 무성 /θ/, together는 유성 /ð/. without은 유성 /ð/를 대표 지도 모델로 사용하되 미국식 무성 /θ/도 정답으로 인정한다. 본문 밖 비교어 대신 이 다섯 단어로 연습한다."
         ]
       ],
       "expression": "Read like a curious science presenter: sound amazed on “invisible power” and “without touching them!”, list iron, steel, paper clips and nails clearly, pause on each comma in “wood, plastic, or paper”, make “they snap together!” quick and surprising, make “push each other away” firm, and end with an inviting, friendly question.",
@@ -406,18 +406,18 @@
       "sounds": [
         [
           "Word stress",
-          "LANtern, BATtery, NEIGHbor, toGETHer, upRIGHT",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "LANtern, BATtery, NEIGHbor, toGETHer, UPright",
+          "lantern US /ˈlæntɚn/, UK /ˈlæntən/; battery US /ˈbætɚi/, UK /ˈbætəri/; neighbor US /ˈneɪbɚ/, UK /ˈneɪbə/; together US /təˈɡɛðɚ/, UK /təˈɡeðə/; upright US·UK /ˈʌpraɪt/. together만 둘째 음절, 나머지는 대표 단독형 첫 음절 주강세. battery의 US [ɾ]는 가능하며 UK의 모음 앞 /r/은 유지한다. upright의 문장 강세 변이를 허용한다."
         ],
         [
           "Regular past -ed",
           "placed, looked, tipped / glued, whispered / started",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+          "placed US·UK /pleɪst/; looked US·UK /lʊkt/; tipped US·UK /tɪpt/; glued US·UK /ɡluːd/; whispered US /ˈwɪspɚd/, UK /ˈwɪspəd/; started US /ˈstɑrtɪd/, UK /ˈstɑːtɪd/. 앞 3개는 /t/, 다음 2개는 /d/, started는 /ɪd/. started만 어간 대비 한 음절 늘어난다. 철자 아닌 어간 마지막 음소를 기준으로 분류한다."
         ],
         [
           "Connected speech",
           "lined up, gust of wind, walk it with",
-          "단어 끝 자음과 다음 모음을 자연스럽게 연결하되 음소를 임의로 바꾸거나 한글 음절을 강제하지 않는다. /w,j/ 시작은 모음 시작이 아니다. US flap과 UK linking r은 선택적 모델로 구분한다. US·UK: 음소 경계 연결"
+          "lined up US·UK /laɪnd ʌp/; gust of wind US·UK /ɡʌst əv wɪnd/; walk it with US /wɑk ɪt wɪð/, UK /wɔːk ɪt wɪð/. /d/→/ʌ/, /t/→/ə/, /k/→/ɪ/ 경계를 부드럽게 연결한다. of는 약형 /əv/ 모델이다. with는 /wɪθ/도 가능하다. 구절 전사는 모델이며 실제 음원 연결·억양을 확인한 결과가 아니다."
         ]
       ],
       "expression": "Tell it like a quiet evening memory: cozy and proud while you make the lantern, slow and nervous as the sun goes down, make “spooky shadows” sound a little scary, whisper the worried question with your voice going up, give Mrs. Okafor a calm, warm voice, speed up a little when the lantern goes dark, sound amazed at the river of lights, and end slow and peaceful on the last line.",

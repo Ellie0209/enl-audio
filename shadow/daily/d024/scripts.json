@@ -70,19 +70,19 @@
       ],
       "sounds": [
         [
-          "Short a",
+          "Short a (TRAP)",
           "mat, cat, Sam, glad",
-          "턱을 내리고 혀를 앞쪽에 둔다. 한국어 애와 동일하지 않다. past, fast, laugh 등은 영국 남부 /ɑː/ 변이를 구별한다. US·UK: /æ/"
+          "mat: US /mæt/, UK /mæt/; cat: US /kæt/, UK /kæt/; Sam: US /sæm/, UK /sæm/; glad: US /ɡlæd/, UK /ɡlæd/. 턱을 낮추고 혀를 앞에 둔다. /æ/는 한국어 애와 같지 않다. Sam은 인명 모델이다."
         ],
         [
-          "Short u",
+          "Short u (STRUT)",
           "cup, hugs",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "cup: US /kʌp/, UK /kʌp/; hugs: US /hʌɡz/, UK /hʌɡz/. 끝 /p/와 /ɡz/를 보존한다. hugs는 /ɡ/ 뒤 -s /z/가 붙는다."
         ],
         [
-          "Short i",
+          "Short i (KIT)",
           "big, dish, is, Pip",
-          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
+          "big: US /bɪɡ/, UK /bɪɡ/; dish: US /dɪʃ/, UK /dɪʃ/; is: US /ɪz/, UK /ɪz/; Pip: US /pɪp/, UK /pɪp/. /iː/와 모음의 질을 구별한다. is의 끝은 /z/이며 약형은 문맥에 따라 가능하다. Pip은 인명 모델이다."
         ]
       ],
       "expression": "Sound excited on “Aunt Kim is coming!”, read the “Set a…” lines with a steady beat, ask “Is that the cat?” with a rising voice, say “Get down, Pip!” firmly, and sound warm and proud on “What a big help!”",
@@ -183,17 +183,17 @@
         [
           "-ed /t/",
           "gasped, looked, walked, laughed",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "gasped: US /ɡæspt/, UK /ɡɑːspt/; looked: US /lʊkt/, UK /lʊkt/; walked: US /wɔkt/, UK /wɔːkt/; laughed: US /læft/, UK /lɑːft/. 무성음(/t/ 제외) 뒤 /t/. 한 음절을 더하지 않는다. gasped와 laughed는 남부 표준 영국식 BATH 모음과 미국식 TRAP 모음이 다르다. walked는 미국의 cot–caught 합류 화자에서 /ɑ/도 가능하다."
         ],
         [
           "-ed /d/",
-          "grabbed, hurried, opened, remembered, pulled",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/ opened, hurried, remembered는 각각 2, 2, 3음절(대표 발음). -ed /d/가 별도 음절을 만들지 않는다는 뜻이지 단어 전체가 한 박자는 아니다."
+          "grabbed, hurried, opened, remembered, pulled, wondered, giggled",
+          "grabbed: US /ɡræbd/, UK /ɡræbd/; hurried: US /ˈhɝid/, UK /ˈhʌrid/; opened: US /ˈoʊpənd/, UK /ˈəʊpənd/; remembered: US /rɪˈmɛmbɚd/, UK /rɪˈmembəd/; pulled: US /pʊld/, UK /pʊld/; wondered: US /ˈwʌndɚd/, UK /ˈwʌndəd/; giggled: US /ˈɡɪɡəld/, UK /ˈɡɪɡəld/. 유성음(/d/ 제외) 또는 모음 뒤 /d/. 어간의 음절 수 유지. hurried는 미국식 NURSE 계열과 영국식 STRUT+r을 구분한다. wondered, giggled도 본문에 있다."
         ],
         [
           "-ed /ɪd/",
           "traded",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "traded: US /ˈtreɪdɪd/, UK /ˈtreɪdɪd/. 어간 끝 /t,d/ 뒤에만 약음절을 추가한다. 실제 약모음 [ə] 변이도 가능하다. traded는 두 음절이다."
         ]
       ],
       "expression": "Read the first lines in a quick, everyday voice, gasp and sound shocked on “This isn't mine!”, let “He must have mine!” sound like an idea popping up, ask “Is this yours?” with a hopeful rising voice, make Marco's “I wondered where it went!” cheerful and relieved, and end with a happy, friendly tone.",
@@ -303,19 +303,19 @@
       ],
       "sounds": [
         [
-          "Stressed r vowel",
+          "NURSE vowel",
           "earthworms, worm",
-          "강세 있는 NURSE 모음이다. US는 r색 모음, UK는 길고 중앙의 모음이며 단독 단어의 뒤 r을 따로 읽지 않는다. US: /ɝ/ / UK: /ɜː/"
+          "earthworms: US /ˈɝθwɝmz/, UK /ˈɜːθwɜːmz/; worm: US /wɝm/, UK /wɜːm/. 미국식 /ɝ/, 비권설 영국식 /ɜː/. earthworms의 첫 음절에 주강세를 두고 복수형 끝 /z/를 유지한다."
         ],
         [
-          "Consonant sequences",
+          "Consonant clusters",
           "stretch, squeeze",
-          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
+          "stretch: US /strɛtʃ/, UK /stretʃ/; squeeze: US /skwiːz/, UK /skwiːz/. stretch의 첫 /str/과 끝 단일 파찰음 /tʃ/, squeeze의 첫 /skw/와 끝 /z/를 구분한다. 둘 다 한 음절이다."
         ],
         [
-          "th sounds",
-          "earthworms, breathe, through, their",
-          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
+          "th: /θ/ vs /ð/",
+          "earthworms, through / breathe, their",
+          "earthworms: US /ˈɝθwɝmz/, UK /ˈɜːθwɜːmz/; through: US /θruː/, UK /θruː/; breathe: US /briːð/, UK /briːð/; their: US /ðɛr/, UK /ðeə/. earthworms, through는 무성 /θ/; breathe, their는 유성 /ð/. their의 영국식 표기는 단독 강형 기준이며 문장에서는 약형 및 연결 r이 가능하다."
         ]
       ],
       "expression": "Start with a curious, noticing voice on the sidewalk scene, read the “no bones, no eyes, and no legs” list with a small pause after each part, ask “How do they move?” with a clear rising voice, stretch out the word “long” and say “short” quickly to act out the movement, sound amazed on “castings, a rich food for plants,” and end kindly and proudly on “It's a garden helper!”",
@@ -428,19 +428,19 @@
       ],
       "sounds": [
         [
-          "Final syllabic l",
+          "Final weak syllable with l",
           "tumble, thistle, prickles",
-          "끝 -le는 약한 음절 하나를 이룬다. 혀끝을 치경에 대고 혀 뒤를 올린다. little은 US [ɾ] 변이도 가능; thistle의 t는 묵음. US·UK: /əl/ 또는 [l̩]"
+          "tumble: US /ˈtʌmbəl/, UK /ˈtʌmbəl/; thistle: US /ˈθɪsəl/, UK /ˈθɪsəl/; prickles: US /ˈprɪkəlz/, UK /ˈprɪkəlz/. 어말 약음절의 /əl/은 [l̩]로 실현될 수 있다. thistle의 t는 묵음, prickles의 끝 /z/를 유지한다. 본문 내 비교: littlest는 l이 단어 끝에 있지 않으므로 어말 예시에서 제외한다. US /ˈlɪtələst/ (CMUdict 음소 전사), UK /ˈlɪtlɪst/ (Collins 표기); 미국식 [ɾ] 변이 가능."
         ],
         [
-          "STRUT vs LOT",
-          "fluff, tumble, just / fox, spot / nobody (GOAT 첫 모음)",
-          "fluff, tumble, just는 STRUT, fox, spot은 LOT. nobody 첫 모음은 GOAT /oʊ/ 또는 /əʊ/이므로 LOT 예시에서 제외한다. US: /ʌ/ ~ /ɑ/ / UK: /ʌ/ ~ /ɒ/ nobody: US /ˈnoʊbədi/, UK /ˈnəʊbədi/ (다른 약모음 변이도 있음). 첫 모음이 LOT이 아니다."
+          "STRUT vs LOT; GOAT contrast",
+          "fluff, tumble, just / fox, spot / nobody",
+          "fluff: US /flʌf/, UK /flʌf/; tumble: US /ˈtʌmbəl/, UK /ˈtʌmbəl/; just: US /dʒʌst/, UK /dʒʌst/; fox: US /fɑks/, UK /fɒks/; spot: US /spɑt/, UK /spɒt/; nobody: US /ˈnoʊbɑdi/, UK /ˈnəʊbədi/ or /ˈnəʊbɒdi/. 첫 강세 모음 기준 STRUT: fluff, tumble, just; LOT: fox, spot; GOAT: nobody. nobody의 Cambridge 대표 US 둘째 모음 /ɑ/, UK /ə/ 또는 /ɒ/. just는 문맥에 따라 약화될 수 있다."
         ],
         [
           "Regular past -ed",
           "peeked / sighed / decided",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+          "peeked: US /piːkt/, UK /piːkt/; sighed: US /saɪd/, UK /saɪd/; decided: US /dɪˈsaɪdɪd/, UK /dɪˈsaɪdɪd/. peeked /t/, sighed /d/, decided /ɪd/. decided만 어간보다 한 음절이 늘어난다. 미국식 d의 실현은 발화에 따라 달라질 수 있다."
         ]
       ],
       "expression": "Begin like a storyteller, slow and gentle, let Bramble's “Nobody wants to play with a prickly ball like me” sound sad and quiet, make “Now I'm fluffy, too!” hopeful and proud, drop to a tense, low voice on the dark shadow, shout “Fox!” in alarm, speed up as the rabbits dash and Bramble rolls, make the fox's “Ouch!” sharp and funny, let Clover's “Your prickles saved me!” sound amazed and grateful, and end warm and slow on “prickles and all.”",

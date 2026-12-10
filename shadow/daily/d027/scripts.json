@@ -70,19 +70,19 @@
       ],
       "sounds": [
         [
-          "Short u",
+          "Short u (STRUT)",
           "sun, rug, pup, Bud, hug, snug, bug",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "US·UK: sun /sʌn/, rug /rʌɡ/, pup /pʌp/, Bud /bʌd/ (이름의 일반적 발음 모델), hug /hʌɡ/, snug /snʌɡ/, bug /bʌɡ/. 끝 자음까지 살린다. /uː/처럼 입술을 둥글게 하지 않는다."
         ],
         [
-          "Short i",
+          "Short i (KIT)",
           "big, sits, in, fit, it",
-          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
+          "US·UK: big /bɪɡ/, sits /sɪts/, in /ɪn/, fit /fɪt/, it /ɪt/. /iː/보다 혀를 낮고 중앙 쪽에 둔다. sits는 끝 /ts/를 모음 없이 잇는다."
         ],
         [
-          "Consonant sequences",
+          "Initial consonant cluster /sn/",
           "snug",
-          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
+          "US·UK: snug /snʌɡ/. /s/에서 /n/으로 바로 이어 한 음절로 읽는다. 끝 /ɡ/를 /k/로 바꾸거나 뒤에 모음을 붙이지 않는다."
         ]
       ],
       "expression": "Read the first line slowly and shiver a little on “cold,” keep a bouncy beat on “Tom the cat hops in. / Bud the pup hops in,” let “Can Dad fit?” rise like a real question, answer “Yes, he can!” happily, squeeze on each “Hug,” and end with a big cozy smile on “snug as a bug in a rug!”",
@@ -166,19 +166,19 @@
       ],
       "sounds": [
         [
-          "-ed /t/",
+          "Regular past -ed /t/",
           "walked, looked, asked, stepped, clapped",
-          "walked는 미국식 /wɑkt/ 또는 /wɔkt/, 영국식 /wɔːkt/; asked는 미국식 /æskt/, 영국식 대표 발음 /ɑːskt/. 모든 예시의 -ed는 /t/이고 음절을 추가하지 않는다."
+          "walked US /wɑkt/ 또는 /wɔkt/, UK /wɔːkt/; asked US /æskt/, UK /ɑːskt/ (일부 영국 지역 /æskt/). US·UK: looked /lʊkt/, clapped /klæpt/. stepped US /stɛpt/, UK /stept/. 어간 끝 무성음(/t/ 제외) 뒤 /t/; 추가 음절 없음."
         ],
         [
-          "-ed /d/",
-          "giggled, turned, smiled, cheered, grinned",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+          "Regular past -ed /d/",
+          "giggled, turned, tiptoed, whispered, smiled, cheered, grinned",
+          "US/UK: giggled /ˈɡɪɡəld/, turned /tɝnd/·/tɜːnd/, tiptoed /ˈtɪptoʊd/·/ˈtɪptəʊd/, whispered /ˈwɪspɚd/·/ˈwɪspəd/, smiled /smaɪld/, cheered /tʃɪrd/·/tʃɪəd/, grinned /ɡrɪnd/. 어간 끝 모음 또는 /d/ 이외 유성음 뒤 /d/; 음절 추가 없음. 이 본문에는 규칙형 /ɪd/ 예가 없다."
         ],
         [
           "FLEECE vs NEAR",
           "squeak, feet, seat, beat / cheered",
-          "creek, week, keep, squeak, feet, seat, beat는 /iː/. near, cheered는 NEAR 계열이며 UK 단독 단어는 r 없음. 영국 현대 발음에 /ɪː/도 가능. US: /iː/ ~ /ɪr/ / UK: /iː/ ~ /ɪə/ cheered US /tʃɪrd/, UK /tʃɪəd/는 FLEECE 예시에서 분리."
+          "US·UK FLEECE: squeak /skwiːk/, feet /fiːt/, seat /siːt/, beat /biːt/. NEAR: cheered US /tʃɪrd/, UK /tʃɪəd/ (현대 영국식 /tʃɪːd/도 가능). UK 비권설 모델에서 자음 앞 r은 발음하지 않는다."
         ]
       ],
       "expression": "Start in a proud, happy voice for the new shoes, make each “Squeak!” short and sharp, slow down and sound embarrassed on “Noah's face turned red,” whisper “Oh, no,” give Ms. Hill a kind, playful question that rises, read the second set of squeaks with a steady beat like music, and end with a big grin on “I like my squeaky shoes now!”",
@@ -275,17 +275,17 @@
         [
           "FLEECE / HAPPY / NEAR",
           "asleep, sleep, need, keeps / busy, healthy / clears",
-          "asleep, sleep, need, keeps의 강세 모음은 /iː/. busy, healthy는 끝 y가 약한 /i/이고 첫 모음은 각각 /ɪ/, /ɛ/ (UK /e/). clears는 미국식 /klɪrz/, 영국식 /klɪəz/로 NEAR에 속한다. 세 모음 그룹을 따로 읽는다."
+          "US·UK: asleep /əˈsliːp/, sleep /sliːp/, need /niːd/, keeps /kiːps/, busy /ˈbɪzi/. healthy US /ˈhɛlθi/, UK /ˈhelθi/. clears US /klɪrz/, UK /klɪəz/. FLEECE /iː/와 비강세 HAPPY /i/, NEAR를 구별한다."
         ],
         [
-          "r blends",
+          "Initial r clusters",
           "brain, grumpy, growing",
-          "brain의 /br/, grumpy와 growing의 /ɡr/를 모음 삽입 없이 연결한다. 모음 앞 /r/는 미국식·영국식 모두 발음한다. tight /taɪt/는 r이 없는 본문 비교 단어이다."
+          "US·UK brain /breɪn/, grumpy /ˈɡrʌmpi/; growing US /ˈɡroʊɪŋ/, UK /ˈɡrəʊɪŋ/. /br/, /ɡr/를 모음 삽입 없이 잇는다. 모음 앞 r은 두 방언 모두 발음한다."
         ],
         [
-          "-tion",
+          "-tion /ʃən/",
           "attention",
-          "hibernation과 attention에서 -tion은 /ʃən/. 앞 강세는 각각 /neɪ/, /tɛn/에 둔다. 모든 -tion 철자가 같은 발음은 아니다. US·UK: /ʃən/"
+          "US /əˈtɛnʃən/, UK /əˈtenʃən/. 둘째 음절에 강세, 끝은 /ʃən/. 모든 -tion 철자가 같은 발음이라는 뜻은 아니다."
         ]
       ],
       "expression": "Read like a friendly science guide: sound calm and sleepy on the first line, then surprised on “your body is still busy!”, explain the brain and body facts clearly with a small pause at each /, sound a little tired and grumpy on “You might feel grumpy,” ask the question “How much sleep do kids need?” with real curiosity, give the tips like helpful advice, and end softly like a goodnight wish on “Sleep tight, busy brain!”",
@@ -392,19 +392,19 @@
       ],
       "sounds": [
         [
-          "Final syllabic l",
+          "Weak final /əl/ and syllabic [l̩]",
           "jumble, stumbled, trembled, little",
-          "jumble, stumbled, trembled의 약한 마지막 음절에는 /əl/ 또는 음절성 [l̩]이 나타난다. stumbled와 trembled는 /d/가 뒤따른다. little /ˈlɪtəl/은 미국식에서 [ɾ]가 자연스럽다. 혀끝을 윗잇몸에 가볍게 대고 끝낸다."
+          "US·UK jumble /ˈdʒʌmbəl/, stumbled /ˈstʌmbəld/, little /ˈlɪtəl/; trembled US /ˈtrɛmbəld/, UK /ˈtrembəld/. 약한 /əl/은 [l̩]로 실현될 수 있고 stumbled·trembled는 /d/가 뒤따른다. little의 미국식 [ˈlɪɾl̩]은 가능한 실현이지 실제 음원 판정이 아니다."
         ],
         [
-          "th sounds",
+          "Voiceless th /θ/",
           "thumped, thought, breath, thanks",
-          "네 예시 모두 무성 /θ/. breath는 명사로 US /brɛθ/, UK /breθ/. thought는 US /θɑt/ 또는 /θɔt/, UK /θɔːt/. thanks는 /θæŋks/. 혀끝을 치아 사이 또는 윗니 뒤에 가볍게 두고 바람을 내보낸다."
+          "US·UK thumped /θʌmpt/, thanks /θæŋks/; thought US /θɑt/ 또는 /θɔt/, UK /θɔːt/; breath US /brɛθ/, UK /breθ/. 모두 /θ/: 혀끝을 윗니 근처에 두고 성대 진동 없이 바람을 낸다."
         ],
         [
-          "Regular past -ed",
+          "Regular past -ed: /t/, /d/, /ɪd/",
           "thumped, practiced / trembled, called / hated, rested",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+          "/t/: thumped US·UK /θʌmpt/, practiced US·UK /ˈpræktɪst/ (UK 철자 practised도 쓰임). /d/: trembled US /ˈtrɛmbəld/, UK /ˈtrembəld/; called US /kɑld/ 또는 /kɔld/, UK /kɔːld/. /ɪd/: hated US·UK /ˈheɪtɪd/, rested US /ˈrɛstɪd/, UK /ˈrestɪd/. 어간 끝 /t,d/ 뒤에만 음절 추가; 나머지는 무성 /t/, 유성 /d/."
         ]
       ],
       "expression": "Begin in a gentle storyteller voice, let Jia's voice sound shaky and rushed on “the words seemed to jumble together,” slow down and soften for the quiet corner and Pepper, give Mr. Diaz a warm, calm voice, read “She took a deep breath and kept going” with a real pause for the breath, sound nervous on “What if I mess up?”, slow down and calm yourself on “she imagined Pepper,” grow strong and clear on “Her voice rang out clearly,” and end with a proud, quiet whisper on “Thanks, Pepper.”",

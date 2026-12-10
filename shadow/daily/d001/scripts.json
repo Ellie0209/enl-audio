@@ -62,14 +62,14 @@
       ],
       "sounds": [
         [
-          "Short e",
-          "red, yes, get, wet",
-          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
+          "Short e (DRESS)",
+          "red, yes",
+          "본문: red US /rɛd/, UK /red/; yes US /jɛs/, UK /jes/. 본문 외 비교: get US /ɡɛt/, UK /ɡet/; wet US /wɛt/, UK /wet/. /ɛ/와 /e/는 이 자료의 DRESS 표기 관습 차이이다. /eɪ/로 미끄러지지 않는다."
         ],
         [
           "j sound",
-          "jump, jam, jet",
-          "혀 앞부분에서 잠깐 막았다가 마찰과 함께 풀고 성대를 울린다. 뒤에 /u/를 덧붙이지 않는다. US·UK: /dʒ/"
+          "jump",
+          "US·UK /dʒʌmp/. jam /dʒæm/, jet (US /dʒɛt/, UK /dʒet/)은 본문 외 비교 예시이다. /dʒ/ 뒤에 별도 모음을 넣지 않는다."
         ],
         [
           "leaf / leaves",
@@ -152,18 +152,18 @@
       "sounds": [
         [
           "Regular past -ed",
-          "scooped / carved / tasted",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+          "scooped, washed, baked, asked / carved, giggled, smelled / tasted",
+          "/t/: scooped US·UK /skuːpt/; washed US /wɑʃt/ (또는 /wɔʃt/), UK /wɒʃt/; baked US·UK /beɪkt/; asked US /æskt/, UK /ɑːskt/. /d/: carved US /kɑrvd/, UK /kɑːvd/; giggled US·UK /ˈɡɪɡəld/; smelled US /smɛld/, UK /smeld/. /ɪd/: tasted US·UK /ˈteɪstɪd/. 어간 마지막 음소가 /t,d/일 때만 한 음절을 추가한다."
         ],
         [
           "-ed /t/",
           "baked, washed",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "baked US·UK /beɪkt/; washed US /wɑʃt/, UK /wɒʃt/. 두 어간의 끝은 /k/, /ʃ/이며 /t/를 붙여 음절 수는 유지한다. washed의 US /wɔʃt/ 변이도 가능."
         ],
         [
           "Initial /sk/",
-          "scooped, school, scary",
-          "/s/ 뒤 /k/의 거센 숨은 약하다. 두 자음을 모음 없이 잇고 scooped의 끝 /pt/도 유지한다. US·UK: /sk/ [k 무기음]"
+          "scooped",
+          "본문 scooped US·UK /skuːpt/: scoop /skuːp/ + -ed /t/. 본문 외 비교 school US·UK /skuːl/, scary US /ˈskɛri/, UK /ˈskeəri/. /sk/를 모음 없이 연결하고 /s/ 뒤 /k/는 일반적으로 무기음이다. 끝 /pt/를 유지한다."
         ]
       ],
       "expression": "Make a funny face on “Yuck!”, then sound excited when Mia asks for more.",
@@ -243,8 +243,8 @@
       "sounds": [
         [
           "bury = berry",
-          "bury, berry",
-          "두 단어는 동음이다. 첫 모음은 DRESS /ɛ/이며 r은 모음 앞이라 양쪽에서 발음한다. US·UK: /ˈbɛri/"
+          "bury",
+          "bury와 본문 외 비교어 berry는 같은 발음이다. US /ˈbɛri/, UK /ˈberi/. 모음 앞 /r/는 두 방언 모두 발음한다."
         ],
         [
           "squirrel",
@@ -254,7 +254,7 @@
         [
           "Connected speech",
           "them again, grow into",
-          "단어 끝 자음과 다음 모음을 자연스럽게 연결하되 음소를 임의로 바꾸거나 한글 음절을 강제하지 않는다. /w,j/ 시작은 모음 시작이 아니다. US flap과 UK linking r은 선택적 모델로 구분한다. US·UK: 음소 경계 연결"
+          "them again: US /ðəm əˈɡɛn/, UK /ðəm əˈɡen/ (again의 UK /əˈɡeɪn/도 가능). /m/과 다음 모음을 연결한다. grow into: US /ɡroʊ ˈɪntuː/, UK /ɡrəʊ ˈɪntuː/. 모음끼리 연결하며 [w]와 비슷한 전이음이 들릴 수 있으나 강제하지 않는다. 실제 녹음의 약화 및 연결 방식은 미검증."
         ]
       ],
       "expression": "Ask the first question like a curious science host, and sound amazed on the last line.",
@@ -342,13 +342,13 @@
         ],
         [
           "Word stress",
-          "li-BRAR-i-an",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세) librarian US /laɪˈbrɛriən/, UK /laɪˈbreəriən/; 둘째 음절 주강세."
+          "librarian",
+          "li-BRAR-i-an: 둘째 음절에 주강세. US /laɪˈbrɛriən/, UK /laɪˈbreəriən/. 나머지 음절의 모음을 임의로 생략하지 않는다."
         ],
         [
           "r vs l",
           "really, Rosa, librarian, yellow",
-          "r은 혀끝을 닿지 않게, l은 혀끝을 윗잇몸에 댄다. really, Rosa의 r은 양쪽 모두 발음한다. US·UK: /r/ ~ /l/"
+          "really US /ˈriːəli/, UK /ˈrɪəli/; Rosa US /ˈroʊzə/, UK /ˈrəʊzə/; librarian US /laɪˈbrɛriən/, UK /laɪˈbreəriən/; yellow US /ˈjɛloʊ/, UK /ˈjeləʊ/. /r/은 보통 [ɹ], 혀끝이 치경에 닿지 않는다. /l/은 혀끝이 치경에 닿는다. Rosa는 영어식 이름의 한 모델이며 실제 이름 발음은 미확인."
         ]
       ],
       "expression": "Let your voice change from bored to proud as the quiet bus stop comes alive.",

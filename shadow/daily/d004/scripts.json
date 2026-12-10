@@ -62,14 +62,14 @@
       ],
       "sounds": [
         [
-          "Short e",
+          "Short e (DRESS)",
           "get, bed, red, egg, yes",
-          "혀를 앞쪽 중간 높이에 두고 짧게 발음한다. /eɪ/로 미끄러지지 않으며 끝 자음을 보존한다. US·UK: /ɛ/"
+          "get US /ɡɛt/, UK /ɡet/; bed US /bɛd/, UK /bed/; red US /rɛd/, UK /red/; egg US /ɛɡ/, UK /eɡ/; yes US /jɛs/, UK /jes/. US /ɛ/, UK /e/는 이 교재의 DRESS 표기 관습 차이이다. /eɪ/로 미끄러지지 않는다. egg는 일부 미국 지역에서 모음 변이 가능."
         ],
         [
           "Rhyme",
-          "get, set, let's [끝 /ts/]",
-          "강세 모음 이후 소리를 비교한다. get/set은 운율이 맞지만 let’s는 /ts/여서 정확한 운율 짝이 아니다. everyone 끝 음절과 fun은 소리가 맞지만 강세 구조는 다르다. US·UK: 강세 모음+끝소리 let’s /lɛts/는 get/set /ɛt/와 끝소리가 다르다."
+          "get, set, let's",
+          "US /ɡɛt/, /sɛt/, /lɛts/; UK /ɡet/, /set/, /lets/. get과 set은 강세 모음 및 끝소리가 같은 운율 짝이다. let's는 끝 /ts/로 달라 정확한 운율 짝이 아니다. /ɛ/와 /e/는 여기서 표기 관습의 차이다."
         ],
         [
           "Yes/no questions",
@@ -147,17 +147,17 @@
         [
           "-ed /t/",
           "looked, asked, peeked",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "looked US·UK /lʊkt/; asked US /æskt/, UK /ɑːskt/; peeked US·UK /piːkt/. 어간 끝 /k/ 뒤 /t/. asked는 TRAP–BATH 방언 차이; 영국식 /æ/도 가능하다."
         ],
         [
           "-ed /d/",
           "explained, pulled",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+          "explained US·UK /ɪkˈspleɪnd/; pulled US·UK /pʊld/. 어간 끝 /n,l/ 뒤 /d/. opened는 이 본문 예시가 아니므로 설명에서 제거한다."
         ],
         [
           "-ed /ɪd/",
           "melted",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "melted US /ˈmɛltɪd/, UK /ˈmeltɪd/. 어간 끝 /t/ 뒤 한 음절 /ɪd/를 붙인다."
         ]
       ],
       "expression": "Sound amazed at the sparkly grass, curious on “Is it snow?”, and wave goodbye cheerfully.",
@@ -230,17 +230,17 @@
         [
           "Sequence words",
           "First, Next, Then",
-          "순서를 나타내는 표현을 또렷하게 말하고 의미 단위에서 짧게 쉰다. US·UK: 억양·운율"
+          "First US /fɝst/, UK /fɜːst/; Next US /nɛkst/, UK /nekst/; Then US /ðɛn/, UK /ðen/. 순서 표현을 명료하게 읽고 의미 단위 경계에서 짧게 쉰다. 본문에는 Finally도 있으나 이 행은 원래 3개 예시만 유지한다."
         ],
         [
-          "Long e",
-          "seed, see, feeder / spread (/ɛ/)",
-          "혀를 높고 앞에 둔다. /ɪ/와 음질을 비교한다. spread 등 예외는 /ɛ/로 읽는다. US·UK: /iː/"
+          "FLEECE vs DRESS",
+          "seed, see, feeder / spread",
+          "seed US·UK /siːd/; see US·UK /siː/; feeder US /ˈfiːdɚ/, UK /ˈfiːdə/ (다음 모음 앞 연결 r 가능); spread US /sprɛd/, UK /spred/. 앞 세 단어는 FLEECE, spread는 DRESS. 철자 ea가 항상 /iː/인 것은 아니다."
         ],
         [
           "List intonation",
           "finches, cardinal",
-          "나열 중간은 상승 또는 유지, 완료되는 마지막 항목은 하강이 흔하다. 모든 항목에 강제하지 않는다. US·UK: 억양·운율"
+          "finches US·UK /ˈfɪntʃɪz/; cardinal US /ˈkɑrdɪnəl/, UK /ˈkɑːdɪnəl/. 원문 나열의 두 항목이다. finches는 /tʃ/ 뒤 복수 /ɪz/. cardinal에서 US 모음 뒤 /r/은 발음, UK 비권설 모델에서는 생략한다. 나열의 중간·종결 억양은 문맥에 따라 조절한다."
         ]
       ],
       "expression": "Read it like a friendly craft teacher: clear and step by step, then end with a real question to your listener.",
@@ -352,7 +352,7 @@
         [
           "Consonant sequences",
           "shredded, crumbs, crack, cracker",
-          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
+          "shredded US /ˈʃrɛdɪd/, UK /ˈʃredɪd/; crumbs US·UK /krʌmz/; crack US·UK /kræk/; cracker US /ˈkrækɚ/, UK /ˈkrækə/. shredded의 어두 /ʃr/와 어미 /ɪd/를 구분한다. crumbs는 어두 /kr/, 어말 /mz/이며 b는 묵음이다. crack과 cracker는 어두 /kr/. 자음 사이에 모음을 삽입하지 않는다."
         ]
       ],
       "expression": "Begin with a shocked gasp, build quiet suspense as the class tiptoes after the crumbs, whisper when the drawer opens, then let the laugh and Dylan's joke burst out.",
