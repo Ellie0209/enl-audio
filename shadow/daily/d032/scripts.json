@@ -72,17 +72,17 @@
         [
           "Short o (LOT)",
           "Mom, jog, dog, top, stop, hot",
-          "US는 입을 벌리고 입술을 둥글게 하지 않는다. UK는 입술을 약간 둥글게 한다. dog, log, fog 등은 US /ɔ/도 허용되며 on도 지역차가 있다. US: /ɑ/ / UK: /ɒ/ US jog /dʒɑɡ/, top /tɑp/, hot /hɑt/; UK /dʒɒɡ/, /tɒp/, /hɒt/. dog US /dɑɡ/ 또는 /dɔɡ/, UK /dɒɡ/."
+          "Mom US /mɑm/, UK /mɒm/; jog US /dʒɑɡ; dʒɔɡ/, UK /dʒɒɡ/; dog US /dɑɡ; dɔɡ/, UK /dɒɡ/; top US /tɑp/, UK /tɒp/; stop US /stɑp/, UK /stɒp/; hot US /hɑt/, UK /hɒt/. US /ɑ/, UK /ɒ/. dog와 jog는 지역에 따라 US /ɔ/ 가능. Mom 철자를 보존한다."
         ],
         [
-          "Short u",
+          "Short u (STRUT)",
           "up, huff, puff, us",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "up US·UK /ʌp/; huff US·UK /hʌf/; puff US·UK /pʌf/; us US·UK /ʌs/; /əs/. /ʌ/. us는 문장 속 약형 /əs/도 가능하다."
         ],
         [
           "Consonant sequences",
           "stop, glad",
-          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
+          "stop US /stɑp/, UK /stɒp/; glad US·UK /ɡlæd/. stop /st/, glad /ɡl/. 자음 사이에 모음을 넣지 않는다."
         ]
       ],
       "expression": "Say “Mom and I jog up the hill” with steady energy, puff out short breaths on “We huff and puff,” sound surprised and happy when the big dog joins, let “Can he keep up?” rise like a real question and answer “Yes, he can!” proudly, slow down and breathe on “we stop and sip,” and end tired but cheerful on “hot and glad!”",
@@ -174,18 +174,18 @@
       "sounds": [
         [
           "Regular past -ed",
-          "laughed, tapped / smiled, waved, signed / folded, painted, handed",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+          "laughed, tapped / whispered, smiled, waved, signed / folded, painted, handed",
+          "laughed US /læft/, UK /lɑːft/; tapped US·UK /tæpt/; whispered US /ˈwɪspɚd/, UK /ˈwɪspəd/; smiled US·UK /smaɪld/; waved US·UK /weɪvd/; signed US·UK /saɪnd/; folded US /ˈfoʊldɪd/, UK /ˈfəʊldɪd/; painted US·UK /ˈpeɪntɪd/; handed US·UK /ˈhændɪd/. 그룹 순서 /t/, /d/, /ɪd/. signed의 g는 발음하지 않는다. 어간 끝 /t,d/ 뒤에만 음절 추가."
         ],
         [
-          "Long a",
+          "Long a (FACE)",
           "Gail, painted, waved, make, names, face",
-          "한 음절에서 /e/에서 /ɪ/ 방향으로 이동한다. 강세 모음에만 해당하며 끝 자음을 유지한다. US·UK: /eɪ/"
+          "Gail US·UK /ɡeɪl/; painted US·UK /ˈpeɪntɪd/; waved US·UK /weɪvd/; make US·UK /meɪk/; names US·UK /neɪmz/; face US·UK /feɪs/. /eɪ/. Gail은 인명 지도 모델. names 끝 /mz/."
         ],
         [
           "NURSE vs final -er",
           "birthday, paper, her",
-          "birthday US /ˈbɝθdeɪ/, UK /ˈbɜːθdeɪ/; paper US /ˈpeɪpɚ/, UK /ˈpeɪpə/; her 강형 US /hɝ/, UK /hɜː/. her의 약형도 가능하다. US: /ɝ/ ~ /ɚ/ / UK: /ɜː/ ~ /ə/"
+          "birthday US /ˈbɝθdeɪ/, UK /ˈbɜːθdeɪ/; paper US /ˈpeɪpɚ/, UK /ˈpeɪpə/; her US /hɝ; hɚ; ɚ/, UK /hɜː; hə; ə/. birthday와 강형 her의 NURSE, paper의 약모음 구별. her 약형 허용."
         ]
       ],
       "expression": "Begin in a warm, everyday storyteller voice for Ms. Gail and her bus, make Nina's line a secret, excited whisper, give Sam a bright, quick idea on “Let's make her a card!”, read the card-making lines with busy energy, sound sweet and proud as the kids hand over the card and sing, make “Beep, beep!” short and playful, and end with Ms. Gail's happy, thankful voice.",
@@ -294,17 +294,17 @@
         [
           "Plural -s/-es",
           "rocks, bits, salts / rivers, minerals, years",
-          "치찰음 /s,z,ʃ,ʒ,tʃ,dʒ/ 뒤 /ɪz/, 그 외 무성음 뒤 /s/, 그 외 유성음·모음 뒤 /z/. 예시 첫 그룹 /s/, 둘째 /z/; 추가 예 boxes /ˈbɑksɪz/ (UK /ˈbɒksɪz/). US·UK: /s/, /z/, /ɪz/"
+          "rocks US /rɑks/, UK /rɒks/; bits US·UK /bɪts/; salts US /sɑlts; sɔlts/, UK /sɒlts/; rivers US /ˈrɪvɚz/, UK /ˈrɪvəz/; minerals US·UK /ˈmɪnərəlz/; years US /jɪrz/, UK /jɪəz/. 앞 그룹 /s/, 뒤 그룹 /z/. 치찰음 뒤 /ɪz/이지만 이 본문에는 해당 명사 복수 예시가 없다."
         ],
         [
-          "Long a",
+          "Long a (FACE)",
           "rain, away, stays, tastes",
-          "한 음절에서 /e/에서 /ɪ/ 방향으로 이동한다. 강세 모음에만 해당하며 끝 자음을 유지한다. US·UK: /eɪ/"
+          "rain US·UK /reɪn/; away US·UK /əˈweɪ/; stays US·UK /steɪz/; tastes US·UK /teɪsts/. /eɪ/. away의 둘째 음절 강세, tastes 끝 /sts/."
         ],
         [
-          "Long i",
+          "Long i (PRICE)",
           "tiny, behind, rises",
-          "미국식·영국식 /aɪ/: tiny /ˈtaɪni/, behind /bɪˈhaɪnd/, rises /ˈraɪzɪz/. 한 음절 안에서 모음이 이동한다. dry는 본문 외 확장 예시로만 사용한다."
+          "tiny US·UK /ˈtaɪni/; behind US·UK /bɪˈhaɪnd/; rises US·UK /ˈraɪzɪz/. /aɪ/. rises는 /z/ 뒤 3인칭 어미 /ɪz/가 붙는다."
         ]
       ],
       "expression": "Open like a curious science guide, ask “But where does all that salt come from?” as a real question, sound truly surprised on “most of it comes from rocks on land!”, read the rain-and-river lines slowly as if following the water on a journey, stress the contrast in “The water rises, but the salt stays behind,” sound amazed on “millions of years,” and finish with a firm, caring warning on “never drink it.”",
@@ -431,18 +431,18 @@
       "sounds": [
         [
           "Regular past -ed",
-          "pressed, ached, looked / buried, turned, appeared / pointed, reminded",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/ ached US·UK /eɪkt/로 /k/ 뒤 /t/만 붙인다. /eɪkɪt/ 또는 /eɪkət/가 아니다."
+          "pressed, ached, looked, finished, noticed, creaked / buried, lived, worried, bundled, turned, appeared, grinned / pointed, reminded",
+          "pressed US /prɛst/, UK /prest/; ached US·UK /eɪkt/; looked US·UK /lʊkt/; finished US·UK /ˈfɪnɪʃt/; noticed US /ˈnoʊtɪst/, UK /ˈnəʊtɪst/; creaked US·UK /kriːkt/; buried US /ˈbɛrid/, UK /ˈberid/; lived US·UK /lɪvd/; worried US /ˈwɝid/, UK /ˈwʌrid/; bundled US·UK /ˈbʌndəld/; turned US /tɝnd/, UK /tɜːnd/; appeared US /əˈpɪrd/, UK /əˈpɪəd/; grinned US·UK /ɡrɪnd/; pointed US·UK /ˈpɔɪntɪd/; reminded US·UK /rɪˈmaɪndɪd/. 그룹 순서 /t/, /d/, /ɪd/. ached는 /eɪkt/ 한 음절. 어간 끝 /t,d/ 뒤에만 음절 추가."
         ],
         [
           "Vowel spelling contrasts",
-          "heavy (/ɛ/) / dreaming, steaming, team (/iː/)",
-          "heavy와 leather는 /ɛ/, dreaming과 team은 /iː/, weight의 eigh는 /eɪ/. 예시에 해당하는 철자만 분류한다. US·UK: /ɛ/, /iː/, /eɪ/"
+          "heavy / dreaming, steaming, team",
+          "heavy US /ˈhɛvi/, UK /ˈhevi/; dreaming US·UK /ˈdriːmɪŋ/; steaming US·UK /ˈstiːmɪŋ/; team US·UK /tiːm/. heavy의 ea는 DRESS, 뒤 그룹의 ea는 FLEECE. 같은 철자라도 소리가 다르다."
         ],
         [
           "FOOT vs GOOSE",
           "looked, stood / scoop, soon",
-          "look, took, stood, cookie는 /ʊ/, scoop, soon, too, blue는 /uː/. blueberry의 blue도 /uː/. 길이만이 아닌 음질 차이를 듣는다. US·UK: /ʊ/ ~ /uː/"
+          "looked US·UK /lʊkt/; stood US·UK /stʊd/; scoop US·UK /skuːp/; soon US·UK /suːn/. 앞 그룹 /ʊ/, 뒤 그룹 /uː/. 모음 길이뿐 아니라 음질 차이도 듣는다."
         ]
       ],
       "expression": "Start in a hushed, wintry storyteller voice for the snowy morning, sound excited and dreamy at the window, then switch to concern on “Look at Mrs. Alvarez's house!” and Ruby's worried line, make Jae's “Then let's dig her out” firm and brave, read the shoveling lines with slow, heavy effort, give Jae a big-brother voice for the safety tip, let the creaking door build a little suspense, make Mrs. Alvarez warm and twinkly, and end with a proud, ready-for-more grin on “had more work to do!”",

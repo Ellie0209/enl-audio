@@ -63,17 +63,17 @@
         [
           "Short o (LOT)",
           "hop, top, stop",
-          "US는 입을 벌리고 입술을 둥글게 하지 않는다. UK는 입술을 약간 둥글게 한다. dog, log, fog 등은 US /ɔ/도 허용되며 on도 지역차가 있다. US: /ɑ/ / UK: /ɒ/"
+          "hop: US /hɑp/, UK /hɒp/; top: US /tɑp/, UK /tɒp/; stop: US /stɑp/, UK /stɒp/. LOT 모음. 끝 /p/ 뒤 모음 추가 금지."
         ],
         [
           "Short i",
           "skip, spin, sit",
-          "혀를 /iː/보다 낮고 중앙에 가깝게 둔다. 길이뿐 아니라 모음의 질이 다르다. 끝의 유성 자음을 무성음으로 바꾸지 않는다. US·UK: /ɪ/"
+          "skip: US·UK /skɪp/; spin: US·UK /spɪn/; sit: US·UK /sɪt/. KIT 모음 /ɪ/. 끝 자음을 유지한다."
         ],
         [
           "Consonant sequences",
           "skip, spin, stop",
-          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
+          "skip: US·UK /skɪp/; spin: US·UK /spɪn/; stop: US /stɑp/, UK /stɒp/. 어두 /sk/, /sp/, /st/. 같은 음절 안에서 연결한다."
         ]
       ],
       "expression": "Bounce your voice on “Hop, hop, hop!” and “Jump, jump, jump!”, ask “Can you hop and spin?” with your voice going up, answer a proud “Yes, I can!”, and finish slow and happy: “That was fun!”",
@@ -150,17 +150,17 @@
         [
           "-ed /ɪd/",
           "painted, shouted, added",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "painted: US·UK /ˈpeɪntɪd/; shouted: US·UK /ˈʃaʊtɪd/; added: US·UK /ˈædɪd/. 어간 끝 /t,t,d/ 뒤 /ɪd/ 한 음절 추가. US shouted, added의 [ɾ] 가능. 규칙: 어간 끝 /t,d/ 뒤 /ɪd/ (한 음절 추가), 그 외 무성음 뒤 /t/, 모음 또는 그 외 유성음 뒤 /d/."
         ],
         [
           "-ed /t/",
           "reached, tipped, looked",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "reached: US·UK /riːtʃt/; tipped: US·UK /tɪpt/; looked: US·UK /lʊkt/. 어간 끝 /tʃ,p,k/ 뒤 /t/. 음절 수 유지. 규칙: 어간 끝 /t,d/ 뒤 /ɪd/ (한 음절 추가), 그 외 무성음 뒤 /t/, 모음 또는 그 외 유성음 뒤 /d/."
         ],
         [
           "-ed /d/",
           "spilled, ruined, sailed",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+          "spilled: US·UK /spɪld/; ruined: US·UK /ˈruːɪnd/; sailed: US·UK /seɪld/. 어간 끝 /l,n,l/ 뒤 /d/. ruined는 본문 상태를 나타내는 과거분사이며 두 음절 모델이다. 규칙: 어간 끝 /t,d/ 뒤 /ɪd/ (한 음절 추가), 그 외 무성음 뒤 /t/, 모음 또는 그 외 유성음 뒤 /d/."
         ]
       ],
       "expression": "Start calm and happy while Owen paints, drop your voice on a surprised “oops!”, sound upset on “My picture is ruined!”, give Ms. Kim a kind, thinking voice, get excited on “It can be the sea!”, and end proud and bright on the blue ocean.",
@@ -256,17 +256,17 @@
         [
           "Word stress",
           "giRAFFE, RAINforest, HUMmingbird, BRANCHes",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "giraffe: US /dʒɪˈræf/, UK /dʒɪˈrɑːf/; rainforest: US /ˈreɪnfɔrɪst/, UK /ˈreɪnfɒrɪst/; hummingbird: US /ˈhʌmɪŋˌbɝd/, UK /ˈhʌmɪŋˌbɜːd/; branches: US /ˈbræntʃɪz/, UK /ˈbrɑːntʃɪz/. giraffe 둘째 음절, 나머지 첫 음절 주강세. branches는 /ɪz/를 덧붙인다. rainforest의 forest 부분에 /ɪ/를 유지하는 사전 모델을 제시한다. 부강세는 표기 관습과 발화에 따라 달라질 수 있다."
         ],
         [
           "th sounds",
           "sloth, the, that, they",
-          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
+          "sloth: US /slɑθ/ 또는 /slɔθ/, /sloʊθ/; UK /slɒθ/ 또는 /sləʊθ/. th는 /θ/. the: US·UK /ðə/ (약형), /ði/ (모음 앞 약형 가능), /ðiː/ (강형); that: US·UK /ðæt/, 접속사 약형 /ðət/ 가능; they: US·UK /ðeɪ/. 세 기능어는 유성 /ð/. 혀끝을 치아 사이 또는 윗니에 가볍게 대고 공기를 흘린다. /θ/는 성대 진동 없이, /ð/는 성대 진동과 함께 발음한다. 본문의 sloth는 동물 명사이며 실제 녹음의 모음 변이는 미확인."
         ],
         [
           "Word-specific spelling",
-          "tongue (-ue 묵음), guess (gu=/ɡ/)",
-          "괄호에 명시한 해당 철자만 묵음 또는 다른 음가로 지도한다. 철자 일반화 금지. stomach의 ch는 /k/; doorknobs의 k는 묵음이나 towel은 묵음 예시가 아니다. US·UK: 단어별"
+          "tongue, guess",
+          "tongue는 US·UK /tʌŋ/이며 끝 /ŋ/ 뒤 /ɡ/를 추가하지 않는다. guess는 US /ɡɛs/, UK /ɡes/ (표기 관습 차이). gu는 이 단어에서 /ɡ/이다. stomach, doorknobs, towel은 이 본문의 예시가 아니다."
         ]
       ],
       "expression": "Read like a quiz-show host: lively on “Listen to my clues,” clear and slow on each clue so friends can think, drop your voice on every “What am I?”, then reveal each answer with a big, happy “I'm a giraffe!” Make the sloth part sleepy and slow, the hummingbird part quick and light, and ask the last question with a friendly, rising voice.",
@@ -374,17 +374,17 @@
         [
           "Word stress",
           "PUDdle, deTECtive, inVISible, evapoRAtion",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "puddle: US·UK /ˈpʌdəl/; detective: US /dɪˈtɛktɪv/, UK /dɪˈtektɪv/; invisible: US·UK /ɪnˈvɪzəbəl/; evaporation: US·UK /ɪˌvæpəˈreɪʃən/. puddle 첫째, detective와 invisible 둘째, evaporation 넷째 음절 주강세. 약모음과 부강세 유지."
         ],
         [
           "Final syllabic l",
           "puddle, middle, little",
-          "끝 -le는 약한 음절 하나를 이룬다. 혀끝을 치경에 대고 혀 뒤를 올린다. little은 US [ɾ] 변이도 가능; thistle의 t는 묵음. US·UK: /əl/ 또는 [l̩]"
+          "US·UK puddle /ˈpʌdəl/, middle /ˈmɪdəl/, little /ˈlɪtəl/. 끝 -le의 약음절은 /əl/ 또는 [l̩]로 실현할 수 있다. little의 /t/는 미국식에서 [ɾ]로 발음될 수 있다. 본문 외 비교 thistle /ˈθɪsəl/은 t가 묵음이다. 별도의 강한 모음을 덧붙이지 않는다."
         ],
         [
           "th sounds",
           "three, thief, that's",
-          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
+          "three: US·UK /θriː/; thief: US·UK /θiːf/; that's: US·UK /ðæts/. three, thief는 무성 /θ/, that's는 유성 /ð/ 및 어말 /ts/."
         ]
       ],
       "expression": "Tell it like a detective story: calm and ordinary at the start, puzzled as the puddle shrinks, surprised on “it had vanished completely!”, loud and silly in Eli's voice, serious and step-by-step for First, Next and Finally, slow and wise in Grandma's voice, worried on Eli's rising question, and proud and funny on “Case closed.”",

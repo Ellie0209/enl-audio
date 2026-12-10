@@ -61,14 +61,14 @@
       ],
       "sounds": [
         [
-          "Short a",
+          "Short a (TRAP)",
           "pat, flat, pan",
-          "턱을 내리고 혀를 앞쪽에 둔다. 한국어 애와 동일하지 않다. past, fast, laugh 등은 영국 남부 /ɑː/ 변이를 구별한다. US·UK: /æ/"
+          "본문 US·UK pat /pæt/, flat /flæt/, pan /pæn/. 턱을 내리고 혀를 앞쪽에 두며 한국어 애와 동일시하지 않는다. 본문 외 BATH 비교: past US /pæst/, UK /pɑːst/; fast /fæst/, /fɑːst/; laugh /læf/, /lɑːf/. 영국 북부 등에서는 이 비교어의 /æ/ 계열 변이도 가능하다."
         ],
         [
           "Short u",
           "bun, yum",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "US·UK bun /bʌn/, yum /jʌm/. /ʌ/를 읽고 bun의 끝 /n/과 yum의 끝 /m/을 구별한다."
         ],
         [
           "Exclamation",
@@ -150,17 +150,17 @@
         [
           "-ed /d/",
           "rained, frowned, pulled, played",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+          "rained US·UK /reɪnd/; frowned US·UK /fraʊnd/; pulled US·UK /pʊld/; played US·UK /pleɪd/. 어간 끝 /n,n,l,eɪ/ 뒤 /d/. opened는 이 본문 예시가 아니므로 제거한다."
         ],
         [
           "-ed /t/",
           "hopped, jumped, laughed",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "hopped US /hɑpt/, UK /hɒpt/; jumped US·UK /dʒʌmpt/; laughed US /læft/, UK /lɑːft/. 어간 끝 /p,p,f/ 뒤 /t/. laughed의 UK /æ/ 지역 변이 가능."
         ],
         [
           "-ed /ɪd/",
           "wanted",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "wanted US /ˈwɑntɪd/, UK /ˈwɒntɪd/. 어간 끝 /t/ 뒤 /ɪd/ 한 음절 추가. US /ˈwɔntɪd/ 및 /nt/ 약화 가능."
         ]
       ],
       "expression": "Sound gloomy on the rain and Tom's frown, get bouncy and excited for the games, ask “Can we do this tomorrow?” with hope, and give Ms. Bell's last line a playful laugh.",
@@ -242,18 +242,18 @@
       "sounds": [
         [
           "Word stress",
-          "eNORmous, FIREfighter, CAPtain",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "enormous, firefighter, captain",
+          "enormous 둘째 음절: US /əˈnɔrməs/, UK /ɪˈnɔːməs/. firefighter 첫 요소: US /ˈfaɪrˌfaɪtɚ/, UK /ˈfaɪəˌfaɪtə/. captain 첫 음절: US /ˈkæptən/, UK /ˈkæptɪn/. 사전 대표 발음이며 다른 허용 변이도 가능하다."
         ],
         [
           "Compound stress",
-          "FIRE station, SMOKE alarm",
-          "예시 복합명사는 앞 요소에 주강세가 흔하다. 모든 복합어에 적용하지 말고 문맥 및 단어별 강세를 확인한다. US·UK: ˈ (주강세)"
+          "fire station, smoke alarm",
+          "사전 대표 발음의 앞 요소에 주강세: fire station US /ˈfaɪr ˌsteɪʃən/, UK /ˈfaɪə ˌsteɪʃən/; smoke alarm US /ˈsmoʊk əˌlɑːrm/, UK /ˈsməʊk əˌlɑːm/. 문장 초점에 따라 강세가 달라질 수 있다."
         ],
         [
           "List intonation",
           "a heavy coat, boots, a helmet, and a mask",
-          "나열 중간은 상승 또는 유지, 완료되는 마지막 항목은 하강이 흔하다. 모든 항목에 강제하지 않는다. US·UK: 억양·운율"
+          "heavy US /ˈhɛvi/, UK /ˈhevi/; coat US /koʊt/, UK /kəʊt/; boots US·UK /buːts/; helmet US /ˈhɛlmɪt/, UK /ˈhelmɪt/; mask US /mæsk/, UK /mɑːsk/. 중간 항목 상승 또는 유지, 마지막 하강은 한 모델. 관사 a 약형 /ə/, and /ən(d)/ 가능. mask는 TRAP–BATH 차이 및 영국 지역 변이 가능."
         ]
       ],
       "expression": "Tell it like an excited reporter back from a field trip: amazed at the truck, a little nervous at the mask, then loud and clear on the safety rule “Get low, get out, and stay out!”",
@@ -357,8 +357,8 @@
         ],
         [
           "Regular past -ed",
-          "announced / dragged, gathered / —",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+          "announced, asked, packed / dragged, gathered, chewed, rolled / decided",
+          "/t/: announced US·UK /əˈnaʊnst/; asked US /æskt/, UK /ɑːskt/; packed US·UK /pækt/. /d/: dragged US·UK /dræɡd/; gathered US /ˈɡæðɚd/, UK /ˈɡæðəd/; chewed US·UK /tʃuːd/; rolled US /roʊld/, UK /rəʊld/. /ɪd/: decided US·UK /dɪˈsaɪdɪd/. 어간 끝 음소가 /t,d/일 때만 한 음절 늘어난다. 본문에서 골라 낸 대표 예시이다."
         ],
         [
           "Closing message",

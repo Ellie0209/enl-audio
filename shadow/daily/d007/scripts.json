@@ -61,19 +61,19 @@
       ],
       "sounds": [
         [
-          "Short a",
-          "tap, dad, clap, cat, nap, lap",
-          "턱을 내리고 혀를 앞쪽에 둔다. 한국어 애와 동일하지 않다. past, fast, laugh 등은 영국 남부 /ɑː/ 변이를 구별한다. US·UK: /æ/"
+          "Short a (TRAP)",
+          "tap, dad, clap, cat, naps, lap",
+          "US·UK: tap /tæp/, dad /dæd/, clap /klæp/, cat /kæt/, naps /næps/, lap /læp/. 목표 모음 /æ/. naps는 본문 외 기본형 nap /næp/의 무성 /p/ 뒤에 3인칭 단수 -s /s/가 붙은 형태이다. /ps/ 사이에 모음을 넣지 않는다."
         ],
         [
           "Short u",
           "drum, hum, fun",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "US·UK: drum /drʌm/, hum /hʌm/, fun /fʌn/. /ʌ/와 /uː/를 구별한다. drum과 hum은 끝 /m/, fun은 끝 /n/을 유지한다."
         ],
         [
           "Rhyme",
-          "drum–hum, clap–lap, fun–everyone (마지막 음절 운율)",
-          "강세 모음 이후 소리를 비교한다. get/set은 운율이 맞지만 let’s는 /ts/여서 정확한 운율 짝이 아니다. everyone 끝 음절과 fun은 소리가 맞지만 강세 구조는 다르다. US·UK: 강세 모음+끝소리"
+          "drum, hum, clap, lap, fun, everyone",
+          "US·UK: drum /drʌm/, hum /hʌm/; clap /klæp/, lap /læp/; fun /fʌn/. everyone US /ˈɛvriwʌn/, UK /ˈevriwʌn/. 앞 두 쌍은 정확한 운율 짝이다. fun과 everyone은 마지막 /ʌn/이 같지만 everyone의 첫 음절에 주강세가 있어 기본 사전 강세 기준으로는 정확한 운율 짝과 구분한다."
         ]
       ],
       "expression": "Tap the table on every “tap,” hum with closed lips, clap three times, whisper “The cat naps on my lap,” then shout “Bam! Bam!” and wave everyone in on the last line.",
@@ -150,17 +150,17 @@
         [
           "-ed /ɪd/",
           "planted, patted, waited, spotted, shouted",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "planted US /ˈplæntɪd/, UK /ˈplɑːntɪd/; patted US·UK /ˈpætɪd/; waited US·UK /ˈweɪtɪd/; spotted US /ˈspɑtɪd/, UK /ˈspɒtɪd/; shouted US·UK /ˈʃaʊtɪd/. 모두 어간 끝 /t/ 뒤 /ɪd/ 한 음절 추가. US patted·waited·spotted·shouted의 /t/는 [ɾ]로 실현될 수 있다. planted는 UK 지역에 따라 /æ/도 가능."
         ],
         [
           "-ed /d/",
           "watered, smiled, covered",
-          "어간 끝이 /d/ 이외 유성음 또는 모음이면 /d/를 붙인다. US/UK 모두 음절 수는 그대로이며 opened는 두 음절이다. US·UK: /d/"
+          "watered US /ˈwɔtɚd/, UK /ˈwɔːtəd/; smiled US·UK /smaɪld/; covered US /ˈkʌvɚd/, UK /ˈkʌvəd/. 어간 끝 유성음·모음 뒤 /d/. US watered의 /t/는 [ɾ]로 실현 가능하고 /ɑ/ 지역 변이도 가능하다. opened는 이 본문 예시가 아니므로 제거한다."
         ],
         [
           "-ed /t/",
           "rushed",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "rushed US·UK /rʌʃt/. 어간 끝 /ʃ/ 뒤 /t/. 별도 음절을 만들지 않는다."
         ]
       ],
       "expression": "Sound gentle while planting, hurry and hope on “Is my flower up?”, use Mom's calm voice, stretch out “waited and waited,” then sound surprised at the green tip and burst with joy on “It was worth the wait!”",
@@ -238,13 +238,13 @@
       "sounds": [
         [
           "Word stress",
-          "ECho, echoloCAtion, INsects",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "echo, echoes, echolocation, insects",
+          "echo US /ˈɛkoʊ/, UK /ˈekəʊ/와 echoes US /ˈɛkoʊz/, UK /ˈekəʊz/는 첫 음절 주강세. echolocation US /ˌɛkoʊloʊˈkeɪʃən/, UK /ˌekəʊləʊˈkeɪʃən/은 CA에 주강세, 첫 음절 부강세. insects US /ˈɪnsɛkts/, UK /ˈɪnsekts/는 첫 음절 주강세. echoes와 insects는 기본형+복수 어미 /z/, /s/ 규칙으로 도출했다."
         ],
         [
           "Contrast and focus",
           "fast/longer, close/farther",
-          "대조되는 정보에 피치 변화, 길이, 명료도를 더한다. 큰 소리만 요구하지 않는다. US·UK: 억양·운율"
+          "fast US /fæst/, UK /fɑːst/; longer US /ˈlɔŋɡɚ/, UK /ˈlɒŋɡə/; close US /kloʊs/, UK /kləʊs/; farther US /ˈfɑrðɚ/, UK /ˈfɑːðə/. fast/longer 및 close/farther의 의미를 대조한다. close는 형용사 /s/, 동사 /z/와 구별. longer는 /ŋɡ/가 발음된다. fast의 UK /æ/ 및 longer의 US /ɑ/ 변이 가능."
         ],
         [
           "Wh- questions",
@@ -351,8 +351,8 @@
         ],
         [
           "Regular past -ed",
-          "tripped, stretched, looped / explained, sighed / —",
-          "표시 순서: /t/ 그룹 / /d/ 그룹 / /ɪd/ 그룹. 어간 끝 /t,d/ 뒤에만 한 음절 추가(/ɪd/, 약화 [əd]); 그 외 무성음 /p,k,f,θ,s,ʃ,tʃ/ 뒤 /t/; 모음과 그 외 유성음 뒤 /d/. US·UK: /t/, /d/, /ɪd/"
+          "tripped, stretched, looped, helped, stopped / explained, sighed, rattled / handed",
+          "/t/: tripped US·UK /trɪpt/; stretched US /strɛtʃt/, UK /stretʃt/; looped US·UK /luːpt/; helped US /hɛlpt/, UK /helpt/; stopped US /stɑpt/, UK /stɒpt/. /d/: explained US·UK /ɪkˈspleɪnd/; sighed US·UK /saɪd/; rattled US·UK /ˈrætəld/ (US [ˈræɾəld] 가능). /ɪd/: handed US·UK /ˈhændɪd/. 어간 끝 음소가 /t,d/일 때만 한 음절 늘어난다. 본문 대표 예시이다."
         ],
         [
           "Contrast and focus",

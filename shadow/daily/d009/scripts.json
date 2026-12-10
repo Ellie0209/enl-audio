@@ -63,17 +63,17 @@
         [
           "Short o (LOT)",
           "frog, log, hot, hop, pond",
-          "US는 입을 벌리고 입술을 둥글게 하지 않는다. UK는 입술을 약간 둥글게 한다. dog, log, fog 등은 US /ɔ/도 허용되며 on도 지역차가 있다. US: /ɑ/ / UK: /ɒ/"
+          "frog: US /frɑɡ/, UK /frɒɡ/; log: US /lɑɡ/, UK /lɒɡ/; hot: US /hɑt/, UK /hɒt/; hop: US /hɑp/, UK /hɒp/; pond: US /pɑnd/, UK /pɒnd/. LOT 모음. US frog, log는 /ɔ/ 계열 변이도 있다. UK 입술은 약간 둥글게 한다."
         ],
         [
           "Short u",
           "sun, bug, yum",
-          "입과 턱의 힘을 풀고 혀를 중앙 부근에 둔다. /uː/와 구별하며 끝 /ɡ, b/를 /k, p/로 바꾸지 않는다. US·UK: /ʌ/"
+          "US·UK: sun /sʌn/, bug /bʌɡ/, yum /jʌm/. /ʌ/와 /uː/를 구별하고 끝 /n/, /ɡ/, /m/을 유지한다. bug의 /ɡ/를 /k/로 바꾸지 않는다."
         ],
         [
           "Consonant sequences",
           "frog, splash",
-          "철자별 소리가 아니라 실제 연속 자음 소리를 모음 삽입 없이 연결한다. 각 자음의 조음 위치를 살리고 강제로 빠르게 말하지 않는다. 예시의 음절 수는 원래 단어대로 유지한다. US·UK: 표기된 자음군"
+          "frog: US /frɑɡ/, UK /frɒɡ/; splash: US·UK /splæʃ/. 어두 /fr/, /spl/을 한 음절 안에서 모음 삽입 없이 연결한다."
         ]
       ],
       "expression": "Sound lazy and sleepy on the first line, use a deep frog voice for “Ribbit!”, say “Zap!” fast and sharp, make “splash” big and loud, ask the question with your voice going up, then answer “Not now!” with a happy grin.",
@@ -150,17 +150,17 @@
         [
           "-ed /t/",
           "crossed, looped, slipped, tucked",
-          "어간의 마지막 음소가 /t/ 이외 무성음이면 /t/를 붙인다. /p,k,f,θ,s,ʃ,tʃ/ 등이 해당한다. 어간의 음절 수를 유지한다. US·UK: /t/"
+          "모두 어간 끝 무성음 뒤 /t/를 붙인다. crossed US /krɑst/ 또는 /krɔst/, UK /krɒst/; looped /luːpt/, slipped /slɪpt/, tucked /tʌkt/. 새 음절을 만들지 않는다."
         ],
         [
           "-ed /ɪd/",
           "wanted, shouted",
-          "어간 끝 /t/ 또는 /d/ 뒤는 /ɪd/가 붙어 한 음절 늘어난다. 약한 모음은 [ə]로 들릴 수도 있다. US·UK: /ɪd/"
+          "wanted: US /ˈwɑntɪd/, UK /ˈwɒntɪd/; shouted: US·UK /ˈʃaʊtɪd/. 어간 끝 /t/ 뒤 /ɪd/가 한 음절을 더한다. US에서 /t/ 약화 또는 shouted의 [ɾ] 가능. 규칙: 어간 끝 /t,d/ 뒤 /ɪd/ (한 음절 추가), 그 외 무성음 뒤 /t/, 모음 또는 그 외 유성음 뒤 /d/."
         ],
         [
           "Yes/no questions",
           "Did it work?",
-          "중립적인 확인 질문에서는 상승이 흔하다. 확신·반문·놀람 등의 문맥에 따라 하강도 가능하다. US·UK: 억양·운율"
+          "Did it work?: US /dɪd ɪt wɝk/, UK /dɪd ɪt wɜːk/. 중립 확인 질문의 상승 모델. 문맥에 따라 하강도 허용한다."
         ]
       ],
       "expression": "Sound eager at first, drop your voice with a big sigh on “Theo sighed,” use a kind Grandma voice, hold your breath on “Did it work?”, then shout “I did it!” and end proudly.",
@@ -248,17 +248,17 @@
         [
           "Question intonation",
           "Where did you live? / Were you ever scared?",
-          "중립 정보 질문은 하강, 중립 yes/no 질문은 상승을 기본 모델로 한다. 문맥에 따른 예외를 허용한다. US·UK: 억양·운율"
+          "Where did you live?: US /wɛr dɪd juː lɪv/, UK /weə dɪd juː lɪv/; Were you ever scared?: US /wɝ juː ˈɛvɚ skɛrd/, UK /wɜː juː ˈevə skeəd/. 첫 질문 하강, 둘째 질문 상승이 기본 모델. did you의 [dʒ] 연결 및 were의 약형은 선택적이다."
         ],
         [
           "Word stress",
           "VETerans, MILitary, INterview, proTECT",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "US /ˈvɛtɚənz/, /ˈmɪlətɛri/, /ˈɪntɚvjuː/, /prəˈtɛkt/; UK /ˈvetərənz/, /ˈmɪlɪtəri/, /ˈɪntəvjuː/, /prəˈtekt/. veterans는 veteran + /z/. 앞 세 단어는 첫 음절, protect는 둘째 음절 주강세. US의 /t/는 문맥에 따라 [ɾ]가 될 수 있다."
         ],
         [
           "Connected speech",
-          "stood up, Thank you (두 번째는 /k+j/)",
-          "단어 끝 자음과 다음 모음을 자연스럽게 연결하되 음소를 임의로 바꾸거나 한글 음절을 강제하지 않는다. /w,j/ 시작은 모음 시작이 아니다. US flap과 UK linking r은 선택적 모델로 구분한다. US·UK: 음소 경계 연결"
+          "stood up, Thank you",
+          "stood up US /stʊd ʌp/, UK /stʊd ʌp/; Thank you US /θæŋk juː/, UK /θæŋk juː/. stood up의 /d/와 다음 모음을 연결한다. Thank you는 /k/ 뒤 /j/가 이어지는 자음 경계이며 you 약형 /jə/도 가능하다. 중간에 모음을 삽입하지 않는다. 실제 녹음의 연결 발음은 별도 확인한다."
         ]
       ],
       "expression": "Read it like a young reporter: clear and steady for the facts about Veterans Day, curious when you ask each question, slower and deeper for Grandpa's answers, a warm laugh on “Grandma's cooking!”, and a proud, loud “Thank you for your service!” at the end.",
@@ -355,18 +355,18 @@
       "sounds": [
         [
           "Word stress",
-          "OCtopus, disGUISE, aQUARium, conFUSED",
-          "예시 대문자로 표시한 음절에 주강세를 둔다. 나머지 음절은 무조건 짧게 하지 않고 모음과 부강세를 보존한다. perfect는 형용사와 동사의 강세가 다르다. US·UK: ˈ (주강세), ˌ (부강세)"
+          "OCtopus, disGUISE, aQUARiums, conFUSED",
+          "octopus US /ˈɑktəpəs/, UK /ˈɒktəpəs/; disguise US·UK /dɪsˈɡaɪz/; aquariums US /əˈkwɛriəmz/, UK /əˈkweəriəmz/; confused US·UK /kənˈfjuːzd/. octopus 첫 음절, 나머지 둘째 음절에 주강세. aquariums는 본문 복수형으로 /z/, confused는 끝 /zd/를 보존한다."
         ],
         [
           "List intonation",
           "grab, taste, and feel",
-          "나열 중간은 상승 또는 유지, 완료되는 마지막 항목은 하강이 흔하다. 모든 항목에 강제하지 않는다. US·UK: 억양·운율"
+          "grab, taste, and feel: US·UK /ɡræb teɪst ənd fiːl/. 중간 상승 또는 유지, 마지막 하강. 실제 문맥에 따라 달라진다."
         ],
         [
           "th sounds",
           "three, things, the",
-          "혀끝을 치아 사이 또는 윗니 뒤에 가볍게 둔다. three, breath, Earth는 /θ/; the, that, breathe, together, smoothly는 /ð/. without, sloth는 사전·지역 변이도 확인한다. US·UK: /θ/ ~ /ð/"
+          "three: US·UK /θriː/; things: US·UK /θɪŋz/; the: US·UK /ðə/. three, things는 무성 /θ/, the는 유성 /ð/. the는 모음 앞 /ði/ 또는 강조 /ðiː/도 가능하다."
         ]
       ],
       "expression": "Read it like a nature documentary narrator: soft and mysterious at the start, then “It's an octopus!” with a surprise, amazed and clear for each fact, quick and sneaky on “zooms away,” extra excited on the three hearts and blue blood, and playful and spooky on the last line.",
