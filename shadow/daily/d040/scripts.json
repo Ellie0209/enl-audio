@@ -1,0 +1,648 @@
+{
+  "day": 40,
+  "date": "2026-12-11",
+  "scripts": {
+    "1": {
+      "title": "Sit, Rex, Sit!",
+      "title_kr": "앉아, 렉스, 앉아!",
+      "genre": "Pattern text",
+      "topic": "a child plays and practices simple commands with a pet dog named Rex: sit, beg, get the stick; Rex runs and gets the stick but will not drop it and tugs and tugs, then at last drops it with a plop and licks the child's chin, and the child says good dog (pets, play, commands, humor)",
+      "lines": [
+        "*Sit*, *Rex*, *sit*! | Rex can *sit*. ↘",
+        "*Beg*, *Rex*, *beg*! | Rex can *beg*. ↘",
+        "*Get* the *stick*, *Rex*! | Rex can *run* and *get* it. ↘",
+        "*Drop* it, *Rex*! | *Drop* it! | Rex *tugs* and *tugs*. ↘",
+        "Can Rex *drop* it? ↗ | *Yes*! | *Plop*! ↘",
+        "Rex *licks* my *chin*. | *Good* *dog*, *Rex*! ↘"
+      ],
+      "targets": [
+        "sit",
+        "beg",
+        "get",
+        "stick",
+        "run",
+        "drop",
+        "tugs",
+        "licks",
+        "chin"
+      ],
+      "vocab": [
+        [
+          "sit",
+          "앉다"
+        ],
+        [
+          "beg",
+          "(개가 앞발을 들고) 조르다"
+        ],
+        [
+          "get",
+          "가져오다"
+        ],
+        [
+          "stick",
+          "막대기, 나뭇가지"
+        ],
+        [
+          "run",
+          "달리다"
+        ],
+        [
+          "Drop it!",
+          "내려놔! 놓아!"
+        ],
+        [
+          "tug (tugs)",
+          "힘껏 잡아당기다"
+        ],
+        [
+          "Yes!",
+          "응! 그래!"
+        ],
+        [
+          "Plop!",
+          "툭! (떨어지는 소리)"
+        ],
+        [
+          "lick (licks)",
+          "핥다"
+        ],
+        [
+          "chin",
+          "턱"
+        ],
+        [
+          "Good dog!",
+          "잘했어! 착하다!"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short i (/ɪ/)",
+          "sit, stick, licks, chin",
+          "혀를 /iː/보다 조금 낮고 느슨하게 두고 /ɪ/를 짧게 내요. 길게 늘여 /iː/로 읽지 않아요. stick의 끝 /k/, licks의 끝 /ks/ 뒤에 모음을 덧붙이지 않아요. IPA: sit /sɪt/; stick /stɪk/; licks /lɪks/; chin /tʃɪn/."
+        ],
+        [
+          "Short e (/e/)",
+          "Rex, beg, get",
+          "혀의 앞부분을 중간 높이로 두고 입을 자연스럽게 열어 /e/를 짧게 내요. /e/는 /ɛ/로도 표기되는 DRESS 모음이에요. /eɪ/로 미끄러지지 않아요. Rex의 x는 /ks/ 두 소리예요. IPA: Rex /reks/; beg /beɡ/; get /ɡet/."
+        ],
+        [
+          "Short u (/ʌ/)",
+          "run, tugs",
+          "입에 힘을 빼고 중간 정도 벌려 /ʌ/를 짧게 내요. 입술을 둥글게 내밀어 /uː/나 /ʊ/로 읽지 않아요. tugs의 끝 -s는 유성음 /ɡ/ 뒤라서 /z/예요. IPA: run /rʌn/; tugs /tʌɡz/."
+        ]
+      ],
+      "expression": "Give each command (“Sit, Rex, sit!”, “Beg, Rex, beg!”) in a clear, firm but friendly voice, say “Rex can sit.” proudly, sound excited on “Get the stick, Rex!”, make “Drop it!” stronger the second time and read “Rex tugs and tugs” with a pulling, struggling rhythm, let “Can Rex drop it?” rise with hope, cheer “Yes!” and make “Plop!” short and funny, then giggle on “Rex licks my chin” and end warmly on “Good dog, Rex!”",
+      "practice": [
+        "Sit, Rex, sit!",
+        "Rex can sit.",
+        "Get the stick, Rex!",
+        "Rex tugs and tugs.",
+        "Good dog, Rex!"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "The Ice Cube Race",
+      "title_kr": "얼음 녹이기 경주",
+      "genre": "Story",
+      "topic": "a class holds an ice cube race: the teacher Ms. Hill puts three ice cubes on three plates, one in a sunny window, one by the heater and one on a shelf in the shade; the narrator guesses the window and classmate Jun guesses the heater; they wait and check every ten minutes, the cube by the heater melts first, Jun shouts that he got it right and everyone claps, the cube in the shade lasts the longest, and Ms. Hill explains that warm air melts ice faster (school, science experiment, guessing, heat)",
+      "lines": [
+        "*Today* our *class* had an *ice* *cube* *race*! ↘",
+        "Ms. Hill *placed* *three* *ice* *cubes* | on *three* *small* *plates*. ↘",
+        "We *set* *one* in the *sunny* *window*, | *one* by the *heater*, | and *one* on a *shelf* in the *shade*. ↘",
+        "“*Which* *cube* will *melt* *first*?” ↘ | Ms. Hill *asked*. ↘",
+        "I *guessed* the *window*. | *Jun* *guessed* the *heater*. ↘",
+        "We *waited* and *checked* | *every* *ten* *minutes*. ↘",
+        "*Drip*, *drip*! | The *cube* by the *heater* *melted* *first*! ↘",
+        "“I *got* it *right*!” | Jun *shouted*, | and we *all* *clapped*. ↘",
+        "The *cube* in the *shade* *lasted* the *longest*. | “*Warm* *air* *melts* *ice* *faster*,” | Ms. Hill *explained*. ↘"
+      ],
+      "targets": [
+        "placed",
+        "asked",
+        "guessed",
+        "waited",
+        "checked",
+        "melted",
+        "shouted",
+        "clapped",
+        "lasted"
+      ],
+      "vocab": [
+        [
+          "ice cube",
+          "얼음 조각, 각얼음"
+        ],
+        [
+          "race",
+          "경주, 시합"
+        ],
+        [
+          "place (placed)",
+          "놓다, 두다"
+        ],
+        [
+          "plate",
+          "접시"
+        ],
+        [
+          "set",
+          "놓다, 두다"
+        ],
+        [
+          "sunny",
+          "햇볕이 드는"
+        ],
+        [
+          "heater",
+          "난방기, 히터"
+        ],
+        [
+          "shelf",
+          "선반"
+        ],
+        [
+          "shade",
+          "그늘"
+        ],
+        [
+          "melt (melted)",
+          "녹다"
+        ],
+        [
+          "first",
+          "가장 먼저"
+        ],
+        [
+          "ask (asked)",
+          "묻다"
+        ],
+        [
+          "guess (guessed)",
+          "추측하다, 짐작하다"
+        ],
+        [
+          "wait (waited)",
+          "기다리다"
+        ],
+        [
+          "check (checked)",
+          "확인하다"
+        ],
+        [
+          "every ten minutes",
+          "10분마다"
+        ],
+        [
+          "drip",
+          "뚝뚝 (물 떨어지는 소리)"
+        ],
+        [
+          "get it right",
+          "맞히다"
+        ],
+        [
+          "shout (shouted)",
+          "외치다"
+        ],
+        [
+          "clap (clapped)",
+          "손뼉을 치다"
+        ],
+        [
+          "last (lasted)",
+          "(오래) 가다, 지속되다"
+        ],
+        [
+          "the longest",
+          "가장 오래"
+        ],
+        [
+          "faster",
+          "더 빨리"
+        ],
+        [
+          "explain (explained)",
+          "설명하다"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways (/t/, /d/, /ɪd/)",
+          "placed, asked, guessed, checked, clapped / explained / waited, melted, shouted, lasted",
+          "규칙 과거형 -ed는 철자가 아니라 기본형의 마지막 소리로 결정해요. /t/·/d/ 뒤에는 /ɪd/ (한 음절 추가), 그 외 무성음 /p, k, f, s, ʃ, tʃ, θ/ 뒤에는 /t/, 그 외 유성 자음이나 모음 뒤에는 /d/예요. /t/와 /d/는 음절이 늘지 않아요. placed는 기본형 place의 끝 /s/, clapped는 clap의 끝 /p/ 뒤라서 /t/예요. IPA: placed /pleɪst/; asked US /æskt/ · UK /ɑːskt/; guessed /ɡest/; checked /tʃekt/; clapped /klæpt/; explained /ɪkˈspleɪnd/; waited /ˈweɪtɪd/; melted /ˈmeltɪd/; shouted /ˈʃaʊtɪd/; lasted US /ˈlæstɪd/ · UK /ˈlɑːstɪd/."
+        ],
+        [
+          "Long a (a_e / ai, /eɪ/)",
+          "race, placed, plates, shade, waited, explained",
+          "/eɪ/는 앞쪽 중간 높이 모음에서 /ɪ/ 쪽으로 움직이는 이중모음이에요. a_e와 ai가 같은 소리예요. 짧은 /e/ (ten, set)와 구별해요. plates의 끝 /ts/에는 모음을 덧붙이지 않아요. IPA: race /reɪs/; placed /pleɪst/; plates /pleɪts/; shade /ʃeɪd/; waited /ˈweɪtɪd/; explained /ɪkˈspleɪnd/; ten /ten/."
+        ],
+        [
+          "Blends pl · cl · dr",
+          "plates, placed, clapped, drip",
+          "두 자음 사이에 모음을 넣지 않고 바로 이어서 발음해요. /pl/, /kl/은 /p/·/k/를 낼 때 이미 혀끝을 /l/ 자리에 두고, /dr/은 /d/ 다음에 바로 /r/로 넘어가요. /dr/은 실제로 [dʒr]에 가깝게 들리기도 해요. IPA: plates /pleɪts/; placed /pleɪst/; clapped /klæpt/; drip /drɪp/."
+        ]
+      ],
+      "expression": "Start with an excited, big-news voice on “an ice cube race!”, read how Ms. Hill set up the plates in a calm, careful voice, ask “Which cube will melt first?” like a curious teacher, make the two guesses sound like friendly rivals, slow down and sound patient on “We waited and checked,” make “Drip, drip!” soft and then announce “melted first!” with surprise, shout Jun's line happily and clap on “we all clapped,” and end in a clear, thoughtful teacher voice on “Warm air melts ice faster.”",
+      "practice": [
+        "Today our class had an ice cube race!",
+        "Which cube will melt first?",
+        "We waited and checked every ten minutes.",
+        "The cube by the heater melted first!",
+        "Warm air melts ice faster."
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "Yut Night with Grandpa",
+      "title_kr": "할아버지와 윷놀이하는 밤",
+      "genre": "Family story",
+      "topic": "on a snowy Saturday night Grandpa takes out four wooden sticks and teaches the family yut (yunnori), a Korean board game he played as a boy in Korea; each stick is flat on one side and round on the other, you toss all four and count how they land: one flat side up moves one space, four flat sides up is yut and moves four, all four round side up is mo and moves five; Mom and the narrator play against Grandpa and the narrator's sister, Grandpa throws yut twice and pulls ahead, on the last turn the narrator closes their eyes, tosses a mo, their last piece zooms home, they win, and Grandpa laughs and asks for a rematch next Saturday (family, Korean culture, games, winter)",
+      "lines": [
+        "On a *snowy* *Saturday* *night*, | *Grandpa* *took* out *four* *wooden* *sticks*. ↘",
+        "“*Let's* *play* *yut*!” he *said*. | “I *played* it as a *boy* in *Korea*.” ↘",
+        "Each *stick* is *flat* on *one* *side* | and *round* on the *other*. ↘",
+        "You *toss* all *four* *sticks* into the *air* | and *see* how they *land*. ↘",
+        "If *one* *stick* *lands* *flat* *side* *up*, | you *move* *one* *space*. ↘",
+        "*Four* *flat* *sides* *up*? ↗ | That's *yut*! | You *move* *four*. ↘",
+        "But if all *four* *land* *round* *side* *up*, | it's *mo*, | and you *move* *five*! ↘",
+        "*Mom* and I were *one* *team*. | *Grandpa* and my *sister* were the *other*. ↘",
+        "Grandpa *threw* *yut* *twice*, | and his *pieces* *raced* *ahead*. ↘",
+        "On my *last* *turn*, | I *needed* a *big* *throw*. | I *closed* my *eyes* and *tossed*. ↘",
+        "*Clack*, *clack*! | All *four* *sticks* *landed* *round* *side* *up*. | *Mo*! ↘",
+        "Our *last* *piece* *zoomed* *home*, | and we *won*! | Grandpa *laughed*. | “*Next* *Saturday*, | I *want* a *rematch*!” ↘"
+      ],
+      "targets": [
+        "wooden",
+        "flat",
+        "round",
+        "toss",
+        "land",
+        "team",
+        "twice",
+        "ahead",
+        "rematch"
+      ],
+      "vocab": [
+        [
+          "snowy",
+          "눈이 오는"
+        ],
+        [
+          "take out (took out)",
+          "꺼내다"
+        ],
+        [
+          "wooden",
+          "나무로 된"
+        ],
+        [
+          "stick",
+          "막대기 (윷가락)"
+        ],
+        [
+          "yut",
+          "윷 (윷놀이)"
+        ],
+        [
+          "as a boy",
+          "어린 소년이었을 때"
+        ],
+        [
+          "flat",
+          "평평한"
+        ],
+        [
+          "side",
+          "면, 쪽"
+        ],
+        [
+          "round",
+          "둥근"
+        ],
+        [
+          "toss (tossed)",
+          "던지다"
+        ],
+        [
+          "land (landed)",
+          "떨어지다, 착지하다"
+        ],
+        [
+          "move",
+          "움직이다, 옮기다"
+        ],
+        [
+          "space",
+          "칸"
+        ],
+        [
+          "mo",
+          "모 (윷가락 네 개가 모두 엎어진 것)"
+        ],
+        [
+          "team",
+          "팀, 편"
+        ],
+        [
+          "throw (threw)",
+          "던지다; 던지기"
+        ],
+        [
+          "twice",
+          "두 번"
+        ],
+        [
+          "piece",
+          "말 (게임 말)"
+        ],
+        [
+          "race (raced)",
+          "질주하다, 빠르게 나아가다"
+        ],
+        [
+          "ahead",
+          "앞으로, 앞서"
+        ],
+        [
+          "turn",
+          "차례"
+        ],
+        [
+          "need (needed)",
+          "필요하다"
+        ],
+        [
+          "close (closed)",
+          "감다, 닫다"
+        ],
+        [
+          "zoom (zoomed)",
+          "쌩 하고 가다"
+        ],
+        [
+          "win (won)",
+          "이기다"
+        ],
+        [
+          "laugh (laughed)",
+          "웃다"
+        ],
+        [
+          "rematch",
+          "재경기, 리턴 매치"
+        ]
+      ],
+      "sounds": [
+        [
+          "Stress in long words",
+          "SAT·ur·day, WOOD·en, Ko·RE·a, a·HEAD, RE·match",
+          "주강세 음절은 더 길고 높고 또렷하게, 나머지 음절은 가볍게 읽어요. Saturday, wooden은 첫 음절, Korea, ahead는 둘째 음절에 주강세가 있어요. 이 글의 rematch는 명사(재경기)라서 첫 음절에 주강세가 와요. wooden의 oo는 짧은 /ʊ/예요. IPA: Saturday US /ˈsætɚdeɪ/, /ˈsætɚdi/ · UK /ˈsætədeɪ/, /ˈsætədi/; wooden /ˈwʊdən/; Korea /kəˈriːə/; ahead /əˈhed/; rematch /ˈriːmætʃ/."
+        ],
+        [
+          "Short a (/æ/)",
+          "flat, land, clack, rematch",
+          "혀를 낮고 앞쪽에 두고 입을 옆으로 넓게 벌려 /æ/를 내요. /e/ (bed)보다 입을 더 크게 벌려요. 미국식과 영국식 모두 이 단어들은 /æ/예요. 끝 /t/, /k/, /tʃ/ 뒤에 모음을 덧붙이지 않아요. IPA: flat /flæt/; land /lænd/; clack /klæk/; rematch /ˈriːmætʃ/."
+        ],
+        [
+          "-ed three ways (/t/, /d/, /ɪd/)",
+          "raced, tossed, laughed / played, closed, zoomed / needed, landed",
+          "규칙 과거형 -ed는 철자가 아니라 기본형의 마지막 소리로 결정해요. /t/·/d/ 뒤에는 /ɪd/ (한 음절 추가), 그 외 무성음 /p, k, f, s, ʃ, tʃ, θ/ 뒤에는 /t/, 그 외 유성 자음이나 모음 뒤에는 /d/예요. /t/와 /d/는 음절이 늘지 않아요. laughed의 기본형 laugh 끝은 /f/예요. IPA: raced /reɪst/; tossed US /tɔst/, /tɑst/ · UK /tɒst/; laughed US /læft/ · UK /lɑːft/; played /pleɪd/; closed US /kloʊzd/ · UK /kləʊzd/; zoomed /zuːmd/; needed /ˈniːdɪd/; landed /ˈlændɪd/."
+        ]
+      ],
+      "expression": "Begin in a cozy, storytelling voice on the snowy Saturday night, read Grandpa's “Let's play yut!” with warm excitement and his memory of Korea a little softer, explain the rules slowly and clearly like a teacher, let “Four flat sides up?” rise and answer “That's yut!” with a cheer, make “it's mo” sound special, sound a little worried as Grandpa's pieces race ahead, slow down and whisper-tense on “I closed my eyes and tossed,” make “Clack, clack!” crisp, shout “Mo!” with joy, and end with Grandpa's playful, laughing challenge for a rematch",
+      "practice": [
+        "Let's play yut!",
+        "Each stick is flat on one side and round on the other.",
+        "You toss all four sticks into the air.",
+        "Grandpa threw yut twice.",
+        "Next Saturday, I want a rematch!"
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Elephants: Big Ears, Busy Trunks",
+      "title_kr": "코끼리: 커다란 귀, 바쁜 코",
+      "genre": "Nonfiction",
+      "topic": "how elephants use their trunks and ears: a trunk is a nose and upper lip joined together with no bones but tens of thousands of muscles, so it can bend, twist and curl; finger-like tips can grab a single blade of grass; elephants use trunks to smell, breathe, eat and drink, suck up about two gallons of water to drink or spray over their backs, and hold the trunk up like a snorkel when swimming; they flap their huge ears to cool the blood flowing through them; they talk with deep rumbles, some too low for people to hear, which other elephants can sense miles away partly through their feet; elephants live in family groups led by the oldest female, the matriarch, who remembers where to find water when the land is dry (animals, science, habitats, communication)",
+      "lines": [
+        "*Imagine* having a *nose* | that can *pick* up a *peanut*, | *pull* down a *branch*, | and *spray* you with *water*. ↘",
+        "That is *exactly* what an *elephant's* *trunk* can *do*. ↘",
+        "A *trunk* is a *nose* and an *upper* *lip* *joined* *together*, | and it has *no* *bones* at *all*. ↘",
+        "*Instead*, | it is *packed* with *tens* of *thousands* of *muscles*, | so it can *bend*, *twist*, and *curl* | in almost *any* *direction*. ↘",
+        "At the *end* are *finger-like* *tips* | that can *grab* something as *small* | as a *single* *blade* of *grass*. ↘",
+        "Elephants *use* their *trunks* to *smell*, | *breathe*, | *eat*, | and *drink*. ↘",
+        "An elephant can *suck* up about *two* *gallons* of *water* | and *squirt* it into its *mouth*, | or *spray* it over its *back* to *cool* *off*. ↘",
+        "When it *swims* across a *deep* *river*, | it *holds* its *trunk* *up* | like a *snorkel*. ↘",
+        "Elephants have *amazing* *ears*, too. ↘",
+        "On *hot* *days*, | they *flap* their *huge* *ears* | to *cool* the *blood* that *flows* through them. ↘",
+        "They also *talk* to each other | with *deep* *rumbles*, | some too *low* for *people* to *hear*. ↘",
+        "*Other* *elephants* can *sense* these *sounds* | from *miles* *away*, | *partly* through their *feet*! ↘",
+        "Elephants *live* in *family* *groups* | *led* by the *oldest* *female*, | called the *matriarch*. ↘",
+        "She *remembers* where to *find* *water* | when the *land* is *dry*, | and the *others* *follow* her. ↘",
+        "So the *next* time you *see* an *elephant*, | *remember*: | that *gentle* *giant* is *smelling*, | *listening*, | and *talking* | in *ways* we are *still* *learning* about. ↘"
+      ],
+      "targets": [
+        "trunk",
+        "muscles",
+        "direction",
+        "grab",
+        "snorkel",
+        "flap",
+        "rumbles",
+        "sense",
+        "matriarch"
+      ],
+      "vocab": [
+        [
+          "imagine",
+          "상상하다"
+        ],
+        [
+          "peanut",
+          "땅콩"
+        ],
+        [
+          "branch",
+          "나뭇가지"
+        ],
+        [
+          "spray",
+          "뿌리다"
+        ],
+        [
+          "exactly",
+          "바로, 정확히"
+        ],
+        [
+          "trunk",
+          "(코끼리의) 코"
+        ],
+        [
+          "upper lip",
+          "윗입술"
+        ],
+        [
+          "joined together",
+          "하나로 합쳐진"
+        ],
+        [
+          "bone",
+          "뼈"
+        ],
+        [
+          "instead",
+          "그 대신"
+        ],
+        [
+          "be packed with",
+          "~로 가득 차 있다"
+        ],
+        [
+          "tens of thousands",
+          "수만 개의"
+        ],
+        [
+          "muscle",
+          "근육"
+        ],
+        [
+          "bend",
+          "구부리다"
+        ],
+        [
+          "twist",
+          "비틀다"
+        ],
+        [
+          "curl",
+          "둥글게 말다"
+        ],
+        [
+          "direction",
+          "방향"
+        ],
+        [
+          "finger-like",
+          "손가락 같은"
+        ],
+        [
+          "tip",
+          "끝 부분"
+        ],
+        [
+          "grab",
+          "움켜쥐다, 잡다"
+        ],
+        [
+          "single",
+          "단 하나의"
+        ],
+        [
+          "blade of grass",
+          "풀잎 한 가닥"
+        ],
+        [
+          "breathe",
+          "숨 쉬다"
+        ],
+        [
+          "suck up",
+          "빨아들이다"
+        ],
+        [
+          "gallon",
+          "갤런 (약 3.8리터)"
+        ],
+        [
+          "squirt",
+          "찍 뿜다"
+        ],
+        [
+          "cool off",
+          "몸을 식히다"
+        ],
+        [
+          "snorkel",
+          "스노클 (물속에서 숨 쉬는 관)"
+        ],
+        [
+          "flap",
+          "펄럭이다"
+        ],
+        [
+          "huge",
+          "거대한"
+        ],
+        [
+          "blood",
+          "피, 혈액"
+        ],
+        [
+          "flow",
+          "흐르다"
+        ],
+        [
+          "rumble",
+          "우르릉 소리"
+        ],
+        [
+          "sense",
+          "감지하다, 느끼다"
+        ],
+        [
+          "partly",
+          "부분적으로"
+        ],
+        [
+          "led by",
+          "~가 이끄는"
+        ],
+        [
+          "female",
+          "암컷"
+        ],
+        [
+          "matriarch",
+          "우두머리 암컷, 여성 가장"
+        ],
+        [
+          "follow",
+          "따라가다"
+        ],
+        [
+          "gentle giant",
+          "온순한 거인"
+        ]
+      ],
+      "sounds": [
+        [
+          "Stress in long words",
+          "EL·e·phant, di·REC·tion, SNOR·kel, MA·tri·arch, re·MEM·ber",
+          "주강세 음절은 더 길고 높고 또렷하게, 나머지 음절은 가볍게 읽어요. elephant, snorkel, matriarch는 첫 음절, direction, remember는 둘째 음절에 주강세가 있어요. direction은 US/UK 모두 /dɪˈrekʃən/과 /daɪˈrekʃən/이 가능해요. -tion은 /ʃən/이에요. matriarch의 ch는 /k/예요. snorkel, matriarch의 r은 미국식에서 발음하고 영국 표준식에서는 장모음으로 나요. IPA: elephant /ˈelɪfənt/; direction US /dɪˈrekʃən/, /daɪˈrekʃən/ · UK /daɪˈrekʃən/, /dɪˈrekʃən/; snorkel US /ˈsnɔrkəl/ · UK /ˈsnɔːkəl/; matriarch US /ˈmeɪtriɑrk/ · UK /ˈmeɪtriɑːk/; remember US /rɪˈmembɚ/ · UK /rɪˈmembə/."
+        ],
+        [
+          "Short u (/ʌ/)",
+          "trunk, muscles, suck, rumbles, upper",
+          "입에 힘을 빼고 중간 정도 벌려 /ʌ/를 짧게 내요. 입술을 둥글게 내밀어 /uː/나 /ʊ/로 읽지 않아요. trunk의 nk는 /ŋk/, muscles의 c는 소리가 나지 않아 /ˈmʌsəlz/예요. rumbles의 끝 /lz/와 trunk의 끝 /ŋk/ 뒤에 모음을 덧붙이지 않아요. IPA: trunk /trʌŋk/; muscles /ˈmʌsəlz/; suck /sʌk/; rumbles /ˈrʌmbəlz/; upper US /ˈʌpɚ/ · UK /ˈʌpə/."
+        ],
+        [
+          "Long e (ee / ea, /iː/)",
+          "deep, feet, peanut, breathe, eat",
+          "혀 앞부분을 높이고 입술을 둥글게 하지 않은 채 /iː/를 내요. 길이뿐 아니라 혀 위치도 짧은 /ɪ/와 달라요. 본문의 still /stɪl/과 비교해요. breathe의 끝 th는 성대가 울리는 /ð/예요. IPA: deep /diːp/; feet /fiːt/; peanut /ˈpiːnʌt/; breathe /briːð/; eat /iːt/; still /stɪl/."
+        ]
+      ],
+      "expression": "Open with a playful, wondering voice on “Imagine having a nose…” and list what it can do with bouncy energy, reveal “That is exactly what an elephant's trunk can do” like a fun surprise, explain the muscles and finger-like tips in a clear, steady science-show voice, read “smell, breathe, eat, and drink” as a crisp list with small pauses, sound refreshed on “spray it over its back to cool off” and amused on the snorkel, lower your voice and slow down on the deep rumbles, sound amazed on “partly through their feet!”, read the matriarch part with respect, and end thoughtfully and gently on “in ways we are still learning about”",
+      "practice": [
+        "That is exactly what an elephant's trunk can do.",
+        "It has no bones at all.",
+        "Elephants use their trunks to smell, breathe, eat, and drink.",
+        "It holds its trunk up like a snorkel.",
+        "Elephants live in family groups."
+      ],
+      "events": []
+    }
+  }
+}
