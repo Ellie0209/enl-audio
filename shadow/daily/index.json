@@ -1012,5 +1012,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 40,
+    "date": "2026-12-11",
+    "levels": {
+      "1": {
+        "title": "Sit, Rex, Sit!",
+        "topic": "a child plays and practices simple commands with a pet dog named Rex: sit, beg, get the stick; Rex runs and gets the stick but will not drop it and tugs and tugs, then at last drops it with a plop and licks the child's chin, and the child says good dog (pets, play, commands, humor)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "The Ice Cube Race",
+        "topic": "a class holds an ice cube race: the teacher Ms. Hill puts three ice cubes on three plates, one in a sunny window, one by the heater and one on a shelf in the shade; the narrator guesses the window and classmate Jun guesses the heater; they wait and check every ten minutes, the cube by the heater melts first, Jun shouts that he got it right and everyone claps, the cube in the shade lasts the longest, and Ms. Hill explains that warm air melts ice faster (school, science experiment, guessing, heat)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Yut Night with Grandpa",
+        "topic": "on a snowy Saturday night Grandpa takes out four wooden sticks and teaches the family yut (yunnori), a Korean board game he played as a boy in Korea; each stick is flat on one side and round on the other, you toss all four and count how they land: one flat side up moves one space, four flat sides up is yut and moves four, all four round side up is mo and moves five; Mom and the narrator play against Grandpa and the narrator's sister, Grandpa throws yut twice and pulls ahead, on the last turn the narrator closes their eyes, tosses a mo, their last piece zooms home, they win, and Grandpa laughs and asks for a rematch next Saturday (family, Korean culture, games, winter)",
+        "genre": "Family story"
+      },
+      "4": {
+        "title": "Elephants: Big Ears, Busy Trunks",
+        "topic": "how elephants use their trunks and ears: a trunk is a nose and upper lip joined together with no bones but tens of thousands of muscles, so it can bend, twist and curl; finger-like tips can grab a single blade of grass; elephants use trunks to smell, breathe, eat and drink, suck up about two gallons of water to drink or spray over their backs, and hold the trunk up like a snorkel when swimming; they flap their huge ears to cool the blood flowing through them; they talk with deep rumbles, some too low for people to hear, which other elephants can sense miles away partly through their feet; elephants live in family groups led by the oldest female, the matriarch, who remembers where to find water when the land is dry (animals, science, habitats, communication)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
