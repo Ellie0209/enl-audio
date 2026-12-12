@@ -1,0 +1,341 @@
+{
+  "day": 41,
+  "date": "2026-12-12",
+  "scripts": {
+    "1": {
+      "title": "Tap the Lid!",
+      "title_kr": "뚜껑을 톡톡!",
+      "genre": "Story",
+      "topic": "a child wants jam but the lid of the jam jar is stuck; the child tugs and tugs, then Mom tugs and Dad tugs but it is still stuck; the child taps the lid tap, tap, tap, it pops off, and there is jam for Mom, Dad and the child (family, food, problem solving, humor)",
+      "lines": [
+        "*Jam*, *jam*! | I *want* *jam*! ↘",
+        "I *tug* the *lid*. | *Tug*, *tug*! | It is *stuck*. ↘",
+        "*Mom* *tugs*. | *Dad* *tugs*. | It is *still* *stuck*! ↘",
+        "Can I *get* it *off*? ↗ | *Yes*, I *can*! ↘",
+        "I *tap*, *tap*, *tap* the *lid*. | *Pop*! | It is *off*! ↘",
+        "*Jam* for *Mom*, | *Dad*, | and me! | *Yum*! ↘"
+      ],
+      "targets": [
+        "jam",
+        "tug",
+        "lid",
+        "stuck",
+        "Mom",
+        "Dad",
+        "can",
+        "tap",
+        "pop"
+      ],
+      "vocab": [
+        ["jam", "잼"],
+        ["want", "원하다, ~을 갖고 싶다"],
+        ["tug (tugs)", "힘껏 잡아당기다"],
+        ["lid", "뚜껑"],
+        ["stuck", "꽉 끼어서 안 움직이는"],
+        ["still", "아직도, 여전히"],
+        ["get it off", "그것을 떼어 내다, 열다"],
+        ["Yes, I can!", "응, 나는 할 수 있어!"],
+        ["tap", "톡톡 두드리다"],
+        ["Pop!", "펑! 뽁! (뚜껑이 열리는 소리)"],
+        ["off", "떨어져서, 열려서"],
+        ["Yum!", "냠냠! 맛있다!"]
+      ],
+      "sounds": [
+        [
+          "Short u (/ʌ/)",
+          "tug, tugs, stuck, Yum",
+          "입에 힘을 빼고 중간 정도 벌려 /ʌ/를 짧게 내요. 입술을 둥글게 내밀어 /uː/나 /ʊ/로 읽지 않아요. tugs의 끝 -s는 유성음 /ɡ/ 뒤라서 /z/예요. stuck의 ck는 /k/ 한 소리이고, 끝에 모음을 덧붙이지 않아요. IPA: tug /tʌɡ/; tugs /tʌɡz/; stuck /stʌk/; yum /jʌm/."
+        ],
+        [
+          "Short a (/æ/)",
+          "jam, Dad, tap, can",
+          "혀를 낮고 앞쪽에 두고 입을 옆으로 넓게 벌려 /æ/를 내요. /e/ (bed)보다 입을 더 크게 벌려요. 미국식과 영국식 모두 이 단어들은 /æ/예요. 문장 끝에서 강하게 말하는 can은 /kæn/으로 또렷하게 읽어요. IPA: jam /dʒæm/; Dad /dæd/; tap /tæp/; can /kæn/."
+        ],
+        [
+          "Short o (US /ɑ/ · UK /ɒ/)",
+          "Mom, pop",
+          "미국식은 입을 크게 벌리고 혀를 낮춰 /ɑ/로, 영국식은 입술을 살짝 둥글게 하고 짧게 /ɒ/로 내요. /oʊ/처럼 미끄러지지 않아요. pop의 끝 /p/는 입술을 닫기만 하고 모음을 덧붙이지 않아요. IPA: Mom US /mɑm/ · UK /mɒm/; pop US /pɑp/ · UK /pɒp/."
+        ]
+      ],
+      "expression": "Say “Jam, jam! I want jam!” in an eager, hungry voice, make “Tug, tug!” sound like hard pulling and “It is stuck.” a little disappointed, read “Mom tugs. Dad tugs.” with the same pulling rhythm and sound surprised on “It is still stuck!”, let “Can I get it off?” rise with hope and answer “Yes, I can!” bravely, tap the rhythm on “tap, tap, tap,” make “Pop!” short and bright, and end happily on “Jam for Mom, Dad, and me! Yum!”",
+      "practice": [
+        "I want jam!",
+        "I tug the lid.",
+        "It is still stuck!",
+        "Can I get it off?",
+        "I tap, tap, tap the lid."
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "Line Leader at Last",
+      "title_kr": "드디어 줄반장!",
+      "genre": "Story",
+      "topic": "a girl named Nora finally gets her turn as line leader; she leads the class down the hall to the gym but hurries faster and faster so the line stretches longer and longer, Ben calls from the back to wait, she stops, looks back and says oops, then walks slowly and waits at every corner, holds the gym door, everyone thanks her and the teacher Ms. Ortiz says great job (school, responsibility, taking turns, feelings)",
+      "lines": [
+        "On *Monday*, | Ms. Ortiz *pointed* to the *helper* *chart*. ↘",
+        "“*Nora*, | you are our *line* *leader* *today*!” ↘",
+        "I *jumped* up and *smiled*. | I *waited* *all* *month* for this! ↘",
+        "I *walked* to the *front* | and *opened* the *door*. ↘",
+        "We *started* down the *hall* to the *gym*. | I *hurried* *faster* and *faster*. ↘",
+        "The *line* *stretched* *longer* and *longer*. | “*Wait* for us!” | *Ben* *called* from the *back*. ↘",
+        "I *stopped* and *looked* *back*. | *Oops*! ↘",
+        "So I *walked* *slowly* | and *waited* at *every* *corner*. ↘",
+        "At the *gym*, | I *held* the *door*, | and *everyone* *thanked* me. | “*Great* *job*, | *line* *leader*!” | Ms. Ortiz *said*. ↘"
+      ],
+      "targets": [
+        "pointed",
+        "jumped",
+        "smiled",
+        "waited",
+        "opened",
+        "started",
+        "hurried",
+        "stretched",
+        "stopped"
+      ],
+      "vocab": [
+        ["point (pointed)", "가리키다"],
+        ["helper chart", "도우미 당번표"],
+        ["line leader", "줄반장 (줄 맨 앞에서 반을 이끄는 사람)"],
+        ["today", "오늘"],
+        ["jump (jumped) up", "벌떡 일어나다"],
+        ["smile (smiled)", "미소 짓다"],
+        ["wait (waited)", "기다리다"],
+        ["month", "한 달"],
+        ["front", "맨 앞"],
+        ["open (opened)", "열다"],
+        ["start (started)", "출발하다, 시작하다"],
+        ["hall", "복도"],
+        ["gym", "체육관"],
+        ["hurry (hurried)", "서두르다"],
+        ["faster and faster", "점점 더 빨리"],
+        ["stretch (stretched)", "늘어나다, 길게 뻗다"],
+        ["longer and longer", "점점 더 길게"],
+        ["call (called)", "부르다, 외치다"],
+        ["stop (stopped)", "멈추다"],
+        ["look (looked) back", "뒤돌아보다"],
+        ["Oops!", "앗! 이런!"],
+        ["slowly", "천천히"],
+        ["corner", "모퉁이"],
+        ["hold (held)", "잡다, 잡아 주다"],
+        ["thank (thanked)", "고마워하다, 감사 인사를 하다"],
+        ["Great job!", "정말 잘했어!"]
+      ],
+      "sounds": [
+        [
+          "-ed three ways (/t/, /d/, /ɪd/)",
+          "jumped, walked, stretched, stopped, looked, thanked / smiled, opened, hurried, called / pointed, waited, started",
+          "규칙 과거형 -ed는 철자가 아니라 기본형의 마지막 소리로 결정해요. /t/·/d/ 뒤에는 /ɪd/ (한 음절 추가), 그 외 무성음 /p, k, f, s, ʃ, tʃ, θ/ 뒤에는 /t/, 그 외 유성 자음이나 모음 뒤에는 /d/예요. /t/와 /d/는 음절이 늘지 않아요. stretched는 기본형 stretch의 끝 /tʃ/ 뒤라서 /t/예요. hurried의 y는 i로 바뀌고 -ed는 /d/예요. IPA: jumped /dʒʌmpt/; walked US /wɔkt/, /wɑkt/ · UK /wɔːkt/; stretched /stretʃt/; stopped US /stɑpt/ · UK /stɒpt/; smiled /smaɪld/; opened US /ˈoʊpənd/ · UK /ˈəʊpənd/; hurried US /ˈhɝid/ · UK /ˈhʌrid/; pointed /ˈpɔɪntɪd/; waited /ˈweɪtɪd/; started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/."
+        ],
+        [
+          "Blends st · str",
+          "started, stopped, stretched",
+          "/s/를 낸 뒤 모음을 넣지 않고 바로 /t/로 이어요. '스-타'처럼 /s/ 뒤에 '으'를 넣지 않아요. str은 /s/ → /t/ → /r/를 한 번에 이어서 내요. s 뒤의 /t/는 바람을 세게 내뿜지 않아 우리말 'ㄸ'에 가깝게 들려요. IPA: started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/; stopped US /stɑpt/ · UK /stɒpt/; stretched /stretʃt/."
+        ],
+        [
+          "R-controlled ar · or",
+          "chart, started / corner, door",
+          "ar은 입을 크게 벌린 /ɑ/, or은 입술을 둥글게 한 /ɔ/ 소리예요. 미국식은 모음 뒤에서 혀끝을 살짝 말아 /r/을 내고, 영국 표준식은 /r/을 발음하지 않고 모음을 길게 끌어요. IPA: chart US /tʃɑrt/ · UK /tʃɑːt/; started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/; corner US /ˈkɔrnɚ/ · UK /ˈkɔːnə/; door US /dɔr/ · UK /dɔː/."
+        ]
+      ],
+      "expression": "Read the first line in a calm classroom voice, make Ms. Ortiz's announcement warm and cheerful with extra stress on “you,” sound bursting with pride on “I jumped up and smiled” and “I waited all month for this!”, speed up a little on “faster and faster” and stretch out “longer and longer,” call “Wait for us!” loudly like Ben at the back, pause and sound embarrassed on “Oops!”, slow your own reading down on “I walked slowly,” and end proud and happy on Ms. Ortiz's “Great job, line leader!”",
+      "practice": [
+        "You are our line leader today!",
+        "I jumped up and smiled.",
+        "I hurried faster and faster.",
+        "I stopped and looked back.",
+        "I walked slowly and waited at every corner."
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "Knock, Knock! Woodpeckers at Work",
+      "title_kr": "똑똑! 일하는 딱따구리",
+      "genre": "Nonfiction",
+      "topic": "how woodpeckers live and work: the rat-a-tat-tat sound in the woods is a woodpecker pecking with its beak; woodpeckers peck holes in tree bark to find bugs hiding inside and pull them out with a long sticky tongue that wraps around the back of the skull; strong toes with sharp claws and stiff tail feathers prop them up on the trunk; a strong skull and neck are built for pecking; they drum fast to say this is my home; in spring they carve nest holes, and later owls, squirrels and other birds move into the old holes (animals, birds, science, forests)",
+      "lines": [
+        "Rat-a-tat-tat! | What is that *sound* in the *woods*? ↘",
+        "It is a *woodpecker*, | *pecking* at a *tree* with its *beak*. ↘",
+        "Woodpeckers *peck* *holes* in tree *bark* | to *find* *bugs* *hiding* *inside*. ↘",
+        "Then they *poke* in their *long*, *sticky* *tongues* | and *pull* the bugs *out*. ↘",
+        "A woodpecker's *tongue* is *extra* *long*. | It *wraps* *around* the *back* of its *skull*! ↘",
+        "How does a woodpecker *hold* *on* to a tree? ↘ | It has *strong* *toes* with *sharp* *claws*. ↘",
+        "Its *stiff* *tail* *feathers* | *prop* it *up* like a *kickstand*. ↘",
+        "Its *strong* *skull* and *neck* | are *built* for *pecking* *hard* all *day*. ↘",
+        "Woodpeckers also *drum* to *talk*. | A *fast* *drumroll* says, | “This is my *home*!” ↘",
+        "In *spring*, | they *carve* *nest* *holes* | to keep their *eggs* *safe*. ↘",
+        "*Later*, | *owls*, *squirrels*, and *other* *birds* | *move* into the *old* *holes*. ↘",
+        "So the next time you *hear* rat-a-tat-tat, | *look* *up*! | A *busy* woodpecker is *hard* at *work*. ↘"
+      ],
+      "targets": [
+        "beak",
+        "peck",
+        "bark",
+        "tongues",
+        "claws",
+        "stiff",
+        "feathers",
+        "drum",
+        "nest"
+      ],
+      "vocab": [
+        ["woods", "숲"],
+        ["woodpecker", "딱따구리"],
+        ["peck (pecking)", "(부리로) 쪼다"],
+        ["beak", "부리"],
+        ["hole", "구멍"],
+        ["bark", "나무껍질"],
+        ["hide (hiding)", "숨다"],
+        ["poke", "찔러 넣다"],
+        ["sticky", "끈적끈적한"],
+        ["tongue", "혀"],
+        ["extra long", "아주 긴, 특히 긴"],
+        ["wrap around", "~을 둘러 감다"],
+        ["skull", "머리뼈, 두개골"],
+        ["hold on", "꽉 붙잡고 있다"],
+        ["toe", "발가락"],
+        ["sharp", "날카로운"],
+        ["claw", "발톱"],
+        ["stiff", "뻣뻣한, 단단한"],
+        ["tail feather", "꽁지깃"],
+        ["prop up", "받쳐 주다"],
+        ["kickstand", "(자전거) 받침대"],
+        ["be built for", "~에 맞게 만들어져 있다"],
+        ["drum", "북을 치듯 두드리다"],
+        ["drumroll", "빠르게 연달아 두드리는 소리"],
+        ["carve", "(깎아서) 파다, 새기다"],
+        ["nest", "둥지"],
+        ["safe", "안전한"],
+        ["squirrel", "다람쥐"],
+        ["move into", "~으로 이사 들어가다"],
+        ["hard at work", "열심히 일하는 중인"]
+      ],
+      "sounds": [
+        [
+          "Long o (o_e / oe, /oʊ/)",
+          "holes, poke, home, toes",
+          "/oʊ/는 입술을 조금 둥글게 하고 /o/에서 /ʊ/ 쪽으로 움직이는 이중모음이에요. 영국식은 /əʊ/로 시작이 조금 더 가운데에 있어요. '오'로 짧게 끊지 말고 끝을 살짝 미끄러뜨려요. holes의 끝 -s는 /z/예요. IPA: holes US /hoʊlz/ · UK /həʊlz/; poke US /poʊk/ · UK /pəʊk/; home US /hoʊm/ · UK /həʊm/; toes US /toʊz/ · UK /təʊz/."
+        ],
+        [
+          "R-controlled ar (/ɑr/ · /ɑː/)",
+          "bark, sharp, hard, carve",
+          "입을 크게 벌리고 혀를 낮춰 /ɑ/를 내요. 미국식은 이어서 혀끝을 살짝 말아 /r/을 내고, 영국 표준식은 /r/을 발음하지 않고 /ɑː/로 길게 끌어요. carve의 끝 /v/는 윗니를 아랫입술에 대고 성대를 울려요. IPA: bark US /bɑrk/ · UK /bɑːk/; sharp US /ʃɑrp/ · UK /ʃɑːp/; hard US /hɑrd/ · UK /hɑːd/; carve US /kɑrv/ · UK /kɑːv/."
+        ],
+        [
+          "Final ck (/k/)",
+          "peck, back, neck, kickstand",
+          "짧은 모음 바로 뒤의 ck는 /k/ 한 소리예요. 혀 뒷부분을 입천장 뒤쪽에 붙였다가 떼고, 단어 끝에서 '크'처럼 모음을 덧붙이지 않아요. 앞의 짧은 모음 (/e/, /æ/, /ɪ/)도 또렷하게 구별해요. IPA: peck /pek/; back /bæk/; neck /nek/; kickstand /ˈkɪkstænd/."
+        ]
+      ],
+      "expression": "Make “Rat-a-tat-tat!” quick and crisp like real tapping, ask “What is that sound in the woods?” in a curious, listening voice, reveal “It is a woodpecker” like an answer to a riddle, explain the bark, bugs and sticky tongue in a clear science-show voice, sound amazed on “It wraps around the back of its skull!”, read the toes, claws and tail feathers steadily like a list of tools, make the drumroll line fast and proud on “This is my home!”, sound gentle on the nest and the animals that move in, and end brightly on “look up!” and “hard at work”",
+      "practice": [
+        "It is a woodpecker.",
+        "Woodpeckers peck holes in tree bark.",
+        "It has strong toes with sharp claws.",
+        "Woodpeckers also drum to talk.",
+        "A busy woodpecker is hard at work."
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "The Cracked Snow Globe",
+      "title_kr": "금이 간 스노볼",
+      "genre": "Realistic fiction",
+      "topic": "a boy picks up his big sister Grace's snow globe from Grandma, a tiny red house inside, while she is at her piano lesson; he shakes it, it slips and cracks and water drips onto the shelf; he wipes it up, hides it behind books and hopes she will blame the cat, but his stomach feels twisted all evening; at dinner Grace asks where it is, he takes a deep breath and tells the truth and says sorry; Grace is quiet and teary, then says she is sad but glad he told the truth; that weekend Dad helps them make a new snow globe from an old glass jar with a tiny toy house glued to the lid, water and glitter, and Grace says now it is from both of them (family, siblings, honesty, mistakes, feelings, winter)",
+      "lines": [
+        "My big sister *Grace* has a *snow* *globe* | with a *tiny* *red* *house* *inside*. ↘",
+        "*Grandma* *gave* it to her, | and *nobody* else is *allowed* to *touch* it. ↘",
+        "One *afternoon*, | while Grace was at her *piano* *lesson*, | I *picked* it *up* | just to *watch* the *snow* *swirl*. ↘",
+        "I *shook* it *once*. | I *shook* it *twice*. | Then it *slipped* right out of my *hands*. ↘",
+        "*Crack*! | A *thin* *line* *ran* across the *glass*, | and *water* *dripped* onto the *shelf*. ↘",
+        "My *heart* *pounded*. | I *wiped* up the *water* | and *hid* the *globe* *behind* a *row* of *books*. ↘",
+        "*Maybe* she *won't* *notice*, | I *told* *myself*. | *Maybe* she'll *think* the *cat* did it. ↘",
+        "But all *evening*, | my *stomach* felt *twisted* | like a *tight* *knot*. ↘",
+        "At *dinner*, | Grace *frowned*. | “Has *anyone* *seen* my *snow* *globe*?” ↘",
+        "I *stared* at my *plate*. | Then I *took* a *deep* *breath*. | “I *broke* it,” I *said*. | “I'm *really* *sorry*.” ↘",
+        "Grace didn't *say* *anything* for a *long* *moment*. | Her *eyes* *filled* with *tears*. ↘",
+        "“I'm *sad*,” she said *quietly*, | “but I'm *glad* you *told* me the *truth*.” ↘",
+        "That *weekend*, | *Dad* *helped* us *make* a *new* snow globe | from an *old* *glass* *jar*. ↘",
+        "We *glued* a *tiny* *toy* *house* to the *lid*, | *filled* the jar with *water* and *glitter*, | and *screwed* the lid on *tight*. ↘",
+        "Grace *shook* it and *smiled*. | “*Now* it's from *both* of us.” ↘"
+      ],
+      "targets": [
+        "swirl",
+        "slipped",
+        "pounded",
+        "notice",
+        "stomach",
+        "frowned",
+        "stared",
+        "truth",
+        "glitter"
+      ],
+      "vocab": [
+        ["snow globe", "스노볼 (흔들면 눈이 날리는 유리 장식)"],
+        ["tiny", "아주 작은"],
+        ["nobody else", "다른 누구도 ~않다"],
+        ["be allowed to", "~해도 된다"],
+        ["piano lesson", "피아노 레슨"],
+        ["pick up (picked up)", "집어 들다"],
+        ["swirl", "빙글빙글 소용돌이치다"],
+        ["shake (shook)", "흔들다"],
+        ["once / twice", "한 번 / 두 번"],
+        ["slip (slipped)", "미끄러지다"],
+        ["crack", "쩍 (금 가는 소리); 금이 가다"],
+        ["thin", "가는, 얇은"],
+        ["drip (dripped)", "뚝뚝 떨어지다"],
+        ["shelf", "선반"],
+        ["pound (pounded)", "(심장이) 쿵쾅거리다"],
+        ["wipe (wiped) up", "닦아 내다"],
+        ["hide (hid)", "숨기다"],
+        ["a row of", "한 줄로 늘어선"],
+        ["notice", "알아차리다"],
+        ["tell myself (told myself)", "속으로 생각하다, 스스로에게 말하다"],
+        ["stomach", "배, 속"],
+        ["twisted", "꼬인, 뒤틀린"],
+        ["knot", "매듭"],
+        ["frown (frowned)", "얼굴을 찌푸리다"],
+        ["stare (stared) at", "~을 빤히 쳐다보다"],
+        ["take a deep breath", "숨을 깊이 들이쉬다"],
+        ["break (broke)", "깨뜨리다, 부수다"],
+        ["moment", "순간, 잠깐"],
+        ["fill (filled) with", "~으로 가득 차다; ~을 채우다"],
+        ["tear", "눈물"],
+        ["quietly", "조용히"],
+        ["truth", "사실, 진실"],
+        ["glue (glued)", "풀로 붙이다"],
+        ["glitter", "반짝이 가루"],
+        ["screw (screwed) on", "돌려서 닫다"],
+        ["tight", "꽉, 단단히"],
+        ["both of us", "우리 둘 다"]
+      ],
+      "sounds": [
+        [
+          "-ed three ways (/t/, /d/, /ɪd/)",
+          "picked, slipped, dripped, wiped, helped / frowned, stared, filled, glued, screwed, smiled / pounded, twisted",
+          "규칙 과거형 -ed는 철자가 아니라 기본형의 마지막 소리로 결정해요. /t/·/d/ 뒤에는 /ɪd/ (한 음절 추가), 그 외 무성음 /p, k, f, s, ʃ, tʃ, θ/ 뒤에는 /t/, 그 외 유성 자음이나 모음 뒤에는 /d/예요. /t/와 /d/는 음절이 늘지 않아요. stared는 미국식에서 /r/ 뒤, 영국식에서 모음 뒤라서 둘 다 /d/예요. IPA: picked /pɪkt/; slipped /slɪpt/; dripped /drɪpt/; wiped /waɪpt/; helped /helpt/; frowned /fraʊnd/; stared US /sterd/ · UK /steəd/; filled /fɪld/; glued /ɡluːd/; screwed /skruːd/; smiled /smaɪld/; pounded /ˈpaʊndɪd/; twisted /ˈtwɪstɪd/."
+        ],
+        [
+          "Stress in long words",
+          "NO·tice, STOM·ach, MO·ment, GLIT·ter, al·LOWED",
+          "주강세 음절은 더 길고 높고 또렷하게, 나머지 음절은 가볍게 읽어요. notice, stomach, moment, glitter는 첫 음절, allowed는 둘째 음절에 주강세가 있어요. stomach의 ch는 /k/예요. 약한 음절의 모음은 /ə/나 /ɪ/로 짧게 줄여요. IPA: notice US /ˈnoʊtɪs/ · UK /ˈnəʊtɪs/; stomach /ˈstʌmək/; moment US /ˈmoʊmənt/ · UK /ˈməʊmənt/; glitter US /ˈɡlɪtɚ/ · UK /ˈɡlɪtə/; allowed /əˈlaʊd/."
+        ],
+        [
+          "Th sounds (/θ/ · /ð/)",
+          "thin, think, truth, both, breath / the, then, that",
+          "혀끝을 윗니와 아랫니 사이에 살짝 내밀고 바람을 내보내요. 성대를 울리지 않으면 /θ/ (thin, truth), 울리면 /ð/ (the, then)예요. /s/나 /d/로 바꾸어 읽지 않아요. truth, both, breath처럼 단어 끝의 /θ/도 혀를 내밀어 끝까지 내요. IPA: thin /θɪn/; think /θɪŋk/; truth /truːθ/; both US /boʊθ/ · UK /bəʊθ/; breath /breθ/; then /ðen/; that /ðæt/."
+        ]
+      ],
+      "expression": "Begin in a calm, slightly proud big-brother voice describing Grace's snow globe and say “nobody else is allowed to touch it” with a hint of warning, read the swirling snow dreamily, build tension on “I shook it once. I shook it twice,” then make “Crack!” sharp and sudden, speed up nervously on “My heart pounded” and the hiding, sound like a guilty whisper on “Maybe she won't notice,” slow down and sound uneasy on the twisted stomach, read Grace's question at dinner puzzled, pause before “I broke it,” and say “I'm really sorry” softly and sincerely, read Grace's reply slowly and gently, brighten on the weekend snow globe project, and end warmly on “Now it's from both of us.”",
+      "practice": [
+        "Then it slipped right out of my hands.",
+        "My heart pounded.",
+        "I took a deep breath.",
+        "I'm glad you told me the truth.",
+        "Now it's from both of us."
+      ],
+      "events": []
+    }
+  }
+}
