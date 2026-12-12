@@ -27,18 +27,54 @@
         "pop"
       ],
       "vocab": [
-        ["jam", "잼"],
-        ["want", "원하다, ~을 갖고 싶다"],
-        ["tug (tugs)", "힘껏 잡아당기다"],
-        ["lid", "뚜껑"],
-        ["stuck", "꽉 끼어서 안 움직이는"],
-        ["still", "아직도, 여전히"],
-        ["get it off", "그것을 떼어 내다, 열다"],
-        ["Yes, I can!", "응, 나는 할 수 있어!"],
-        ["tap", "톡톡 두드리다"],
-        ["Pop!", "펑! 뽁! (뚜껑이 열리는 소리)"],
-        ["off", "떨어져서, 열려서"],
-        ["Yum!", "냠냠! 맛있다!"]
+        [
+          "jam",
+          "잼"
+        ],
+        [
+          "want",
+          "원하다, ~을 갖고 싶다"
+        ],
+        [
+          "tug (tugs)",
+          "힘껏 잡아당기다"
+        ],
+        [
+          "lid",
+          "뚜껑"
+        ],
+        [
+          "stuck",
+          "꽉 끼어서 안 움직이는"
+        ],
+        [
+          "still",
+          "아직도, 여전히"
+        ],
+        [
+          "get it off",
+          "그것을 떼어 내다, 열다"
+        ],
+        [
+          "Yes, I can!",
+          "응, 나는 할 수 있어!"
+        ],
+        [
+          "tap",
+          "톡톡 두드리다"
+        ],
+        [
+          "Pop!",
+          "펑! 뽁! (뚜껑이 열리는 소리)"
+        ],
+        [
+          "off",
+          "떨어져서, 열려서"
+        ],
+        [
+          "Yum!",
+          "냠냠! 맛있다!"
+        ]
       ],
       "sounds": [
         [
@@ -95,51 +131,109 @@
         "stopped"
       ],
       "vocab": [
-        ["point (pointed)", "가리키다"],
-        ["helper chart", "도우미 당번표"],
-        ["line leader", "줄반장 (줄 맨 앞에서 반을 이끄는 사람)"],
-        ["today", "오늘"],
-        ["jump (jumped) up", "벌떡 일어나다"],
-        ["smile (smiled)", "미소 짓다"],
-        ["wait (waited)", "기다리다"],
-        ["month", "한 달"],
-        ["front", "맨 앞"],
-        ["open (opened)", "열다"],
-        ["start (started)", "출발하다, 시작하다"],
-        ["hall", "복도"],
-        ["gym", "체육관"],
-        ["hurry (hurried)", "서두르다"],
-        ["faster and faster", "점점 더 빨리"],
-        ["stretch (stretched)", "늘어나다, 길게 뻗다"],
-        ["longer and longer", "점점 더 길게"],
-        ["call (called)", "부르다, 외치다"],
-        ["stop (stopped)", "멈추다"],
-        ["look (looked) back", "뒤돌아보다"],
-        ["Oops!", "앗! 이런!"],
-        ["slowly", "천천히"],
-        ["corner", "모퉁이"],
-        ["hold (held)", "잡다, 잡아 주다"],
-        ["thank (thanked)", "고마워하다, 감사 인사를 하다"],
-        ["Great job!", "정말 잘했어!"]
+        [
+          "point (pointed)",
+          "가리키다"
+        ],
+        [
+          "helper chart",
+          "도우미 당번표"
+        ],
+        [
+          "line leader",
+          "줄반장"
+        ],
+        [
+          "jump (jumped) up",
+          "벌떡 일어나다"
+        ],
+        [
+          "smile (smiled)",
+          "미소 짓다"
+        ],
+        [
+          "wait (waited)",
+          "기다리다"
+        ],
+        [
+          "open (opened)",
+          "열다"
+        ],
+        [
+          "start (started)",
+          "출발하다"
+        ],
+        [
+          "hall",
+          "복도"
+        ],
+        [
+          "gym",
+          "체육관"
+        ],
+        [
+          "hurry (hurried)",
+          "서두르다"
+        ],
+        [
+          "faster and faster",
+          "점점 더 빨리"
+        ],
+        [
+          "stretch (stretched)",
+          "길게 늘어나다"
+        ],
+        [
+          "longer and longer",
+          "점점 더 길게"
+        ],
+        [
+          "call (called)",
+          "부르다, 외치다"
+        ],
+        [
+          "stop (stopped)",
+          "멈추다"
+        ],
+        [
+          "look (looked) back",
+          "뒤돌아보다"
+        ],
+        [
+          "corner",
+          "모퉁이"
+        ],
+        [
+          "hold (held)",
+          "잡다, 잡아 주다"
+        ],
+        [
+          "thank (thanked)",
+          "감사 인사를 하다"
+        ],
+        [
+          "Great job!",
+          "정말 잘했어!"
+        ]
       ],
       "sounds": [
         [
           "-ed three ways (/t/, /d/, /ɪd/)",
-          "jumped, walked, stretched, stopped, looked, thanked / smiled, opened, hurried, called / pointed, waited, started",
-          "규칙 과거형 -ed는 철자가 아니라 기본형의 마지막 소리로 결정해요. /t/·/d/ 뒤에는 /ɪd/ (한 음절 추가), 그 외 무성음 /p, k, f, s, ʃ, tʃ, θ/ 뒤에는 /t/, 그 외 유성 자음이나 모음 뒤에는 /d/예요. /t/와 /d/는 음절이 늘지 않아요. stretched는 기본형 stretch의 끝 /tʃ/ 뒤라서 /t/예요. hurried의 y는 i로 바뀌고 -ed는 /d/예요. IPA: jumped /dʒʌmpt/; walked US /wɔkt/, /wɑkt/ · UK /wɔːkt/; stretched /stretʃt/; stopped US /stɑpt/ · UK /stɒpt/; smiled /smaɪld/; opened US /ˈoʊpənd/ · UK /ˈəʊpənd/; hurried US /ˈhɝid/ · UK /ˈhʌrid/; pointed /ˈpɔɪntɪd/; waited /ˈweɪtɪd/; started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/."
+          "jumped, stopped, stretched, thanked / smiled, opened, called / pointed, waited, started",
+          "규칙 과거형 -ed는 기본형의 마지막 소리로 결정해요. /t/·/d/ 뒤에는 /ɪd/ (한 음절 추가), 그 외 무성음 뒤에는 /t/, 유성음 뒤에는 /d/예요. stretched는 stretch의 끝 /tʃ/ 뒤라서 /t/예요. IPA: jumped /dʒʌmpt/; stopped US /stɑpt/ · UK /stɒpt/; stretched /stretʃt/; smiled /smaɪld/; called US /kɔld/ · UK /kɔːld/; pointed /ˈpɔɪntɪd/; waited /ˈweɪtɪd/."
         ],
         [
           "Blends st · str",
           "started, stopped, stretched",
-          "/s/를 낸 뒤 모음을 넣지 않고 바로 /t/로 이어요. '스-타'처럼 /s/ 뒤에 '으'를 넣지 않아요. str은 /s/ → /t/ → /r/를 한 번에 이어서 내요. s 뒤의 /t/는 바람을 세게 내뿜지 않아 우리말 'ㄸ'에 가깝게 들려요. IPA: started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/; stopped US /stɑpt/ · UK /stɒpt/; stretched /stretʃt/."
+          "/s/ 뒤에 '으'를 넣지 않고 바로 /t/로 이어요. str은 /s/ → /t/ → /r/를 한 번에 이어서 내요. s 뒤의 /t/는 바람을 세게 내뿜지 않아요. IPA: started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/; stopped US /stɑpt/ · UK /stɒpt/; stretched /stretʃt/."
         ],
         [
           "R-controlled ar · or",
           "chart, started / corner, door",
-          "ar은 입을 크게 벌린 /ɑ/, or은 입술을 둥글게 한 /ɔ/ 소리예요. 미국식은 모음 뒤에서 혀끝을 살짝 말아 /r/을 내고, 영국 표준식은 /r/을 발음하지 않고 모음을 길게 끌어요. IPA: chart US /tʃɑrt/ · UK /tʃɑːt/; started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/; corner US /ˈkɔrnɚ/ · UK /ˈkɔːnə/; door US /dɔr/ · UK /dɔː/."
+          "ar은 입을 크게 벌린 /ɑ/, or은 입술을 둥글게 한 /ɔ/ 소리예요. 미국식은 혀끝을 살짝 말아 /r/을 내고, 영국 표준식은 /r/ 없이 모음을 길게 끌어요. IPA: chart US /tʃɑrt/ · UK /tʃɑːt/; corner US /ˈkɔrnɚ/ · UK /ˈkɔːnə/; door US /dɔr/ · UK /dɔː/."
         ]
       ],
-      "expression": "Read the first line in a calm classroom voice, make Ms. Ortiz's announcement warm and cheerful with extra stress on “you,” sound bursting with pride on “I jumped up and smiled” and “I waited all month for this!”, speed up a little on “faster and faster” and stretch out “longer and longer,” call “Wait for us!” loudly like Ben at the back, pause and sound embarrassed on “Oops!”, slow your own reading down on “I walked slowly,” and end proud and happy on Ms. Ortiz's “Great job, line leader!”",
+      "expression": "Read the first line in a calm classroom voice, make Ms. Ortiz's announcement warm and cheerful, sound proud on “I jumped up and smiled,” speed up on “faster and faster” and stretch out “longer and longer,” call “Wait for us!” loudly like Ben, sound embarrassed on “Oops!”, slow down on “I walked slowly,” and end proud and happy on “Great job, line leader!”",
       "practice": [
         "You are our line leader today!",
         "I jumped up and smiled.",
@@ -180,36 +274,126 @@
         "nest"
       ],
       "vocab": [
-        ["woods", "숲"],
-        ["woodpecker", "딱따구리"],
-        ["peck (pecking)", "(부리로) 쪼다"],
-        ["beak", "부리"],
-        ["hole", "구멍"],
-        ["bark", "나무껍질"],
-        ["hide (hiding)", "숨다"],
-        ["poke", "찔러 넣다"],
-        ["sticky", "끈적끈적한"],
-        ["tongue", "혀"],
-        ["extra long", "아주 긴, 특히 긴"],
-        ["wrap around", "~을 둘러 감다"],
-        ["skull", "머리뼈, 두개골"],
-        ["hold on", "꽉 붙잡고 있다"],
-        ["toe", "발가락"],
-        ["sharp", "날카로운"],
-        ["claw", "발톱"],
-        ["stiff", "뻣뻣한, 단단한"],
-        ["tail feather", "꽁지깃"],
-        ["prop up", "받쳐 주다"],
-        ["kickstand", "(자전거) 받침대"],
-        ["be built for", "~에 맞게 만들어져 있다"],
-        ["drum", "북을 치듯 두드리다"],
-        ["drumroll", "빠르게 연달아 두드리는 소리"],
-        ["carve", "(깎아서) 파다, 새기다"],
-        ["nest", "둥지"],
-        ["safe", "안전한"],
-        ["squirrel", "다람쥐"],
-        ["move into", "~으로 이사 들어가다"],
-        ["hard at work", "열심히 일하는 중인"]
+        [
+          "woods",
+          "숲"
+        ],
+        [
+          "woodpecker",
+          "딱따구리"
+        ],
+        [
+          "peck (pecking)",
+          "(부리로) 쪼다"
+        ],
+        [
+          "beak",
+          "부리"
+        ],
+        [
+          "hole",
+          "구멍"
+        ],
+        [
+          "bark",
+          "나무껍질"
+        ],
+        [
+          "hide (hiding)",
+          "숨다"
+        ],
+        [
+          "poke",
+          "찔러 넣다"
+        ],
+        [
+          "sticky",
+          "끈적끈적한"
+        ],
+        [
+          "tongue",
+          "혀"
+        ],
+        [
+          "extra long",
+          "아주 긴, 특히 긴"
+        ],
+        [
+          "wrap around",
+          "~을 둘러 감다"
+        ],
+        [
+          "skull",
+          "머리뼈, 두개골"
+        ],
+        [
+          "hold on",
+          "꽉 붙잡고 있다"
+        ],
+        [
+          "toe",
+          "발가락"
+        ],
+        [
+          "sharp",
+          "날카로운"
+        ],
+        [
+          "claw",
+          "발톱"
+        ],
+        [
+          "stiff",
+          "뻣뻣한, 단단한"
+        ],
+        [
+          "tail feather",
+          "꽁지깃"
+        ],
+        [
+          "prop up",
+          "받쳐 주다"
+        ],
+        [
+          "kickstand",
+          "(자전거) 받침대"
+        ],
+        [
+          "be built for",
+          "~에 맞게 만들어져 있다"
+        ],
+        [
+          "drum",
+          "북을 치듯 두드리다"
+        ],
+        [
+          "drumroll",
+          "빠르게 연달아 두드리는 소리"
+        ],
+        [
+          "carve",
+          "(깎아서) 파다, 새기다"
+        ],
+        [
+          "nest",
+          "둥지"
+        ],
+        [
+          "safe",
+          "안전한"
+        ],
+        [
+          "squirrel",
+          "다람쥐"
+        ],
+        [
+          "move into",
+          "~으로 이사 들어가다"
+        ],
+        [
+          "hard at work",
+          "열심히 일하는 중인"
+        ]
       ],
       "sounds": [
         [
@@ -272,43 +456,154 @@
         "glitter"
       ],
       "vocab": [
-        ["snow globe", "스노볼 (흔들면 눈이 날리는 유리 장식)"],
-        ["tiny", "아주 작은"],
-        ["nobody else", "다른 누구도 ~않다"],
-        ["be allowed to", "~해도 된다"],
-        ["piano lesson", "피아노 레슨"],
-        ["pick up (picked up)", "집어 들다"],
-        ["swirl", "빙글빙글 소용돌이치다"],
-        ["shake (shook)", "흔들다"],
-        ["once / twice", "한 번 / 두 번"],
-        ["slip (slipped)", "미끄러지다"],
-        ["crack", "쩍 (금 가는 소리); 금이 가다"],
-        ["thin", "가는, 얇은"],
-        ["drip (dripped)", "뚝뚝 떨어지다"],
-        ["shelf", "선반"],
-        ["pound (pounded)", "(심장이) 쿵쾅거리다"],
-        ["wipe (wiped) up", "닦아 내다"],
-        ["hide (hid)", "숨기다"],
-        ["a row of", "한 줄로 늘어선"],
-        ["notice", "알아차리다"],
-        ["tell myself (told myself)", "속으로 생각하다, 스스로에게 말하다"],
-        ["stomach", "배, 속"],
-        ["twisted", "꼬인, 뒤틀린"],
-        ["knot", "매듭"],
-        ["frown (frowned)", "얼굴을 찌푸리다"],
-        ["stare (stared) at", "~을 빤히 쳐다보다"],
-        ["take a deep breath", "숨을 깊이 들이쉬다"],
-        ["break (broke)", "깨뜨리다, 부수다"],
-        ["moment", "순간, 잠깐"],
-        ["fill (filled) with", "~으로 가득 차다; ~을 채우다"],
-        ["tear", "눈물"],
-        ["quietly", "조용히"],
-        ["truth", "사실, 진실"],
-        ["glue (glued)", "풀로 붙이다"],
-        ["glitter", "반짝이 가루"],
-        ["screw (screwed) on", "돌려서 닫다"],
-        ["tight", "꽉, 단단히"],
-        ["both of us", "우리 둘 다"]
+        [
+          "snow globe",
+          "스노볼 (흔들면 눈이 날리는 유리 장식)"
+        ],
+        [
+          "tiny",
+          "아주 작은"
+        ],
+        [
+          "nobody else",
+          "다른 누구도 ~않다"
+        ],
+        [
+          "be allowed to",
+          "~해도 된다"
+        ],
+        [
+          "piano lesson",
+          "피아노 레슨"
+        ],
+        [
+          "pick up (picked up)",
+          "집어 들다"
+        ],
+        [
+          "swirl",
+          "빙글빙글 소용돌이치다"
+        ],
+        [
+          "shake (shook)",
+          "흔들다"
+        ],
+        [
+          "once / twice",
+          "한 번 / 두 번"
+        ],
+        [
+          "slip (slipped)",
+          "미끄러지다"
+        ],
+        [
+          "crack",
+          "쩍 (금 가는 소리); 금이 가다"
+        ],
+        [
+          "thin",
+          "가는, 얇은"
+        ],
+        [
+          "drip (dripped)",
+          "뚝뚝 떨어지다"
+        ],
+        [
+          "shelf",
+          "선반"
+        ],
+        [
+          "pound (pounded)",
+          "(심장이) 쿵쾅거리다"
+        ],
+        [
+          "wipe (wiped) up",
+          "닦아 내다"
+        ],
+        [
+          "hide (hid)",
+          "숨기다"
+        ],
+        [
+          "a row of",
+          "한 줄로 늘어선"
+        ],
+        [
+          "notice",
+          "알아차리다"
+        ],
+        [
+          "tell myself (told myself)",
+          "속으로 생각하다, 스스로에게 말하다"
+        ],
+        [
+          "stomach",
+          "배, 속"
+        ],
+        [
+          "twisted",
+          "꼬인, 뒤틀린"
+        ],
+        [
+          "knot",
+          "매듭"
+        ],
+        [
+          "frown (frowned)",
+          "얼굴을 찌푸리다"
+        ],
+        [
+          "stare (stared) at",
+          "~을 빤히 쳐다보다"
+        ],
+        [
+          "take a deep breath",
+          "숨을 깊이 들이쉬다"
+        ],
+        [
+          "break (broke)",
+          "깨뜨리다, 부수다"
+        ],
+        [
+          "moment",
+          "순간, 잠깐"
+        ],
+        [
+          "fill (filled) with",
+          "~으로 가득 차다; ~을 채우다"
+        ],
+        [
+          "tear",
+          "눈물"
+        ],
+        [
+          "quietly",
+          "조용히"
+        ],
+        [
+          "truth",
+          "사실, 진실"
+        ],
+        [
+          "glue (glued)",
+          "풀로 붙이다"
+        ],
+        [
+          "glitter",
+          "반짝이 가루"
+        ],
+        [
+          "screw (screwed) on",
+          "돌려서 닫다"
+        ],
+        [
+          "tight",
+          "꽉, 단단히"
+        ],
+        [
+          "both of us",
+          "우리 둘 다"
+        ]
       ],
       "sounds": [
         [
