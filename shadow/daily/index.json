@@ -1038,5 +1038,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 41,
+    "date": "2026-12-12",
+    "levels": {
+      "1": {
+        "title": "Tap the Lid!",
+        "topic": "a child wants jam but the lid of the jam jar is stuck; the child tugs and tugs, then Mom tugs and Dad tugs but it is still stuck; the child taps the lid tap, tap, tap, it pops off, and there is jam for Mom, Dad and the child (family, food, problem solving, humor)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "Line Leader at Last",
+        "topic": "a girl named Nora finally gets her turn as line leader; she leads the class down the hall to the gym but hurries faster and faster so the line stretches longer and longer, Ben calls from the back to wait, she stops, looks back and says oops, then walks slowly and waits at every corner, holds the gym door, everyone thanks her and the teacher Ms. Ortiz says great job (school, responsibility, taking turns, feelings)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Knock, Knock! Woodpeckers at Work",
+        "topic": "how woodpeckers live and work: the rat-a-tat-tat sound in the woods is a woodpecker pecking with its beak; woodpeckers peck holes in tree bark to find bugs hiding inside and pull them out with a long sticky tongue that wraps around the back of the skull; strong toes with sharp claws and stiff tail feathers prop them up on the trunk; a strong skull and neck are built for pecking; they drum fast to say this is my home; in spring they carve nest holes, and later owls, squirrels and other birds move into the old holes (animals, birds, science, forests)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "The Cracked Snow Globe",
+        "topic": "a boy picks up his big sister Grace's snow globe from Grandma, a tiny red house inside, while she is at her piano lesson; he shakes it, it slips and cracks and water drips onto the shelf; he wipes it up, hides it behind books and hopes she will blame the cat, but his stomach feels twisted all evening; at dinner Grace asks where it is, he takes a deep breath and tells the truth and says sorry; Grace is quiet and teary, then says she is sad but glad he told the truth; that weekend Dad helps them make a new snow globe from an old glass jar with a tiny toy house glued to the lid, water and glitter, and Grace says now it is from both of them (family, siblings, honesty, mistakes, feelings, winter)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
