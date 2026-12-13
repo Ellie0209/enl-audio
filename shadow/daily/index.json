@@ -1064,5 +1064,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 42,
+    "date": "2026-12-13",
+    "levels": {
+      "1": {
+        "title": "Hug, Hug, Hug!",
+        "topic": "a child hugs Mom, Dad and the pup Gus, asks silly questions about hugging a bug (no!) and a rug (yes!), and ends with the whole family in one big hug (family, love, feelings, humor)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "Too Much Tape!",
+        "topic": "a child wraps a present for little sister Lily and adds more and more tape until it looks like a shiny ball; Lily tugs and giggles but cannot open it, Mom hands her scissors, inside is a purple yo-yo, Lily hugs the child and says next time less tape, please (family, gifts, winter holidays, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Pajama Day Mix-Up",
+        "topic": "Eli races into class in rocket pajamas and slippers, but Pajama Day is next Friday; his cheeks turn red and he wants to hide, but his friend Ava says she loves his pajamas, nobody laughs, he zooms around the playground like a rocket, and on the real Pajama Day Ava wears rockets too and Eli has checked the calendar twice (school, friendship, embarrassment, feelings)",
+        "genre": "Realistic fiction"
+      },
+      "4": {
+        "title": "Tiny Bubbles, Big Bread: How Yeast Works",
+        "topic": "how yeast, a tiny living fungus, makes bread dough rise: it eats sugar, gives off carbon dioxide gas, the bubbles get trapped in stretchy dough, warm (not hot) temperature matters, the bubbles grow one last time in the oven, and the holes in a slice of bread were once bubbles (science, cooking, food, living things)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
