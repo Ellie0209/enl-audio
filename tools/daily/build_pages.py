@@ -40,7 +40,7 @@ TAIL = '<footer>' + html.escape(FOOT) + '</footer></div>{script}</body></html>\n
 TOGGLE_JS = """<script>
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
- document.querySelectorAll('[data-acc]').forEach(s=>s.hidden=s.dataset.acc!==b.dataset.acc);
+ document.querySelectorAll('section[data-acc]').forEach(s=>s.hidden=s.dataset.acc!==b.dataset.acc);
  document.querySelectorAll('audio').forEach(a=>a.pause());
  try{localStorage.setItem('acc',b.dataset.acc)}catch(e){}
 });
