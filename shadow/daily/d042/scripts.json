@@ -1,0 +1,665 @@
+{
+  "day": 42,
+  "date": "2026-12-13",
+  "scripts": {
+    "1": {
+      "title": "Hug, Hug, Hug!",
+      "title_kr": "꼭, 꼭, 안아요!",
+      "genre": "Pattern text",
+      "topic": "a child hugs Mom, Dad and the pup Gus, asks silly questions about hugging a bug (no!) and a rug (yes!), and ends with the whole family in one big hug (family, love, feelings, humor)",
+      "lines": [
+        "*Hug*, *hug*, *hug*! | I *hug* *Mom*. ↘",
+        "*Hug*, *hug*, *hug*! | I *hug* *Dad*. ↘",
+        "*Hug*, *hug*, *hug*! | I *hug* my *pup*, *Gus*. ↘",
+        "Can I *hug* a *bug*? ↗ | *No*, *no*! | A *bug* is *not* for *hugs*! ↘",
+        "Can I *hug* a *rug*? ↗ | *Yes*! | I *sit* and *hug* the *rug*. ↘",
+        "*Mom*, *Dad*, *Gus*, and I | *hug* in a *big*, *big* *hug*! ↘"
+      ],
+      "targets": [
+        "hug",
+        "Mom",
+        "Dad",
+        "pup",
+        "bug",
+        "not",
+        "rug",
+        "sit",
+        "big"
+      ],
+      "vocab": [
+        [
+          "hug (hugs)",
+          "껴안다, 포옹"
+        ],
+        [
+          "Mom",
+          "엄마"
+        ],
+        [
+          "Dad",
+          "아빠"
+        ],
+        [
+          "pup",
+          "강아지"
+        ],
+        [
+          "Gus",
+          "거스 (강아지 이름)"
+        ],
+        [
+          "Can I ~?",
+          "내가 ~해도 돼? / ~할 수 있어?"
+        ],
+        [
+          "bug",
+          "벌레"
+        ],
+        [
+          "No, no!",
+          "안 돼, 안 돼!"
+        ],
+        [
+          "not for hugs",
+          "안아 주는 게 아니야"
+        ],
+        [
+          "rug",
+          "깔개, 러그"
+        ],
+        [
+          "sit",
+          "앉다"
+        ],
+        [
+          "big",
+          "큰"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short u (/ʌ/)",
+          "hug, bug, rug, pup, Gus",
+          "입술을 둥글게 하지 말고 혀를 가운데에 두어 짧게 내요. hug·bug·rug는 끝소리만 같고 첫소리만 바뀌는 라임이에요. hugs의 -s는 /ɡ/ 뒤의 /z/예요. 끝에 모음을 붙이지 않아요. IPA: hug /hʌɡ/; hugs /hʌɡz/; bug /bʌɡ/; rug /rʌɡ/; pup /pʌp/; Gus /ɡʌs/."
+        ],
+        [
+          "Short i (/ɪ/)",
+          "big, sit",
+          "우리말 '이'보다 혀를 조금 낮추고 힘을 빼서 짧게 내요. big의 g는 /ɡ/로 닫고 끝에 '으'를 붙이지 않아요. IPA: big /bɪɡ/; sit /sɪt/."
+        ],
+        [
+          "Short o (US /ɑ/ · UK /ɒ/)",
+          "Mom, not",
+          "미국식은 낮고 대체로 평평한 입술의 /ɑ/, 영국 표준식은 살짝 둥근 /ɒ/예요. Mom은 원문 철자이며 영국에서는 보통 Mum을 써요. IPA: Mom US /mɑm/ · UK /mɒm/; not US /nɑt/ · UK /nɒt/."
+        ]
+      ],
+      "expression": "Say each “Hug, hug, hug!” with a warm, happy bounce and squeeze your arms on every hug, say “I hug Mom” and “I hug Dad” lovingly, sound playful on “my pup, Gus,” let “Can I hug a bug?” rise with silly curiosity and answer “No, no!” with a giggle, let “Can I hug a rug?” rise again and answer “Yes!” brightly, then end with a big, cozy voice on “a big, big hug!”",
+      "practice": [
+        "I hug Mom.",
+        "I hug my pup, Gus.",
+        "Can I hug a bug?",
+        "A bug is not for hugs!",
+        "I sit and hug the rug."
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "Too Much Tape!",
+      "title_kr": "테이프가 너무 많아!",
+      "genre": "Story",
+      "topic": "a child wraps a present for little sister Lily and adds more and more tape until it looks like a shiny ball; Lily tugs and giggles but cannot open it, Mom hands her scissors, inside is a purple yo-yo, Lily hugs the child and says next time less tape, please (family, gifts, winter holidays, humor)",
+      "lines": [
+        "On *Saturday*, | I *wrapped* a *present* | for my little *sister*, *Lily*. ↘",
+        "I *folded* the *paper* | and *pulled* off a *piece* of *tape*. ↘",
+        "*Rip*! | *Rip*! | *Rip*! | I *added* *more* and *more* *tape*. ↘",
+        "*Soon* the *present* *looked* | like a *shiny* *silver* *ball*! ↘",
+        "On *Sunday*, | Lily *tugged* and *pulled* at the *paper*. ↘",
+        "“I *can't* *open* it!” she *giggled*. | “Is it a *rock*?” ↗",
+        "*Mom* *handed* her the *scissors*. | *Snip*, *snip*, *snip*! ↘",
+        "*Inside* was a *purple* *yo-yo*. | Lily *smiled* and *hugged* me. ↘",
+        "“*Thank* you!” she *said*. | “*Next* *time*, | *less* *tape*, | *please*!” ↘"
+      ],
+      "targets": [
+        "wrapped",
+        "folded",
+        "pulled",
+        "added",
+        "looked",
+        "tugged",
+        "giggled",
+        "handed",
+        "hugged"
+      ],
+      "vocab": [
+        [
+          "wrap (wrapped)",
+          "포장하다, 싸다"
+        ],
+        [
+          "present",
+          "선물"
+        ],
+        [
+          "little sister",
+          "여동생"
+        ],
+        [
+          "fold (folded)",
+          "접다"
+        ],
+        [
+          "pull (pulled) off",
+          "잡아당겨 떼어 내다"
+        ],
+        [
+          "a piece of tape",
+          "테이프 한 조각"
+        ],
+        [
+          "Rip!",
+          "찌익! (테이프 뜯는 소리)"
+        ],
+        [
+          "add (added)",
+          "더하다, 보태다"
+        ],
+        [
+          "more and more",
+          "점점 더 많이"
+        ],
+        [
+          "soon",
+          "곧"
+        ],
+        [
+          "look (looked) like",
+          "~처럼 보이다"
+        ],
+        [
+          "shiny",
+          "반짝이는"
+        ],
+        [
+          "silver",
+          "은색의"
+        ],
+        [
+          "tug (tugged)",
+          "힘껏 잡아당기다"
+        ],
+        [
+          "can't open",
+          "열 수 없다"
+        ],
+        [
+          "giggle (giggled)",
+          "킥킥 웃다"
+        ],
+        [
+          "rock",
+          "돌멩이"
+        ],
+        [
+          "hand (handed)",
+          "건네주다"
+        ],
+        [
+          "scissors",
+          "가위"
+        ],
+        [
+          "Snip!",
+          "싹둑! (가위질 소리)"
+        ],
+        [
+          "inside",
+          "안에"
+        ],
+        [
+          "purple",
+          "보라색의"
+        ],
+        [
+          "yo-yo",
+          "요요"
+        ],
+        [
+          "hug (hugged)",
+          "껴안다"
+        ],
+        [
+          "less",
+          "더 적게"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways (/t/, /d/, /ɪd/)",
+          "wrapped, looked / pulled, tugged, giggled, hugged, smiled / folded, added, handed",
+          "기본형 끝 /t, d/ 뒤는 /ɪd/로 한 음절 추가, 그 외 무성음 뒤는 /t/, 유성음(모음 포함) 뒤는 /d/예요. wrapped·looked는 /p/·/k/ 뒤의 /t/, giggled는 /l/ 뒤의 /d/예요. IPA: wrapped /ræpt/; looked /lʊkt/; pulled /pʊld/; tugged /tʌɡd/; giggled /ˈɡɪɡəld/; hugged /hʌɡd/; smiled /smaɪld/; folded US /ˈfoʊldɪd/ · UK /ˈfəʊldɪd/; added /ˈædɪd/; handed /ˈhændɪd/."
+        ],
+        [
+          "Short i (/ɪ/)",
+          "Rip, Snip, Lily, giggled, scissors",
+          "힘을 빼고 짧게 내요. rip·snip 끝의 /p/는 입술을 닫기만 하고 '프'처럼 모음을 붙이지 않아요. snip의 /sn/ 사이에도 모음을 넣지 않아요. IPA: rip /rɪp/; snip /snɪp/; Lily /ˈlɪli/; giggled /ˈɡɪɡəld/; scissors US /ˈsɪzɚz/ · UK /ˈsɪzəz/."
+        ],
+        [
+          "Silent letters (wr · sc)",
+          "wrapped, scissors",
+          "wr의 w는 소리 나지 않아 /r/로 시작해요. scissors의 sc는 /s/ 한 소리, 가운데 ss는 /z/로 울려요. IPA: wrapped /ræpt/; scissors US /ˈsɪzɚz/ · UK /ˈsɪzəz/."
+        ]
+      ],
+      "expression": "Read the first two lines in a proud, careful voice, make “Rip! Rip! Rip!” quick and crisp and speed up a little on “more and more tape,” sound amazed on “like a shiny silver ball!”, read Lily's tugging with effort, let “I can't open it!” come out with a giggle and let “Is it a rock?” rise in a teasing voice, make “Snip, snip, snip!” short and neat, sound happy on the purple yo-yo, and end with Lily's playful “Next time, less tape, please!”",
+      "practice": [
+        "I wrapped a present for my little sister.",
+        "I added more and more tape.",
+        "Lily tugged and pulled at the paper.",
+        "Mom handed her the scissors.",
+        "Next time, less tape, please!"
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "Pajama Day Mix-Up",
+      "title_kr": "잠옷 데이 대소동",
+      "genre": "Realistic fiction",
+      "topic": "Eli races into class in rocket pajamas and slippers, but Pajama Day is next Friday; his cheeks turn red and he wants to hide, but his friend Ava says she loves his pajamas, nobody laughs, he zooms around the playground like a rocket, and on the real Pajama Day Ava wears rockets too and Eli has checked the calendar twice (school, friendship, embarrassment, feelings)",
+      "lines": [
+        "*Eli* *raced* into *class* | in his *blue* *rocket* *pajamas* | and *fuzzy* *slippers*. ↘",
+        "Then he *stopped*. | *Everyone* *else* was *wearing* *jeans* and *sweaters*. ↘",
+        "“Isn't *today* *Pajama* *Day*?” ↗ | he *whispered*. ↘",
+        "His *friend* *Ava* *pointed* to the *class* *calendar*. | “*Pajama* *Day* is *next* *Friday*!” ↘",
+        "Eli's *cheeks* *turned* *red*. | He *wanted* to *hide* *under* his *desk*. ↘",
+        "But Ava just *grinned*. | “I *love* your *rocket* *pajamas*!” ↘",
+        "At *recess*, | *other* *kids* *asked* about the *rockets*, | and *nobody* *laughed* at him. ↘",
+        "Eli *started* to *feel* *better*. | He *zoomed* *around* the *playground* | like a *real* *rocket*! ↘",
+        "*Next* *Friday*, | the *whole* *class* *came* in *pajamas*. | Ava *wore* *rockets* *too*! ↘",
+        "And *this* *time*, | Eli had *checked* the *calendar* *twice*. ↘"
+      ],
+      "targets": [
+        "pajamas",
+        "slippers",
+        "whispered",
+        "calendar",
+        "cheeks",
+        "hide",
+        "grinned",
+        "recess",
+        "twice"
+      ],
+      "vocab": [
+        [
+          "race (raced)",
+          "급히 달려가다"
+        ],
+        [
+          "pajamas",
+          "잠옷"
+        ],
+        [
+          "fuzzy",
+          "보송보송한, 털이 복슬복슬한"
+        ],
+        [
+          "slippers",
+          "실내화, 슬리퍼"
+        ],
+        [
+          "stop (stopped)",
+          "멈추다"
+        ],
+        [
+          "jeans",
+          "청바지"
+        ],
+        [
+          "sweater (sweaters)",
+          "스웨터"
+        ],
+        [
+          "Isn't today ~?",
+          "오늘이 ~ 아니야?"
+        ],
+        [
+          "Pajama Day",
+          "잠옷 입고 등교하는 날"
+        ],
+        [
+          "whisper (whispered)",
+          "속삭이다"
+        ],
+        [
+          "point (pointed) to",
+          "~을 가리키다"
+        ],
+        [
+          "calendar",
+          "달력"
+        ],
+        [
+          "next Friday",
+          "다음 주 금요일"
+        ],
+        [
+          "cheek (cheeks)",
+          "볼, 뺨"
+        ],
+        [
+          "turn (turned) red",
+          "빨개지다"
+        ],
+        [
+          "hide",
+          "숨다"
+        ],
+        [
+          "grin (grinned)",
+          "활짝 웃다"
+        ],
+        [
+          "recess",
+          "쉬는 시간"
+        ],
+        [
+          "ask (asked) about",
+          "~에 대해 묻다"
+        ],
+        [
+          "nobody",
+          "아무도 ~않다"
+        ],
+        [
+          "laugh (laughed) at",
+          "~을 비웃다"
+        ],
+        [
+          "start (started) to",
+          "~하기 시작하다"
+        ],
+        [
+          "feel better",
+          "기분이 나아지다"
+        ],
+        [
+          "zoom (zoomed)",
+          "쌩 하고 달리다"
+        ],
+        [
+          "playground",
+          "운동장, 놀이터"
+        ],
+        [
+          "wear (wore)",
+          "입다"
+        ],
+        [
+          "check (checked)",
+          "확인하다"
+        ],
+        [
+          "twice",
+          "두 번"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways (/t/, /d/, /ɪd/)",
+          "raced, stopped, laughed / turned, grinned, zoomed / pointed, wanted, started",
+          "기본형 끝 /t, d/ 뒤는 /ɪd/로 한 음절 추가, 그 외 무성음 뒤는 /t/, 유성음 뒤는 /d/예요. laughed는 철자 gh가 /f/ 소리라서 /t/예요. IPA: raced /reɪst/; laughed US /læft/ · UK /lɑːft/; turned US /tɝnd/ · UK /tɜːnd/; zoomed /zuːmd/; pointed /ˈpɔɪntɪd/; started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/."
+        ],
+        [
+          "Long e (ee · ea)",
+          "cheeks, jeans, feel",
+          "입꼬리를 옆으로 당기고 길게 내요. 짧은 /ɪ/와 구별해요 (feel ↔ fill). jeans의 -s는 /n/ 뒤의 /z/예요. IPA: cheeks /tʃiːks/; jeans /dʒiːnz/; feel /fiːl/."
+        ],
+        [
+          "Schwa (/ə/) in longer words",
+          "pajamas, calendar, around",
+          "강세 없는 음절의 모음은 약하고 짧은 /ə/로 줄어요. 강세 음절을 크게, 나머지는 가볍게 읽어야 자연스러워요: pa-JA-mas, CAL-en-dar, a-ROUND. IPA: pajamas US /pəˈdʒɑməz/ · UK /pəˈdʒɑːməz/; calendar US /ˈkæləndɚ/ · UK /ˈkæləndə/; around /əˈraʊnd/."
+        ]
+      ],
+      "expression": "Start fast and excited on “Eli raced into class,” then slow down and drop your voice on “Then he stopped,” let “Isn't today Pajama Day?” rise in a worried whisper, read Ava's “Pajama Day is next Friday!” clearly like a surprise, sound embarrassed and small on “He wanted to hide under his desk,” brighten up with Ava's warm “I love your rocket pajamas!”, build energy as Eli feels better and zooms like a rocket, sound happy on “Ava wore rockets too!”, and end with a proud, funny smile on “checked the calendar twice.”",
+      "practice": [
+        "Eli raced into class in his rocket pajamas.",
+        "Isn't today Pajama Day?",
+        "Eli's cheeks turned red.",
+        "Nobody laughed at him.",
+        "Eli had checked the calendar twice."
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Tiny Bubbles, Big Bread: How Yeast Works",
+      "title_kr": "작은 거품, 커다란 빵: 효모는 어떻게 일할까?",
+      "genre": "Nonfiction",
+      "topic": "how yeast, a tiny living fungus, makes bread dough rise: it eats sugar, gives off carbon dioxide gas, the bubbles get trapped in stretchy dough, warm (not hot) temperature matters, the bubbles grow one last time in the oven, and the holes in a slice of bread were once bubbles (science, cooking, food, living things)",
+      "lines": [
+        "Have you ever *watched* *bread* *dough* | *grow* *bigger* all by *itself*? ↗",
+        "The *secret* is a *tiny* *living* *thing* | called *yeast*. ↘",
+        "Yeast is a *kind* of *fungus*, | like a *mushroom*, | but each one is *far* too *small* to *see*. ↘",
+        "A *single* *spoonful* of *dry* *yeast* | holds *billions* of these *tiny* *cells*. ↘",
+        "When *bakers* *mix* yeast with *warm* *water*, | *flour*, | and a *little* *sugar*, | the yeast *wakes* *up* and gets *hungry*. ↘",
+        "It *eats* the *sugar* | and gives off a *gas* called *carbon* *dioxide*. ↘",
+        "The *gas* makes *thousands* of *tiny* *bubbles* | that get *trapped* *inside* the *stretchy* *dough*. ↘",
+        "As the *bubbles* *fill* with *gas*, | the *dough* *puffs* *up* like a *balloon*. ↘",
+        "Bakers call this “*rising*,” | and it can *take* an *hour* or *more*. ↘",
+        "Yeast *works* *best* when it is *warm*, | not *hot*. ↘ | *Very* *hot* *water* can *kill* it, | and *cold* *dough* *rises* *slowly*. ↘",
+        "In the *oven*, | the *heat* makes the *bubbles* *grow* | one *last* *time*. ↘",
+        "Then the yeast *stops* *working*, | and the *dough* *bakes* into *soft*, *golden* *bread*. ↘",
+        "*Next* *time* you *eat* a *slice* of *bread*, | *look* *closely* at the *little* *holes*. ↘",
+        "Each *hole* was *once* a *bubble* of *gas* | from *busy*, *tiny* *yeast*! ↘"
+      ],
+      "targets": [
+        "dough",
+        "yeast",
+        "fungus",
+        "cells",
+        "gas",
+        "trapped",
+        "stretchy",
+        "rising",
+        "slice"
+      ],
+      "vocab": [
+        [
+          "watch (watched)",
+          "지켜보다"
+        ],
+        [
+          "bread dough",
+          "빵 반죽"
+        ],
+        [
+          "grow bigger",
+          "더 커지다"
+        ],
+        [
+          "all by itself",
+          "저절로, 혼자서"
+        ],
+        [
+          "secret",
+          "비밀"
+        ],
+        [
+          "living thing",
+          "생물, 살아 있는 것"
+        ],
+        [
+          "yeast",
+          "효모, 이스트"
+        ],
+        [
+          "a kind of",
+          "일종의"
+        ],
+        [
+          "fungus",
+          "균류 (곰팡이·버섯 등)"
+        ],
+        [
+          "mushroom",
+          "버섯"
+        ],
+        [
+          "far too small to see",
+          "너무 작아서 볼 수 없는"
+        ],
+        [
+          "single",
+          "하나의"
+        ],
+        [
+          "spoonful",
+          "한 숟가락 (분량)"
+        ],
+        [
+          "dry yeast",
+          "건조 효모"
+        ],
+        [
+          "billions",
+          "수십억"
+        ],
+        [
+          "cell (cells)",
+          "세포"
+        ],
+        [
+          "baker (bakers)",
+          "제빵사"
+        ],
+        [
+          "flour",
+          "밀가루"
+        ],
+        [
+          "wake up",
+          "깨어나다"
+        ],
+        [
+          "hungry",
+          "배고픈"
+        ],
+        [
+          "give off",
+          "(기체 등을) 내뿜다"
+        ],
+        [
+          "gas",
+          "기체, 가스"
+        ],
+        [
+          "carbon dioxide",
+          "이산화탄소"
+        ],
+        [
+          "thousands of",
+          "수천 개의"
+        ],
+        [
+          "bubble (bubbles)",
+          "거품, 기포"
+        ],
+        [
+          "trap (trapped)",
+          "가두다, 갇히다"
+        ],
+        [
+          "stretchy",
+          "잘 늘어나는"
+        ],
+        [
+          "fill with",
+          "~으로 가득 차다"
+        ],
+        [
+          "puff up",
+          "부풀어 오르다"
+        ],
+        [
+          "balloon",
+          "풍선"
+        ],
+        [
+          "rise (rising)",
+          "(반죽이) 부풀다"
+        ],
+        [
+          "work best",
+          "가장 잘 작용하다"
+        ],
+        [
+          "kill",
+          "죽이다"
+        ],
+        [
+          "slowly",
+          "천천히"
+        ],
+        [
+          "oven",
+          "오븐"
+        ],
+        [
+          "heat",
+          "열"
+        ],
+        [
+          "one last time",
+          "마지막으로 한 번 더"
+        ],
+        [
+          "bake (bakes) into",
+          "구워져 ~이 되다"
+        ],
+        [
+          "golden",
+          "황금빛의"
+        ],
+        [
+          "slice",
+          "(얇게 썬) 한 조각"
+        ],
+        [
+          "closely",
+          "자세히"
+        ],
+        [
+          "once",
+          "한때, 예전에"
+        ],
+        [
+          "busy",
+          "바쁜, 부지런한"
+        ]
+      ],
+      "sounds": [
+        [
+          "Long e (ea · ee)",
+          "yeast, eats, heat, see",
+          "입꼬리를 옆으로 당기고 길게 내요. yeast는 /j/로 시작하므로 east와 다르게 혀를 먼저 입천장 가까이 올렸다가 /iː/로 미끄러져요. eats의 -ts는 한 덩어리로 짧게 끝내요. IPA: yeast /jiːst/; eats /iːts/; heat /hiːt/; see /siː/."
+        ],
+        [
+          "Soft c (/s/ before e, i)",
+          "cells, slice, once",
+          "c 뒤에 e·i·y가 오면 /s/ 소리가 나요. cells는 '셀즈'처럼 끝 -s가 /z/, slice와 once의 끝 ce는 /s/이고 e는 소리 나지 않아요. IPA: cells /selz/; slice /slaɪs/; once /wʌns/."
+        ],
+        [
+          "R-blends (br · tr · gr · dr)",
+          "bread, trapped, grow, dry",
+          "두 자음 사이에 '으'를 넣지 말고 한 번에 이어요. /r/은 혀끝이 입천장에 닿지 않게 해요. tr·dr은 실제 발화에서 'ㅊ·ㅈ'에 가깝게 들릴 수 있어요. IPA: bread /bred/; trapped /træpt/; grow US /ɡroʊ/ · UK /ɡrəʊ/; dry /draɪ/."
+        ]
+      ],
+      "expression": "Open with a curious, inviting question on “Have you ever watched bread dough grow bigger all by itself?” and let it rise at the end, reveal “yeast” like a secret, explain fungus, cells and carbon dioxide in a clear science-show voice, make “puffs up like a balloon” sound bigger and rounder, stress the contrast on “warm, not hot,” slow your voice down on “cold dough rises slowly,” sound satisfied on “soft, golden bread,” and end with a friendly, amazed tone on “from busy, tiny yeast!”",
+      "practice": [
+        "The secret is a tiny living thing called yeast.",
+        "It eats the sugar and gives off a gas.",
+        "The dough puffs up like a balloon.",
+        "Yeast works best when it is warm, not hot.",
+        "Each hole was once a bubble of gas."
+      ],
+      "events": []
+    }
+  }
+}
