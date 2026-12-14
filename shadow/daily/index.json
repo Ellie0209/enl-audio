@@ -1090,5 +1090,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 43,
+    "date": "2026-12-14",
+    "levels": {
+      "1": {
+        "title": "Lots of Dots!",
+        "topic": "Bob makes red dots with a red pen on a pot, a box and his cap, Mom says stop before he dots the dog, and the dog Pip ends up with one red dot on his nose anyway (art, play, family, humor)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "Mr. Leafy Is Thirsty",
+        "topic": "on Monday Nina finds the class plant Mr. Leafy drooping because nobody watered him on Friday; she waters him slowly, his leaves lift up by afternoon, and she becomes the class plant helper for every Friday (school, plants, responsibility, science)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "The Frog That Freezes",
+        "topic": "how the wood frog survives winter by freezing: it crawls under wet leaves on the forest floor, much of the water in its body turns to ice, its heart and breathing stop, sugar its body makes as it starts to freeze keeps its cells from freezing solid, and in spring it thaws, its heart beats again and it hops off to sing in a pond (animals, science, winter, nature)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "The Rematch",
+        "topic": "Minjun, who hardly ever loses at his after-school chess club, is checkmated by Rosie, a quiet first grader, and walks away without a word; Dad tells him every loss can teach something, and the next week Minjun apologizes, asks Rosie to show him her knight move, loses two of three games and shakes hands after every one (school, games, feelings, sportsmanship, friendship)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
