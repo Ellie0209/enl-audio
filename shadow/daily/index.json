@@ -1116,5 +1116,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 44,
+    "date": "2026-12-15",
+    "levels": {
+      "1": {
+        "title": "Hush, Hush!",
+        "topic": "a big sister shushes the yipping pup, Dad banging a pan and humming Mom so baby Tim can nap, then sneezes herself and wakes Tim up, and he just grins at her (family, siblings, sounds, humor)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "The Sock Puppet Show",
+        "topic": "on Saturday Ava and her brother Leo turn two old socks into puppets with button eyes and a felt tongue, hang a blanket over two chairs for a stage and put on a show for Grandma; a button eye drops off in the middle, and Grandma laughs that the puppet is winking and asks for an encore (family, siblings, crafts, creativity, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Your Amazing Bones",
+        "topic": "how bones work: they hold the body up like the frame of a house, adults have 206 bones and babies start with more that join together as they grow, more than half are in the hands and feet, the longest is in the thigh and the smallest, deep in the ear, is smaller than a grain of rice, bones are alive and can heal, and food like milk, cheese and leafy greens plus running and jumping keep them strong (human body, science, health)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Reading with Fingertips: Louis Braille's Big Idea",
+        "topic": "the life of Louis Braille: born in France more than 200 years ago, blinded after an accident with a sharp tool in his father's workshop at age three, he went to a school for blind children in Paris at ten, found its raised-letter books heavy and slow, simplified an army captain's raised-dot code for reading in the dark, finished his six-dot system by age fifteen, and although his own school did not officially adopt it until after he died, braille is now used around the world (biography, history, inventions, disability, perseverance)",
+        "genre": "Biography"
+      }
+    }
   }
 ]
