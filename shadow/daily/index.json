@@ -1142,5 +1142,31 @@
         "genre": "Biography"
       }
     }
+  },
+  {
+    "day": 45,
+    "date": "2026-12-16",
+    "levels": {
+      "1": {
+        "title": "Pick It Up!",
+        "topic": "at the end of the school day a class cleans up together: pens go in the cup, blocks in the bin, nap mats are patted flat, bags go on the pegs and hats on the rack, and the children cheer that there is no mess (school, classroom routines, teamwork)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "Grumpy Monday",
+        "topic": "Jae wakes up late on Monday, spills milk on his shirt, finds a hole in his sock, misses the bus and drops his pencil box at school; he grumbles that it is the worst day, but his friend Mila helps him pick up the pencils and points out that the milk spot looks like a bunny, and he laughs (school, friendship, feelings, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Our Class Time Capsule",
+        "topic": "on the last day before winter break Ms. Bell's class makes a time capsule to open in June: each child writes a letter to their future self (the narrator lists pizza, soccer and a cat named Noodle and asks 'Can you swim yet?'), Ms. Bell measures how tall everyone is with string, the class adds a photo and a list of favorite songs, laughs when Jake wants to add a banana, tapes and signs the box and puts it on the highest shelf (school, growing up, seasons, time)",
+        "genre": "Realistic fiction"
+      },
+      "4": {
+        "title": "Tilted Earth: Why We Have Winter",
+        "topic": "why we have seasons: winter is not caused by Earth being farther from the Sun (it is actually closest in early January); Earth is tilted and the tilt points the same way all year as it travels around the Sun, so the northern half leans toward the Sun in summer and away in winter; in winter the Sun stays low and its slanted rays spread the same heat over a bigger area (shown with a flashlight), days are shorter, the winter solstice around December 21 is the shortest day, and at the same time it is summer in Australia (science, space, seasons, weather)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
