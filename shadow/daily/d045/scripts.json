@@ -1,0 +1,658 @@
+{
+  "day": 45,
+  "date": "2026-12-16",
+  "scripts": {
+    "1": {
+      "title": "Pick It Up!",
+      "title_kr": "정리해요, 치워요!",
+      "genre": "Pattern text",
+      "topic": "at the end of the school day a class cleans up together: pens go in the cup, blocks in the bin, nap mats are patted flat, bags go on the pegs and hats on the rack, and the children cheer that there is no mess (school, classroom routines, teamwork)",
+      "lines": [
+        "*Pick* it *up*! | *Pick* it *up*! | *Time* to *clean* *up*! ↘",
+        "*Pens* in the *cup*. | *Pop*, *pop*, *pop*! ↘",
+        "*Blocks* in the *bin*. | *Clink*, *clunk*, *clink*! ↘",
+        "*Mats* go *flat*. | *Pat*, *pat*, *pat*! ↘",
+        "*Bags* on the *pegs*. | *Hats* on the *rack*. ↘",
+        "*Look* at *us*! | *Not* a *mess*! | *Yes*, *yes*, *yes*! ↘"
+      ],
+      "targets": [
+        "pick",
+        "pens",
+        "cup",
+        "blocks",
+        "bin",
+        "flat",
+        "pegs",
+        "rack",
+        "mess"
+      ],
+      "vocab": [
+        [
+          "Pick it up!",
+          "주워! 치워!"
+        ],
+        [
+          "Time to ~",
+          "~할 시간이야"
+        ],
+        [
+          "clean up",
+          "청소하다, 정리하다"
+        ],
+        [
+          "pen (pens)",
+          "펜"
+        ],
+        [
+          "cup",
+          "컵"
+        ],
+        [
+          "pop",
+          "퐁 (가볍게 들어가는 소리)"
+        ],
+        [
+          "block (blocks)",
+          "블록, 쌓기 나무"
+        ],
+        [
+          "bin",
+          "통, 보관함"
+        ],
+        [
+          "clink, clunk",
+          "쨍, 덜컹 (부딪히는 소리)"
+        ],
+        [
+          "mat (mats)",
+          "매트, 깔개"
+        ],
+        [
+          "go flat",
+          "납작하게 펴지다"
+        ],
+        [
+          "pat",
+          "톡톡 두드리다"
+        ],
+        [
+          "bag (bags)",
+          "가방"
+        ],
+        [
+          "peg (pegs)",
+          "(벽에 단) 옷걸이 고리"
+        ],
+        [
+          "hat (hats)",
+          "모자"
+        ],
+        [
+          "rack",
+          "걸이, 선반"
+        ],
+        [
+          "Look at us!",
+          "우리 좀 봐!"
+        ],
+        [
+          "mess",
+          "어질러진 것, 엉망"
+        ],
+        [
+          "Yes!",
+          "좋아! 그래!"
+        ]
+      ],
+      "sounds": [
+        [
+          "Short e (/e/)",
+          "pens, pegs, mess, yes",
+          "입을 옆으로 조금 벌리고 짧게 '에'라고 해요. 길게 끌지 않아요. 미국식과 영국식 모두 /e/예요. IPA: pens /penz/; pegs /peɡz/; mess /mes/; yes /jes/."
+        ],
+        [
+          "Short u (/ʌ/)",
+          "up, cup, us, clunk",
+          "입을 살짝만 벌리고 짧고 편하게 '어'에 가깝게 내요. 미국식과 영국식 모두 /ʌ/로 같아요. IPA: up /ʌp/; cup /kʌp/; us /ʌs/; clunk /klʌŋk/."
+        ],
+        [
+          "Consonant blends (bl · cl · fl)",
+          "blocks, clink, clunk, flat",
+          "두 자음 사이에 모음 '으'를 넣지 않고 한 번에 이어요. /l/은 혀끝을 윗잇몸에 대요. '블록'처럼 세 음절로 늘이지 않아요. IPA: blocks US /blɑks/ · UK /blɒks/; clink /klɪŋk/; clunk /klʌŋk/; flat /flæt/."
+        ]
+      ],
+      "expression": "Chant “Pick it up! Pick it up!” like a cheerful clean-up song with a clap on each stressed word, say “Time to clean up!” like a teacher calling the class, make “Pop, pop, pop!” short and bouncy, “Clink, clunk, clink!” a little noisy, and “Pat, pat, pat!” soft and gentle, read the bags and hats line in a busy, tidy voice, and finish proudly and loudly on “Look at us! Not a mess! Yes, yes, yes!”",
+      "practice": [
+        "Time to clean up!",
+        "Pens in the cup.",
+        "Blocks in the bin.",
+        "Bags on the pegs.",
+        "Look at us! Not a mess!"
+      ],
+      "events": []
+    },
+    "2": {
+      "title": "Grumpy Monday",
+      "title_kr": "투덜투덜 월요일",
+      "genre": "Story",
+      "topic": "Jae wakes up late on Monday, spills milk on his shirt, finds a hole in his sock, misses the bus and drops his pencil box at school; he grumbles that it is the worst day, but his friend Mila helps him pick up the pencils and points out that the milk spot looks like a bunny, and he laughs (school, friendship, feelings, humor)",
+      "lines": [
+        "*Jae* *woke* up *late* on *Monday*. ↘ | He *frowned* at the *clock*. ↘",
+        "He *spilled* *milk* on his *shirt*. | His *sock* had a *hole*. ↘",
+        "He *missed* the *bus*, | so *Mom* *walked* him to *school*. ↘",
+        "At *school*, | he *dropped* his *pencil* *box*. | *Crash*! ↘",
+        "“*This* is the *worst* *day* *ever*!” | Jae *grumbled*. ↘",
+        "His *friend* *Mila* *helped* him | *pick* up the *pencils*. ↘",
+        "Then she *pointed* at his *shirt*. | “*Look*! | Your *milk* *spot* looks like a *bunny*!” ↘",
+        "Jae *looked* and *laughed*. ↘ | “*Maybe* it's *not* the *worst* day *after* *all*!” ↘"
+      ],
+      "targets": [
+        "frowned",
+        "spilled",
+        "missed",
+        "walked",
+        "dropped",
+        "grumbled",
+        "helped",
+        "pointed",
+        "laughed"
+      ],
+      "vocab": [
+        [
+          "wake (woke) up",
+          "잠에서 깨다"
+        ],
+        [
+          "late",
+          "늦게"
+        ],
+        [
+          "Monday",
+          "월요일"
+        ],
+        [
+          "frown (frowned)",
+          "얼굴을 찌푸리다"
+        ],
+        [
+          "clock",
+          "시계"
+        ],
+        [
+          "spill (spilled)",
+          "엎지르다, 쏟다"
+        ],
+        [
+          "shirt",
+          "셔츠"
+        ],
+        [
+          "sock",
+          "양말"
+        ],
+        [
+          "hole",
+          "구멍"
+        ],
+        [
+          "miss (missed) the bus",
+          "버스를 놓치다"
+        ],
+        [
+          "walk (walked) ~ to school",
+          "~를 학교까지 걸어서 데려다주다"
+        ],
+        [
+          "drop (dropped)",
+          "떨어뜨리다"
+        ],
+        [
+          "pencil box",
+          "필통"
+        ],
+        [
+          "Crash!",
+          "와장창! (부딪히는 소리)"
+        ],
+        [
+          "the worst day ever",
+          "최악의 날"
+        ],
+        [
+          "grumble (grumbled)",
+          "투덜거리다"
+        ],
+        [
+          "help (helped)",
+          "돕다"
+        ],
+        [
+          "pick up",
+          "줍다"
+        ],
+        [
+          "point (pointed) at",
+          "~을 가리키다"
+        ],
+        [
+          "spot",
+          "얼룩, 자국"
+        ],
+        [
+          "look like",
+          "~처럼 보이다"
+        ],
+        [
+          "bunny",
+          "토끼"
+        ],
+        [
+          "laugh (laughed)",
+          "웃다"
+        ],
+        [
+          "after all",
+          "결국, 알고 보니"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways (/t/, /d/, /ɪd/)",
+          "missed, walked, dropped, helped, looked, laughed / frowned, spilled, grumbled / pointed",
+          "기본형 끝이 /t, d/이면 /ɪd/로 한 음절이 늘어요 (pointed). 그 밖의 무성음 뒤는 /t/, 유성음 뒤는 /d/예요. walked의 l은 소리 나지 않고, laughed의 gh는 /f/ 소리예요. IPA: missed /mɪst/; walked US /wɔkt/ (또는 /wɑkt/) · UK /wɔːkt/; dropped US /drɑpt/ · UK /drɒpt/; helped /helpt/; looked /lʊkt/; laughed US /læft/ · UK /lɑːft/; frowned /fraʊnd/; spilled /spɪld/; grumbled /ˈɡrʌmbəld/; pointed /ˈpɔɪntɪd/."
+        ],
+        [
+          "Short i (/ɪ/)",
+          "milk, spilled, missed, his, pick",
+          "입을 살짝 벌리고 짧고 힘을 뺀 '이'예요. 길게 '이-'로 끌면 다른 단어처럼 들려요. milk의 /l/은 혀끝을 윗잇몸에 붙여 어둡게 내요. IPA: milk /mɪlk/; spilled /spɪld/; missed /mɪst/; his /hɪz/; pick /pɪk/."
+        ],
+        [
+          "Consonant blends (fr · sp · gr · cr)",
+          "frowned, spilled, spot, grumbled, crash",
+          "두 자음 사이에 모음 '으'를 넣지 않고 한 번에 이어요. fr은 윗니를 아랫입술에 댄 /f/에서 바로 /r/로 넘어가요. IPA: frowned /fraʊnd/; spilled /spɪld/; spot US /spɑt/ · UK /spɒt/; grumbled /ˈɡrʌmbəld/; crash /kræʃ/."
+        ]
+      ],
+      "expression": "Read the first lines in a tired, grumpy voice and frown on “He frowned at the clock,” sound more and more fed up as each bad thing happens, make “Crash!” loud and sudden, whine and stretch out “This is the worst day ever!”, soften into a kind, helpful voice for Mila, say “Look! Your milk spot looks like a bunny!” brightly with a giggle, and end with a happy, surprised “Maybe it's not the worst day after all!”",
+      "practice": [
+        "Jae woke up late.",
+        "He spilled milk on his shirt.",
+        "He missed the bus.",
+        "Mila helped him pick up the pencils.",
+        "Jae looked and laughed."
+      ],
+      "events": []
+    },
+    "3": {
+      "title": "Our Class Time Capsule",
+      "title_kr": "우리 반 타임캡슐",
+      "genre": "Realistic fiction",
+      "topic": "on the last day before winter break Ms. Bell's class makes a time capsule to open in June: each child writes a letter to their future self (the narrator lists pizza, soccer and a cat named Noodle and asks 'Can you swim yet?'), Ms. Bell measures how tall everyone is with string, the class adds a photo and a list of favorite songs, laughs when Jake wants to add a banana, tapes and signs the box and puts it on the highest shelf (school, growing up, seasons, time)",
+      "lines": [
+        "On the *last* *day* before *winter* *break*, | Ms. *Bell* *carried* in a *big* *metal* *box*. ↘",
+        "“*This* is our *time* *capsule*,” | she *said*. ↘ | “We will *open* it in *June*.” ↘",
+        "*Everyone* *wrote* a *letter* | to their *future* *self*. ↘",
+        "I *wrote* about my *favorite* *things*: | *pizza*, *soccer*, | and my *cat*, *Noodle*. ↘",
+        "Then I *asked* my *future* self a *question*: | “*Can* you *swim* *yet*?” ↗",
+        "Ms. *Bell* *measured* how *tall* we *were* | with *pieces* of *string*. ↘",
+        "We *also* *added* a *class* *photo* | and a *list* of our *favorite* *songs*. ↘",
+        "*Jake* *wanted* to put in a *banana*. ↘ | “*No* *way*!” we *laughed*. | “It will *rot*!” ↘",
+        "Ms. *Bell* *closed* the *lid* | and *taped* it *shut*. ↘ | We *signed* our *names* on the *top*. ↘",
+        "*Now* the box *waits* on the *highest* *shelf*. ↘ | I *wonder* how *much* I will *grow* by *June*. ↘",
+        "*Maybe* my *answer* will be, | “*Yes*, I *can*!” ↘"
+      ],
+      "targets": [
+        "capsule",
+        "letter",
+        "future",
+        "favorite",
+        "measured",
+        "string",
+        "photo",
+        "closed",
+        "shelf"
+      ],
+      "vocab": [
+        [
+          "winter break",
+          "겨울 방학"
+        ],
+        [
+          "carry (carried) in",
+          "들고 들어오다"
+        ],
+        [
+          "metal box",
+          "금속 상자"
+        ],
+        [
+          "time capsule",
+          "타임캡슐"
+        ],
+        [
+          "open",
+          "열다"
+        ],
+        [
+          "June",
+          "6월"
+        ],
+        [
+          "write (wrote)",
+          "쓰다"
+        ],
+        [
+          "letter",
+          "편지"
+        ],
+        [
+          "future self",
+          "미래의 나"
+        ],
+        [
+          "favorite",
+          "가장 좋아하는"
+        ],
+        [
+          "soccer",
+          "축구"
+        ],
+        [
+          "question",
+          "질문"
+        ],
+        [
+          "Can you swim yet?",
+          "이제 수영할 수 있니?"
+        ],
+        [
+          "measure (measured)",
+          "재다, 측정하다"
+        ],
+        [
+          "how tall",
+          "키가 얼마나 큰지"
+        ],
+        [
+          "piece (pieces) of string",
+          "끈 조각"
+        ],
+        [
+          "add (added)",
+          "더하다, 넣다"
+        ],
+        [
+          "class photo",
+          "반 단체 사진"
+        ],
+        [
+          "list",
+          "목록"
+        ],
+        [
+          "No way!",
+          "절대 안 돼!"
+        ],
+        [
+          "rot",
+          "썩다"
+        ],
+        [
+          "close (closed)",
+          "닫다"
+        ],
+        [
+          "lid",
+          "뚜껑"
+        ],
+        [
+          "tape (taped) ~ shut",
+          "테이프로 붙여 봉하다"
+        ],
+        [
+          "sign (signed)",
+          "서명하다, 이름을 쓰다"
+        ],
+        [
+          "highest shelf",
+          "가장 높은 선반"
+        ],
+        [
+          "wonder",
+          "궁금하다"
+        ],
+        [
+          "grow",
+          "자라다"
+        ],
+        [
+          "answer",
+          "대답"
+        ]
+      ],
+      "sounds": [
+        [
+          "-ed three ways (/t/, /d/, /ɪd/)",
+          "asked, taped, laughed / carried, measured, closed, signed / added, wanted",
+          "기본형 끝이 /t, d/이면 /ɪd/로 한 음절이 늘어요 (added, wanted). 그 밖의 무성음 뒤는 /t/, 유성음 뒤는 /d/예요. signed의 g는 소리 나지 않아요. IPA: asked US /æskt/ · UK /ɑːskt/; taped /teɪpt/; laughed US /læft/ · UK /lɑːft/; carried /ˈkærid/; measured US /ˈmeʒɚd/ · UK /ˈmeʒəd/; closed US /kloʊzd/ · UK /kləʊzd/; signed /saɪnd/; added /ˈædɪd/; wanted US /ˈwɑntɪd/ (또는 /ˈwɔntɪd/) · UK /ˈwɒntɪd/."
+        ],
+        [
+          "/ʒ/ and /dʒ/",
+          "measured / June, Jake",
+          "measured의 s는 /ʒ/로, 입술을 둥글게 내밀고 혀를 어디에도 붙이지 않은 채 성대를 울리며 길게 내요. June, Jake의 j는 /dʒ/로, 혀를 윗잇몸에 붙였다가 떼며 '쥬'처럼 터뜨려요. IPA: measured US /ˈmeʒɚd/ · UK /ˈmeʒəd/; June /dʒuːn/; Jake /dʒeɪk/."
+        ],
+        [
+          "Word stress in longer words",
+          "CAP-sule, FU-ture, FA-vor-ite, LET-ter, QUES-tion",
+          "강세 음절 하나만 크고 길고 높게, 나머지는 약하게 줄여 읽어요. favorite은 보통 두세 음절로 빠르게 말해요. 영국에서는 favourite이라고 써요. IPA: capsule US /ˈkæpsəl/ · UK /ˈkæpsjuːl/; future US /ˈfjuːtʃɚ/ · UK /ˈfjuːtʃə/; favorite /ˈfeɪvərɪt/; letter US /ˈletɚ/ · UK /ˈletə/; question /ˈkwestʃən/."
+        ]
+      ],
+      "expression": "Begin in an excited, end-of-term voice, make Ms. Bell's “This is our time capsule” sound special and a little mysterious, list “pizza, soccer, and my cat, Noodle” happily with a small pause at each comma, let “Can you swim yet?” rise as a real question, read the measuring line slowly and carefully, laugh on “No way!” and make “It will rot!” silly, sound proud as the box is taped and signed, turn thoughtful on “I wonder how much I will grow,” and end with a hopeful, confident “Yes, I can!”",
+      "practice": [
+        "Everyone wrote a letter to their future self.",
+        "Can you swim yet?",
+        "Ms. Bell measured how tall we were.",
+        "We signed our names on the top.",
+        "I wonder how much I will grow."
+      ],
+      "events": []
+    },
+    "4": {
+      "title": "Tilted Earth: Why We Have Winter",
+      "title_kr": "기울어진 지구: 겨울이 오는 이유",
+      "genre": "Nonfiction",
+      "topic": "why we have seasons: winter is not caused by Earth being farther from the Sun (it is actually closest in early January); Earth is tilted and the tilt points the same way all year as it travels around the Sun, so the northern half leans toward the Sun in summer and away in winter; in winter the Sun stays low and its slanted rays spread the same heat over a bigger area (shown with a flashlight), days are shorter, the winter solstice around December 21 is the shortest day, and at the same time it is summer in Australia (science, space, seasons, weather)",
+      "lines": [
+        "*Why* is it *cold* in *winter* | and *hot* in *summer*? ↘",
+        "*Many* *people* *think* | the *Earth* moves *closer* to the *Sun* in *summer*. ↘ | But *that's* *not* the *reason*! ↘",
+        "In *fact*, | the *Earth* is *closest* to the *Sun* in *early* *January*, | in the *middle* of *winter* for *Korea* and the *United* *States*! ↘",
+        "The *real* *secret* | is that the *Earth* is *tilted*. ↘ | It *always* *leans* a *little* to *one* *side*. ↘",
+        "As the *Earth* *travels* *around* the *Sun* each *year*, | its *tilt* *stays* *pointed* the *same* *way*. ↘",
+        "For *part* of the *year*, | the *northern* *half* of the *Earth* | *leans* *toward* the *Sun*. ↘ | *That's* when it has *summer*. ↘",
+        "The *Sun* *climbs* *high* in the *sky*, | and its *rays* *hit* the *ground* | *straight* *on*. ↘",
+        "*Straight* *rays* are *strong*. | They *pack* *lots* of *heat* | into a *small* *space*. ↘",
+        "*Six* *months* *later*, | the *northern* *half* *leans* *away* from the *Sun*. ↘ | *Now* it is *winter* *there*. ↘",
+        "The *Sun* *stays* *low*, | and its *rays* *hit* the *ground* at a *slant*. ↘ | The *same* *heat* *spreads* *out* over a *bigger* *area*, | so the *ground* *warms* up *less*. ↘",
+        "*Try* it with a *flashlight*! ↘ | *Shine* it *straight* *down*, | and you get a *small*, *bright* *circle*. ↘ | *Tip* it, | and the *light* *spreads* into a *bigger*, *dimmer* *oval*. ↘",
+        "*Winter* *days* are *shorter*, *too*. ↘ | With *fewer* *hours* of *sunlight*, | the *land* has *less* *time* to *warm* *up*. ↘",
+        "Around *December* *twenty-first*, | the *northern* *half* of the *Earth* | has its *shortest* *day* of the *year*. ↘ | It is *called* the *winter* *solstice*. ↘",
+        "At that *very* *same* *time*, | *children* in *Australia* | are *swimming* at the *beach*! ↘ | For *them*, | it's *summer*. ↘",
+        "So the *next* *time* you *zip* up your *coat*, | *remember*: | it's *all* *thanks* to our *tilted* *Earth*! ↘"
+      ],
+      "targets": [
+        "tilted",
+        "leans",
+        "toward",
+        "rays",
+        "straight",
+        "slant",
+        "spreads",
+        "flashlight",
+        "solstice"
+      ],
+      "vocab": [
+        [
+          "reason",
+          "이유"
+        ],
+        [
+          "closer / closest",
+          "더 가까운 / 가장 가까운"
+        ],
+        [
+          "in fact",
+          "사실은"
+        ],
+        [
+          "early January",
+          "1월 초"
+        ],
+        [
+          "the United States",
+          "미국"
+        ],
+        [
+          "secret",
+          "비밀"
+        ],
+        [
+          "tilted",
+          "기울어진"
+        ],
+        [
+          "lean (leans)",
+          "기울다"
+        ],
+        [
+          "travel (travels) around",
+          "~의 주위를 돌다"
+        ],
+        [
+          "tilt",
+          "기울기"
+        ],
+        [
+          "stay (stays) pointed",
+          "같은 방향을 계속 가리키다"
+        ],
+        [
+          "northern half",
+          "북쪽 절반 (북반구)"
+        ],
+        [
+          "toward",
+          "~쪽으로"
+        ],
+        [
+          "climb (climbs)",
+          "오르다"
+        ],
+        [
+          "ray (rays)",
+          "빛줄기, 광선"
+        ],
+        [
+          "straight on",
+          "정면으로, 똑바로"
+        ],
+        [
+          "pack",
+          "꽉 채워 넣다"
+        ],
+        [
+          "heat",
+          "열"
+        ],
+        [
+          "space",
+          "공간"
+        ],
+        [
+          "lean away from",
+          "~에서 멀어지는 쪽으로 기울다"
+        ],
+        [
+          "at a slant",
+          "비스듬히"
+        ],
+        [
+          "spread (spreads) out",
+          "퍼지다"
+        ],
+        [
+          "area",
+          "넓이, 면적"
+        ],
+        [
+          "warm up",
+          "따뜻해지다"
+        ],
+        [
+          "flashlight",
+          "손전등"
+        ],
+        [
+          "shine",
+          "비추다"
+        ],
+        [
+          "tip",
+          "기울이다"
+        ],
+        [
+          "dimmer",
+          "더 흐릿한"
+        ],
+        [
+          "oval",
+          "타원"
+        ],
+        [
+          "fewer hours of sunlight",
+          "햇빛이 비치는 시간이 더 적은"
+        ],
+        [
+          "the winter solstice",
+          "동지 (낮이 가장 짧은 날)"
+        ],
+        [
+          "Australia",
+          "호주"
+        ],
+        [
+          "zip up",
+          "지퍼를 올리다"
+        ],
+        [
+          "thanks to",
+          "~ 덕분에, ~ 때문에"
+        ]
+      ],
+      "sounds": [
+        [
+          "Long a spellings (ay · ai · a_e)",
+          "rays, stays, days / straight / same, space, later",
+          "철자는 달라도 모두 이중모음 /eɪ/예요. 짧은 '에'로 끝내지 말고 '에이'처럼 끝을 살짝 올려요. straight의 gh는 소리 나지 않아요. IPA: rays /reɪz/; stays /steɪz/; days /deɪz/; straight /streɪt/; same /seɪm/; space /speɪs/; later US /ˈleɪtɚ/ · UK /ˈleɪtə/."
+        ],
+        [
+          "s-blends (st · sl · sp · str · spr)",
+          "stays, slant, space, straight, spreads",
+          "s 다음에 모음 '으'를 넣지 않고 바로 다음 자음으로 이어요. '스트레이트'처럼 음절을 늘이지 말고 한 음절로 붙여 읽어요. s 뒤의 p, t는 바람을 거의 내지 않아요. IPA: stays /steɪz/; slant US /slænt/ · UK /slɑːnt/; space /speɪs/; straight /streɪt/; spreads /spredz/."
+        ],
+        [
+          "Word stress in longer words",
+          "FLASH-light, SOL-stice, De-CEM-ber, re-MEM-ber, Aus-TRA-lia",
+          "강세 음절 하나만 크고 길고 높게, 나머지는 약하게 /ə/·/ɪ/로 줄여 읽어요. IPA: flashlight /ˈflæʃlaɪt/; solstice US /ˈsɑlstɪs/ · UK /ˈsɒlstɪs/; December US /dɪˈsembɚ/ · UK /dɪˈsembə/; remember US /rɪˈmembɚ/ · UK /rɪˈmembə/; Australia US /ɔˈstreɪljə/ (또는 /ɑˈstreɪljə/) · UK /ɒˈstreɪliə/."
+        ]
+      ],
+      "expression": "Open with a curious question, sound sure and a little playful on “But that's not the reason!”, say “in early January” with surprise, slow down and stress “tilted” as the big secret, read the summer lines in a warm, bright voice and the winter lines a little lower and slower, make the flashlight experiment sound like a fun invitation, sound amazed that children in Australia are swimming at the beach, and end cheerfully on “it's all thanks to our tilted Earth!”",
+      "practice": [
+        "The Earth is tilted.",
+        "It always leans a little to one side.",
+        "Straight rays are strong.",
+        "Winter days are shorter, too.",
+        "It is called the winter solstice."
+      ],
+      "events": []
+    }
+  }
+}
