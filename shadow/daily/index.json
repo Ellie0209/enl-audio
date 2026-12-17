@@ -1168,5 +1168,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 46,
+    "date": "2026-12-17",
+    "levels": {
+      "1": {
+        "title": "Hat, Mitts, Boots!",
+        "topic": "it snows and Jen gets ready to play outside: she tugs her hat onto her head, pulls snug mitts onto her hands, stomps into her boots, zips up her coat, asks if she can go, and jumps in the snow (winter, getting dressed, play, seasons)",
+        "genre": "Rhyme"
+      },
+      "2": {
+        "title": "Grandpa Hides Best",
+        "topic": "on Sunday Grandpa plays hide-and-seek with Ana and Ben; they count to twenty and search under the bed, behind the curtains and in the bathtub, then hear a soft snore from the closet and find Grandpa asleep on a pile of coats; he yawns, smiles and asks if he won (family, grandparents, games, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Why Are Mittens Warmer Than Gloves?",
+        "topic": "why mittens usually keep hands warmer than gloves: the body makes its own heat and cold air takes it away from the skin; in a glove each finger sits alone in its own pocket and must keep warm by itself, while in a mitten the fingers snuggle together and share their heat, and a mitten has less outside surface for heat to escape; gloves are still useful because fingers can move freely, and readers can test one mitten and one glove themselves (science, winter, heat, everyday life)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "A Window Full of Snowflakes",
+        "topic": "Yuna's neighbor Mrs. Abbott waves from her window every morning, but her family lives far away and nobody can visit her this winter; after Mr. Diaz teaches the class to fold and cut paper snowflakes, Yuna and her little brother Sol make twenty of them, knock on Mrs. Abbott's door and tape them all over her window; she remembers making them with her daughter every December, teaches them to cut a tiny heart in the middle, and the next morning leaves a heart snowflake and a thank-you note on their door (community, kindness, neighbors, winter, crafts)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
