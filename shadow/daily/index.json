@@ -1194,5 +1194,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 47,
+    "date": "2026-12-18",
+    "levels": {
+      "1": {
+        "title": "Up, Up, Up!",
+        "topic": "Tab the cat runs up a tall tree and sits on top, mewing because she cannot get down; Dad gets a ladder, steps up, grabs Tab, carries her down and everyone shares a big hug (pets, animals, helping, family)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "Breakfast for Dad",
+        "topic": "on Dad's birthday Mia and Jake tiptoe into the kitchen to make him breakfast; the first toast pops up black, the orange juice spills on the floor, so they wipe it up and try again, carry the tray upstairs carefully, shout happy birthday, and Dad laughs and calls it the best breakfast ever (family, birthdays, cooking, humor)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Two Ideas Are Better Than One",
+        "topic": "after a big snowfall Zoe wants to build the tallest snowman ever but her best friend Amir wants a snow dog with floppy ears; they frown, cross their arms and nothing gets built until their toes are cold, then Amir suggests building both: Zoe rolls three giant snowballs, Amir shapes a little snow dog, and Zoe's red scarf becomes a leash so the snowman is walking his dog (friendship, compromise, feelings, winter play)",
+        "genre": "Realistic fiction"
+      },
+      "4": {
+        "title": "Snowshoe Hares: Masters of Winter Disguise",
+        "topic": "how the snowshoe hare of the snowy northern forests of Canada and Alaska survives winter: its brown summer coat slowly turns white in fall because its body notices the days getting shorter, not the temperature; this camouflage hides it from foxes, owls and lynx; its huge furry back feet spread like snowshoes so it can race across soft snow without sinking or slipping and reach more than 25 miles an hour; in winter it nibbles twigs, buds and bark; scientists are watching because snow now comes later and melts sooner in some places, leaving white hares easy to spot on brown ground (animals, science, winter, adaptation, nature)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
