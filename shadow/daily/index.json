@@ -1220,5 +1220,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 48,
+    "date": "2026-12-19",
+    "levels": {
+      "1": {
+        "title": "Kick, Kim, Kick!",
+        "topic": "Kim plays soccer in the park with Dad: she kicks her big red ball, it lands in the mud with a plop, she runs to get it, then kicks it hard past Dad at the net and scores a goal (sports, play, family, trying hard)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "Everybody Yawns!",
+        "topic": "at storytime on the couch after dinner Dad yawns, then Mom, and even Biscuit the dog stretches and yawns; Eva giggles and asks why, Dad explains that yawns are catchy, Eva says “Not me!” and presses her lips tight but yawns anyway, and everyone laughs as it is time for bed (family, bedtime, humor, the body)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Why Can We See Our Breath?",
+        "topic": "why a little white cloud appears when we breathe out on a cold day: warm, damp breath holds invisible water vapor, the cold air cools it quickly, the vapor turns into millions of tiny water drops we can see, real clouds form in almost the same way, on warm days breath stays invisible, and the little cloud soon disappears (science, weather, winter, the body)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Window Seat to Busan",
+        "topic": "on the first day of winter break Minho rides the fast train from Seoul to Busan with his grandmother; he watches the city and frosty rice fields fly past, his ears pop in the first tunnel, he starts counting tunnels and discovers a little girl across the aisle counting too; Grandma shares tangerines, the two children peel and count together all the way south, lose count, and Minho realizes a super-fast train gave him a slow, happy morning (travel, family, friendship, Korea)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
