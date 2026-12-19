@@ -1,0 +1,549 @@
+{
+ "day": 48,
+ "date": "2026-12-19",
+ "scripts": {
+  "1": {
+   "title": "Kick, Kim, Kick!",
+   "title_kr": "차, 킴, 차!",
+   "genre": "Story",
+   "topic": "Kim plays soccer in the park with Dad: she kicks her big red ball, it lands in the mud with a plop, she runs to get it, then kicks it hard past Dad at the net and scores a goal (sports, play, family, trying hard)",
+   "lines": [
+    "*Kim* *has* a *big* *red* *ball*. ↘ | *Kick*, *Kim*, *kick*! ↘",
+    "*Kim* *kicks* the *ball*. | It *lands* in the *mud*. ↘ | *Plop*! ↘",
+    "*Kim* *runs* to *get* it. | *Run*, *run*, *run*! ↘",
+    "*Dad* *stands* at the *net*. ↘ | Can *Dad* *stop* it? ↗",
+    "*Kim* *kicks* it *hard*. ↘ | *Zip*! | It *gets* *past* *Dad*! ↘",
+    "It is *in* the *net*! ↘ | *Goal*! | *Kim* *did* it! ↘"
+   ],
+   "targets": [
+    "big",
+    "red",
+    "kicks",
+    "mud",
+    "runs",
+    "stop",
+    "hard",
+    "past",
+    "net"
+   ],
+   "vocab": [
+    [
+     "ball",
+     "공"
+    ],
+    [
+     "kick (kicks)",
+     "(발로) 차다"
+    ],
+    [
+     "land (lands) in",
+     "~에 떨어지다"
+    ],
+    [
+     "mud",
+     "진흙"
+    ],
+    [
+     "Plop!",
+     "철퍼덕! (떨어지는 소리)"
+    ],
+    [
+     "run (runs)",
+     "달리다"
+    ],
+    [
+     "get",
+     "가져오다, 잡다"
+    ],
+    [
+     "stand (stands) at",
+     "~에 서 있다"
+    ],
+    [
+     "net",
+     "(골대) 그물"
+    ],
+    [
+     "stop",
+     "막다, 멈추게 하다"
+    ],
+    [
+     "hard",
+     "세게"
+    ],
+    [
+     "Zip!",
+     "쌩! (빠르게 지나가는 소리)"
+    ],
+    [
+     "get (gets) past",
+     "~을 지나가다, 뚫다"
+    ],
+    [
+     "Goal!",
+     "골!"
+    ],
+    [
+     "did it",
+     "해냈다"
+    ]
+   ],
+   "sounds": [
+    [
+     "Short i (/ɪ/)",
+     "Kim, kick, it, zip, did",
+     "입에 힘을 빼고 짧게 '이'라고 해요. 길게 '이-'로 끌지 않아요. 미국식과 영국식 모두 /ɪ/예요. IPA: Kim /kɪm/; kick /kɪk/; zip /zɪp/; did /dɪd/."
+    ],
+    [
+     "ck says /k/",
+     "kick, kicks",
+     "짧은 모음 뒤의 ck는 k 소리 하나로 읽어요. '킥크'처럼 두 번 내지 말고 끝에 '으'를 붙이지 않아요. kicks의 끝 /ks/는 바람만 짧게 내요. IPA: kick /kɪk/; kicks /kɪks/."
+    ],
+    [
+     "Final blends (-nds, -st)",
+     "lands, stands, past",
+     "끝의 자음 두세 개를 모음 없이 빠르게 이어요. '랜즈'에 가깝게, '랜드스'처럼 '으'를 넣지 않아요. IPA: lands /lændz/; stands /stændz/; past US /pæst/ · UK /pɑːst/."
+    ]
+   ],
+   "expression": "Read the first line with bright, playful energy and cheer “Kick, Kim, kick!”, make “Plop!” short and a little silly, say “Run, run, run!” quickly like real running, let “Can Dad stop it?” rise like a real question, make “Zip!” fast and sharp, and finish with a big, proud cheer on “Goal! Kim did it!”",
+   "practice": [
+    "Kim has a big red ball.",
+    "Kim kicks the ball.",
+    "Can Dad stop it?",
+    "Kim kicks it hard.",
+    "Kim did it!"
+   ],
+   "events": []
+  },
+  "2": {
+   "title": "Everybody Yawns!",
+   "title_kr": "모두 하품해요!",
+   "genre": "Story",
+   "topic": "at storytime on the couch after dinner Dad yawns, then Mom, and even Biscuit the dog stretches and yawns; Eva giggles and asks why, Dad explains that yawns are catchy, Eva says “Not me!” and presses her lips tight but yawns anyway, and everyone laughs as it is time for bed (family, bedtime, humor, the body)",
+   "lines": [
+    "After *dinner*, | *Eva* *snuggled* with *Mom* and *Dad* | on the *couch*. ↘",
+    "Dad *opened* a *book* | and *started* to *read*. ↘",
+    "*Suddenly*, | Dad *yawned* a *big*, *long* *yawn*. ↘",
+    "Then *Mom* *yawned*. ↘ | *Even* *Biscuit* the *dog* | *stretched* and *yawned*! ↘",
+    "Eva *giggled*. ↘ | “*Why* is *everybody* *yawning*?” ↘",
+    "“*Yawns* are *catchy*!” | Dad *laughed*. ↘ | “When *one* person *yawns*, | *others* *yawn* *too*.” ↘",
+    "“*Not* *me*!” | Eva *said*. ↘ | She *pressed* her *lips* *tight*, | but her *mouth* *opened* *wide*. ↘",
+    "“Yaaawn!” ↘ | *Everyone* *laughed*. ↘ | “*Time* for *bed*, | *sleepyhead*!” ↘"
+   ],
+   "targets": [
+    "snuggled",
+    "opened",
+    "started",
+    "yawned",
+    "stretched",
+    "giggled",
+    "catchy",
+    "pressed",
+    "laughed"
+   ],
+   "vocab": [
+    [
+     "dinner",
+     "저녁 식사"
+    ],
+    [
+     "snuggle (snuggled)",
+     "꼭 붙어 앉다, 파고들다"
+    ],
+    [
+     "couch",
+     "소파"
+    ],
+    [
+     "open (opened)",
+     "열다, 벌리다"
+    ],
+    [
+     "start (started) to",
+     "~하기 시작하다"
+    ],
+    [
+     "suddenly",
+     "갑자기"
+    ],
+    [
+     "yawn (yawned)",
+     "하품하다; 하품"
+    ],
+    [
+     "even",
+     "심지어 ~도"
+    ],
+    [
+     "stretch (stretched)",
+     "기지개를 켜다"
+    ],
+    [
+     "giggle (giggled)",
+     "킥킥 웃다"
+    ],
+    [
+     "everybody / everyone",
+     "모두"
+    ],
+    [
+     "catchy",
+     "잘 옮는"
+    ],
+    [
+     "laugh (laughed)",
+     "웃다"
+    ],
+    [
+     "others",
+     "다른 사람들"
+    ],
+    [
+     "Not me!",
+     "나는 안 그래!"
+    ],
+    [
+     "press (pressed) her lips tight",
+     "입술을 꼭 다물다"
+    ],
+    [
+     "mouth",
+     "입"
+    ],
+    [
+     "wide",
+     "크게, 활짝"
+    ],
+    [
+     "Time for bed!",
+     "잘 시간이야!"
+    ],
+    [
+     "sleepyhead",
+     "잠꾸러기"
+    ]
+   ],
+   "sounds": [
+    [
+     "-ed three ways (/t/, /d/, /ɪd/)",
+     "stretched, pressed, laughed / snuggled, opened, yawned, giggled / started",
+     "기본형 끝이 /t, d/이면 /ɪd/로 한 음절이 늘어요 (started). 그 밖의 무성음 뒤는 /t/ (stretched, pressed, laughed), 유성음 뒤는 /d/예요. '스트레치드'처럼 '으'를 넣지 말고 끝소리만 살짝 붙여요. IPA: stretched /stretʃt/; pressed /prest/; laughed US /læft/ · UK /lɑːft/; snuggled /ˈsnʌɡəld/; opened US /ˈoʊpənd/ · UK /ˈəʊpənd/; yawned US /jɔnd/ · UK /jɔːnd/; giggled /ˈɡɪɡəld/; started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/."
+    ],
+    [
+     "Y sound (/j/) + aw (/ɔ/ · /ɔː/)",
+     "yawn, yawned, yawning",
+     "y는 혀를 입천장 가까이 올렸다가 바로 미끄러지듯 '이'에서 시작해요. aw는 입을 둥글고 크게 벌려 '오-아' 사이 소리로 길게 내요. '욘'이 아니라 '여-언'에 가까워요. IPA: yawn US /jɔn/ (또는 /jɑn/) · UK /jɔːn/; yawning US /ˈjɔnɪŋ/ · UK /ˈjɔːnɪŋ/."
+    ],
+    [
+     "Compound word stress",
+     "SLEEP-y-head, EV-ery-bod-y, EV-ery-one",
+     "복합어는 앞부분에 강세를 줘요. sleepyhead는 sleep를 세게, head는 약하게 읽어요. IPA: sleepyhead /ˈsliːpihed/; everybody US /ˈevribɑdi/ · UK /ˈevribɒdi/; everyone /ˈevriwʌn/."
+    ]
+   ],
+   "expression": "Start in a calm, cozy storytelling voice, read Dad's “big, long yawn” slowly and stretched out, sound more and more amused as Mom and even Biscuit the dog yawn, giggle and ask “Why is everybody yawning?” with real curiosity, make Dad's explanation warm and knowing, say Eva's “Not me!” firmly and proudly, then let the “Yaaawn!” come out long and sleepy, and finish with a soft, loving “Time for bed, sleepyhead!”",
+   "practice": [
+    "Dad opened a book and started to read.",
+    "Then Mom yawned.",
+    "Why is everybody yawning?",
+    "Yawns are catchy!",
+    "Time for bed, sleepyhead!"
+   ],
+   "events": []
+  },
+  "3": {
+   "title": "Why Can We See Our Breath?",
+   "title_kr": "왜 입김이 보일까?",
+   "genre": "Nonfiction",
+   "topic": "why a little white cloud appears when we breathe out on a cold day: warm, damp breath holds invisible water vapor, the cold air cools it quickly, the vapor turns into millions of tiny water drops we can see, real clouds form in almost the same way, on warm days breath stays invisible, and the little cloud soon disappears (science, weather, winter, the body)",
+   "lines": [
+    "On a *cold* *winter* *morning*, | *breathe* *out* | through your *mouth*. ↘",
+    "*Look*! ↘ | A *little* *white* *cloud* | *floats* in *front* of your *face*. ↘",
+    "*Where* does that *cloud* *come* *from*? ↘",
+    "The *air* *inside* your *body* | is *warm* and *damp*. ↘ | It *holds* *water* | that is *too* *tiny* to *see*. ↘",
+    "This *invisible* *water* | is called *water* *vapor*. ↘",
+    "When your *warm* *breath* *meets* the *cold* *air*, | it *cools* *down* *fast*. ↘",
+    "The *vapor* *turns* into | *millions* of *tiny* *drops*. ↘ | *Together*, | they *make* a *cloud* you *can* *see*! ↘",
+    "*Real* *clouds* in the *sky* | *form* in *almost* the *same* *way*. ↘",
+    "On a *hot* *summer* *day*, | your *breath* *stays* *invisible*. ↘ | The *air* is *not* *cold* *enough* | to *turn* the *vapor* into *drops*. ↘",
+    "*Next* *time* it is *cold*, | *try* it! ↘ | *Puff* out a *cloud* | and *watch* it *disappear*. ↘"
+   ],
+   "targets": [
+    "breath",
+    "cloud",
+    "damp",
+    "invisible",
+    "vapor",
+    "cools",
+    "millions",
+    "form",
+    "disappear"
+   ],
+   "vocab": [
+    [
+     "breathe out",
+     "숨을 내쉬다"
+    ],
+    [
+     "breath",
+     "입김, 숨"
+    ],
+    [
+     "mouth",
+     "입"
+    ],
+    [
+     "cloud",
+     "구름"
+    ],
+    [
+     "float (floats)",
+     "떠다니다"
+    ],
+    [
+     "in front of",
+     "~의 앞에"
+    ],
+    [
+     "inside",
+     "~의 안에"
+    ],
+    [
+     "damp",
+     "축축한"
+    ],
+    [
+     "hold (holds)",
+     "담고 있다"
+    ],
+    [
+     "tiny",
+     "아주 작은"
+    ],
+    [
+     "invisible",
+     "눈에 보이지 않는"
+    ],
+    [
+     "water vapor",
+     "수증기"
+    ],
+    [
+     "meet (meets)",
+     "만나다"
+    ],
+    [
+     "cool (cools) down",
+     "식다"
+    ],
+    [
+     "turn into",
+     "~으로 변하다"
+    ],
+    [
+     "millions of",
+     "수백만 개의"
+    ],
+    [
+     "drop (drops)",
+     "물방울"
+    ],
+    [
+     "together",
+     "함께, 모여서"
+    ],
+    [
+     "form",
+     "생기다, 만들어지다"
+    ],
+    [
+     "almost the same way",
+     "거의 같은 방식으로"
+    ],
+    [
+     "stay (stays)",
+     "계속 ~이다"
+    ],
+    [
+     "enough",
+     "충분히"
+    ],
+    [
+     "puff out",
+     "훅 내뿜다"
+    ],
+    [
+     "disappear",
+     "사라지다"
+    ]
+   ],
+   "sounds": [
+    [
+     "th: breath (/θ/) vs. breathe (/ð/)",
+     "breath, mouth / breathe, the, together",
+     "명사 breath와 mouth의 th는 혀끝을 이 사이에 살짝 물고 바람만 내는 /θ/예요. 동사 breathe는 같은 자리에서 목을 울리는 /ð/로, 모음도 길어져요. 's'나 'd'로 바꾸지 않아요. IPA: breath /breθ/; mouth /maʊθ/; breathe /briːð/; together US /təˈɡeðɚ/ · UK /təˈɡeðə/."
+    ],
+    [
+     "Word stress in longer words",
+     "in-VIS-i-ble, MIL-lions, VA-por, dis-ap-PEAR",
+     "강세 음절 하나만 크고 길고 높게, 나머지는 약하게 /ə/로 줄여 읽어요. invisible은 둘째 음절, disappear는 마지막 음절이 가장 세요. IPA: invisible /ɪnˈvɪzəbəl/; millions /ˈmɪljənz/; vapor US /ˈveɪpɚ/ · UK vapour /ˈveɪpə/; disappear US /ˌdɪsəˈpɪr/ · UK /ˌdɪsəˈpɪə/."
+    ],
+    [
+     "Wh- question (↘)",
+     "Where does that cloud come from? ↘",
+     "Where, Why, What처럼 의문사로 시작하는 질문은 보통 끝을 내려요. 궁금한 마음은 where를 세게 읽어 표현해요. IPA: where US /wer/ · UK /weə/; from US /frʌm/ · UK /frɒm/."
+    ]
+   ],
+   "expression": "Begin like a friendly science guide inviting the listener to try something, pause and sound delighted on “Look!”, ask “Where does that cloud come from?” with real curiosity and a falling tone, explain the warm-and-damp lines clearly and steadily, stress the change on “turns into millions of tiny drops,” sound amazed on “they make a cloud you can see!”, keep the summer line calm and clear, and finish with an encouraging, playful “try it!” and a soft, fading “watch it disappear.”",
+   "practice": [
+    "Breathe out through your mouth.",
+    "Where does that cloud come from?",
+    "This invisible water is called water vapor.",
+    "Real clouds in the sky form in almost the same way.",
+    "Puff out a cloud and watch it disappear."
+   ],
+   "events": []
+  },
+  "4": {
+   "title": "Window Seat to Busan",
+   "title_kr": "부산 가는 기차의 창가 자리",
+   "genre": "Realistic fiction",
+   "topic": "on the first day of winter break Minho rides the fast train from Seoul to Busan with his grandmother; he watches the city and frosty rice fields fly past, his ears pop in the first tunnel, he starts counting tunnels and discovers a little girl across the aisle counting too; Grandma shares tangerines, the two children peel and count together all the way south, lose count, and Minho realizes a super-fast train gave him a slow, happy morning (travel, family, friendship, Korea)",
+   "lines": [
+    "On the *first* *day* of *winter* *break*, | *Minho* and his *grandmother* | *boarded* the *fast* *train* to *Busan*. ↘",
+    "Minho *pressed* his *nose* | against the *window*. ↘ | *Seoul's* *tall* *buildings* *slid* *past*, | *faster* and *faster*. ↘",
+    "“This *train* can go | *three* *hundred* *kilometers* an *hour*,” | *Grandma* *said*. ↘ | “We'll be *there* | in *less* than *three* *hours*.” ↘",
+    "*Soon* the *city* *disappeared*. ↘ | *Frosty* *rice* *fields* and *quiet* *villages* | *flashed* by | like *pictures* in a *flipbook*. ↘",
+    "*Suddenly*, | *everything* went *dark*. ↘ | Minho's *ears* felt *strange* and *full*. ↘",
+    "“It's *just* a *tunnel*,” | Grandma *whispered*. ↘ | “*Swallow*, | and your *ears* will *pop*.” ↘",
+    "Minho *swallowed*. | *Pop*! ↘ | Then the train *burst* back | into the *sunshine*. ↘",
+    "He *decided* to *count* the *tunnels*. ↘ | *One*, *two*, *three*… | by *lunchtime*, | he had *counted* *eleven*! ↘",
+    "*Across* the *aisle*, | a *little* *girl* was *counting* *too*. ↘ | “*Twelve*!” she *whispered* | as the train *zoomed* into the *next* *tunnel*. ↘",
+    "Minho *grinned*. ↘ | “*Thirteen*!” | he *whispered* *back*. ↘",
+    "Grandma *opened* her *bag* | and *took* out *three* *tangerines*. ↘ | Minho *gave* *one* to the *girl*. ↘",
+    "*Together*, | they *peeled* *tangerines* | and *counted* *tunnels* | *all* the way *south*. ↘",
+    "When the train *finally* *stopped* in *Busan*, | the girl *waved*. ↘ | “*How* *many* did you *get*?” ↘",
+    "Minho *laughed*. ↘ | “I *lost* *count* | after *tangerine* *number* *two*!” ↘",
+    "A *super-fast* *train* | had *given* him | a *slow*, *happy* *morning*. ↘"
+   ],
+   "targets": [
+    "boarded",
+    "kilometers",
+    "disappeared",
+    "frosty",
+    "tunnel",
+    "swallowed",
+    "aisle",
+    "tangerines",
+    "peeled"
+   ],
+   "vocab": [
+    [
+     "winter break",
+     "겨울 방학"
+    ],
+    [
+     "board (boarded)",
+     "(기차 등에) 타다"
+    ],
+    [
+     "slide (slid) past",
+     "미끄러지듯 지나가다"
+    ],
+    [
+     "kilometers an hour",
+     "시속 ~킬로미터"
+    ],
+    [
+     "disappear (disappeared)",
+     "사라지다"
+    ],
+    [
+     "frosty",
+     "서리가 내린"
+    ],
+    [
+     "rice field (fields)",
+     "논"
+    ],
+    [
+     "village (villages)",
+     "마을"
+    ],
+    [
+     "flash (flashed) by",
+     "휙 지나가다"
+    ],
+    [
+     "flipbook",
+     "플립북 (넘기면 그림이 움직이는 책)"
+    ],
+    [
+     "tunnel",
+     "터널"
+    ],
+    [
+     "whisper (whispered)",
+     "속삭이다"
+    ],
+    [
+     "swallow (swallowed)",
+     "침을 삼키다"
+    ],
+    [
+     "(ears) pop",
+     "(귀가) 뻥 뚫리다"
+    ],
+    [
+     "across the aisle",
+     "통로 건너편에"
+    ],
+    [
+     "zoom (zoomed) into",
+     "쌩 하고 들어가다"
+    ],
+    [
+     "tangerine (tangerines)",
+     "귤"
+    ],
+    [
+     "peel (peeled)",
+     "껍질을 벗기다"
+    ],
+    [
+     "all the way south",
+     "남쪽 끝까지 내내"
+    ],
+    [
+     "lose (lost) count",
+     "(세다가) 몇인지 잊어버리다"
+    ]
+   ],
+   "sounds": [
+    [
+     "Tricky spellings (silent s · eo)",
+     "aisle, Seoul, tunnel",
+     "aisle의 s는 소리 나지 않아 I'll처럼 '아일'로 읽어요. Seoul은 soul과 같은 한 음절이에요. tunnel 끝 -nel은 약하게 줄여요. IPA: aisle /aɪl/; Seoul US /soʊl/ · UK /səʊl/; tunnel /ˈtʌnəl/."
+    ],
+    [
+     "US vs. UK word stress",
+     "ki-LOM-e-ters / KIL-o-me-tres, TAN-ger-ines / tan-ger-INES",
+     "미국식과 영국식 강세 위치가 달라요. 강세 음절만 크고 길게, 나머지는 약하게 읽어요. IPA: kilometers US /kɪˈlɑmətɚz/ · UK /ˈkɪləmiːtəz/; tangerines US /ˈtændʒəriːnz/ · UK /ˌtændʒəˈriːnz/."
+    ],
+    [
+     "Numbers: -teen",
+     "eleven, twelve, thirteen",
+     "thirteen은 뒤 teen에 강세를 줘서 thirty와 구별해요. 셀 때는 하나씩 또렷하게 끊어 읽어요. IPA: eleven /ɪˈlevən/; thirteen US /ˌθɝˈtiːn/ · UK /ˌθɜːˈtiːn/."
+    ]
+   ],
+   "expression": "Open with quiet excitement, speed up on “faster and faster,” drop to a hushed, puzzled tone when everything goes dark, whisper Grandma's advice and the tunnel numbers like a secret game, sound cozy on the tangerine lines, laugh on “I lost count…,” and finish slowly on “a slow, happy morning.”",
+   "practice": [
+    "Minho pressed his nose against the window.",
+    "Swallow, and your ears will pop.",
+    "He decided to count the tunnels.",
+    "Together, they peeled tangerines and counted tunnels all the way south.",
+    "I lost count after tangerine number two!"
+   ],
+   "events": []
+  }
+ }
+}
