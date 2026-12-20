@@ -1246,5 +1246,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 49,
+    "date": "2026-12-20",
+    "levels": {
+      "1": {
+        "title": "Zoom Down the Ramp!",
+        "topic": "Ben races his red toy car and big tan van down a ramp at home: he sets them at the top, says get set, go!, the red car zooms down, the van hits a bump with a bam and stops on the rug, the red car wins and Ben wants to go again (toys, play, motion, games)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "Waiting for Grandma",
+        "topic": "on Saturday Ella and Dad drive to the airport to meet Grandma; Ella carries a big “Welcome, Grandma!” sign, they wait by the glass doors, Ella looks at every face and asks “Is that Grandma?” but it is not yet, her arms ache so she wiggles her fingers and holds the sign higher, then she spots a red hat and a rolling suitcase, drops the sign and runs, and Grandma hugs her and laughs that she saw the sign first (family, travel, waiting, feelings)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Why Do Trucks Put Salt on Icy Roads?",
+        "topic": "why road trucks spread salt on icy winter roads: cars can slide on ice, plain water freezes at 0 °C (32 °F) but salty water must get much colder before it freezes, salt mixes with the thin layer of water on top of the ice and slowly melts it so the road becomes wet instead of slippery, on very cold days salt does not work well so trucks spread sand to help tires grip, and salt can hurt plants and make cars rusty so towns use only what they need (science, winter, weather, community)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Mary Anderson's Wiper Idea",
+        "topic": "the true story of Mary Anderson, who more than a hundred years ago rode a New York City streetcar on a snowy, sleety day and watched the driver keep opening the window or stopping to wipe the glass while passengers shivered; she sketched a rubber blade that would sweep across the outside of the glass, moved by a handle inside, received a patent for her invention, was told by a company that nobody would want it and never earned money from it, but years later almost every car had windshield wipers (inventors, history, problem-solving, winter)",
+        "genre": "Biography"
+      }
+    }
   }
 ]
