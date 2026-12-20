@@ -1,0 +1,573 @@
+{
+ "day": 49,
+ "date": "2026-12-20",
+ "scripts": {
+  "1": {
+   "title": "Zoom Down the Ramp!",
+   "title_kr": "경사로를 쌩 내려가!",
+   "genre": "Story",
+   "topic": "Ben races his red toy car and big tan van down a ramp at home: he sets them at the top, says get set, go!, the red car zooms down, the van hits a bump with a bam and stops on the rug, the red car wins and Ben wants to go again (toys, play, motion, games)",
+   "lines": [
+    "*Ben* *has* a *red* *car* | and a *big* *tan* *van*. ↘",
+    "He *sets* them *up* | at the *top* of the *ramp*. ↘",
+    "*Get* *set*, | *go*! ↘",
+    "*Zip*! ↘ | The *red* *car* *zooms* | *down* the *ramp*. ↘",
+    "The *van* *hits* a *bump*. ↘ | *Bam*! ↘ | It *stops* on the *rug*. ↘",
+    "Did the *red* *car* *win*? ↗ | *Yes*! ↘ | *Let's* *go* *again*! ↘"
+   ],
+   "targets": [
+    "red",
+    "tan",
+    "van",
+    "top",
+    "ramp",
+    "zooms",
+    "hits",
+    "bump",
+    "stops"
+   ],
+   "vocab": [
+    [
+     "car",
+     "(장난감) 자동차"
+    ],
+    [
+     "van",
+     "승합차, 밴"
+    ],
+    [
+     "tan",
+     "황갈색의"
+    ],
+    [
+     "set (sets) up",
+     "놓다, 세워 두다"
+    ],
+    [
+     "at the top of",
+     "~의 맨 위에"
+    ],
+    [
+     "ramp",
+     "경사로, 비탈길"
+    ],
+    [
+     "Get set, go!",
+     "준비, 출발!"
+    ],
+    [
+     "Zip!",
+     "쌩! (빠르게 지나가는 소리)"
+    ],
+    [
+     "zoom (zooms) down",
+     "쌩 하고 내려가다"
+    ],
+    [
+     "hit (hits) a bump",
+     "턱에 부딪히다"
+    ],
+    [
+     "Bam!",
+     "쾅!"
+    ],
+    [
+     "stop (stops)",
+     "멈추다"
+    ],
+    [
+     "rug",
+     "깔개, 러그"
+    ],
+    [
+     "win",
+     "이기다"
+    ],
+    [
+     "again",
+     "다시, 한 번 더"
+    ]
+   ],
+   "sounds": [
+    [
+     "Short a (/æ/)",
+     "tan, van, ramp, Bam",
+     "입을 옆으로 크게 벌리고 '애'와 '아' 사이 소리를 짧게 내요. '탠, 밴'처럼 턱을 아래로 내려요. 미국식과 영국식 모두 /æ/예요. IPA: tan /tæn/; van /væn/; ramp /ræmp/; Bam /bæm/."
+    ],
+    [
+     "Short u (/ʌ/)",
+     "up, bump, rug",
+     "입에 힘을 빼고 짧게 '어'라고 해요. '우'나 '오'로 읽지 않아요. IPA: up /ʌp/; bump /bʌmp/; rug /rʌɡ/."
+    ],
+    [
+     "Final blend -mp",
+     "ramp, bump",
+     "끝의 m과 p를 붙여서 입술을 다문 채 '음'을 내고 p로 살짝 터뜨려요. '램프'처럼 끝에 '으'를 넣지 않아요. IPA: ramp /ræmp/; bump /bʌmp/."
+    ]
+   ],
+   "expression": "Read the first two lines in a calm, ready-to-play voice, build excitement on “Get set, go!”, make “Zip!” fast and sharp and “zooms down the ramp” quick and smooth, say “Bam!” short and loud like a crash, let “Did the red car win?” rise like a real question, then cheer “Yes!” and finish with an eager, happy “Let's go again!”",
+   "practice": [
+    "Ben has a red car and a big tan van.",
+    "He sets them up at the top of the ramp.",
+    "The red car zooms down the ramp.",
+    "The van hits a bump.",
+    "Did the red car win?"
+   ],
+   "events": []
+  },
+  "2": {
+   "title": "Waiting for Grandma",
+   "title_kr": "할머니를 기다려요",
+   "genre": "Story",
+   "topic": "on Saturday Ella and Dad drive to the airport to meet Grandma; Ella carries a big “Welcome, Grandma!” sign, they wait by the glass doors, Ella looks at every face and asks “Is that Grandma?” but it is not yet, her arms ache so she wiggles her fingers and holds the sign higher, then she spots a red hat and a rolling suitcase, drops the sign and runs, and Grandma hugs her and laughs that she saw the sign first (family, travel, waiting, feelings)",
+   "lines": [
+    "On *Saturday*, | *Ella* and *Dad* *drove* to the *airport* | to *meet* *Grandma*. ↘",
+    "Ella *carried* a *big* *sign*. ↘ | It *said*, | “*Welcome*, *Grandma*!” ↘",
+    "They *waited* and *waited* | by the *glass* *doors*. ↘",
+    "*Lots* of *people* *walked* *out*. ↘ | Ella *looked* at *every* *face*. ↘",
+    "“Is *that* *Grandma*?” ↗ | she *asked*. ↘ | “*Not* *yet*,” | Dad *smiled*. ↘",
+    "Ella's *arms* *started* to *ache*. ↘ | She *wiggled* her *fingers* | and *held* the *sign* *higher*. ↘",
+    "*Then* she *spotted* a *red* *hat* | and a *rolling* *suitcase*. ↘",
+    "“*Grandma*!” ↘ | Ella *dropped* the *sign* and *ran*. ↘ | Grandma *hugged* her *tight*. ↘ | “I *saw* your *sign* *first*!” | she *laughed*. ↘"
+   ],
+   "targets": [
+    "carried",
+    "waited",
+    "walked",
+    "looked",
+    "asked",
+    "smiled",
+    "started",
+    "spotted",
+    "dropped"
+   ],
+   "vocab": [
+    [
+     "drive (drove) to",
+     "~에 차를 타고 가다"
+    ],
+    [
+     "airport",
+     "공항"
+    ],
+    [
+     "meet",
+     "마중하다, 만나다"
+    ],
+    [
+     "carry (carried)",
+     "들고 가다"
+    ],
+    [
+     "sign",
+     "팻말, 표지판"
+    ],
+    [
+     "Welcome!",
+     "환영해요!"
+    ],
+    [
+     "wait (waited)",
+     "기다리다"
+    ],
+    [
+     "glass doors",
+     "유리문"
+    ],
+    [
+     "lots of",
+     "많은"
+    ],
+    [
+     "walk (walked) out",
+     "걸어 나오다"
+    ],
+    [
+     "every face",
+     "모든 얼굴"
+    ],
+    [
+     "Not yet.",
+     "아직 아니야."
+    ],
+    [
+     "ache",
+     "(오래 써서) 아프다, 쑤시다"
+    ],
+    [
+     "wiggle (wiggled)",
+     "꼼지락거리다"
+    ],
+    [
+     "hold (held) ... higher",
+     "~을 더 높이 들다"
+    ],
+    [
+     "spot (spotted)",
+     "발견하다, 찾아내다"
+    ],
+    [
+     "rolling suitcase",
+     "바퀴 달린 여행 가방"
+    ],
+    [
+     "drop (dropped)",
+     "떨어뜨리다"
+    ],
+    [
+     "hug (hugged) tight",
+     "꼭 안아 주다"
+    ],
+    [
+     "first",
+     "가장 먼저"
+    ]
+   ],
+   "sounds": [
+    [
+     "-ed three ways (/t/, /d/, /ɪd/)",
+     "walked, looked, asked, dropped / carried, smiled / waited, started, spotted",
+     "기본형 끝이 /t, d/이면 /ɪd/로 한 음절이 늘어요 (waited, started, spotted). 그 밖의 무성음 뒤는 /t/ (walked, looked, asked, dropped), 유성음 뒤는 /d/ (carried, smiled)예요. '워크드'처럼 '으'를 넣지 않아요. 미국식은 waited, started, spotted의 t를 부드러운 'ㄹ'처럼 굴려 읽어요. IPA: walked US /wɔkt/ · UK /wɔːkt/; looked /lʊkt/; asked US /æskt/ · UK /ɑːskt/; dropped US /drɑpt/ · UK /drɒpt/; carried /ˈkærid/; smiled /smaɪld/; waited /ˈweɪtɪd/; started US /ˈstɑrtɪd/ · UK /ˈstɑːtɪd/; spotted US /ˈspɑtɪd/ · UK /ˈspɒtɪd/."
+    ],
+    [
+     "Silent letters (sign, ache)",
+     "sign, ache",
+     "sign의 g는 소리가 나지 않아 '사인'으로 읽어요. ache의 ch는 /k/ 소리여서 '에이크'처럼 읽어요. IPA: sign /saɪn/; ache /eɪk/."
+    ],
+    [
+     "Yes/No question (↗)",
+     "Is that Grandma? ↗",
+     "Is, Do, Can처럼 시작하는 예/아니요 질문은 끝을 올려요. 기다리는 설렘이 들리도록 Grandma에서 목소리를 올려요. IPA: Grandma /ˈɡrænmɑː/ (US 또는 /ˈɡrænmɑ/)."
+    ]
+   ],
+   "expression": "Start in a bright, excited voice on the drive to the airport, read the sign proudly, stretch out “waited and waited” to sound long and slow, ask “Is that Grandma?” with hopeful, rising excitement and make Dad's “Not yet” gentle and kind, sound a little tired on the aching arms, speed up with joy when Ella spots the red hat, shout “Grandma!” happily, and finish warm and laughing on “I saw your sign first!”",
+   "practice": [
+    "Ella carried a big sign.",
+    "They waited and waited by the glass doors.",
+    "Is that Grandma?",
+    "Then she spotted a red hat and a rolling suitcase.",
+    "I saw your sign first!"
+   ],
+   "events": []
+  },
+  "3": {
+   "title": "Why Do Trucks Put Salt on Icy Roads?",
+   "title_kr": "왜 얼음 길에 소금을 뿌릴까?",
+   "genre": "Nonfiction",
+   "topic": "why road trucks spread salt on icy winter roads: cars can slide on ice, plain water freezes at 0 °C (32 °F) but salty water must get much colder before it freezes, salt mixes with the thin layer of water on top of the ice and slowly melts it so the road becomes wet instead of slippery, on very cold days salt does not work well so trucks spread sand to help tires grip, and salt can hurt plants and make cars rusty so towns use only what they need (science, winter, weather, community)",
+   "lines": [
+    "*Snow* *fell* all *night*, | and *now* the *roads* are *icy*. ↘ | *Cars* can *slide* on *ice*. ↘",
+    "*Early* in the *morning*, | *big* *trucks* *rumble* down the *street*. ↘ | They *spread* *salt* on the *road*. ↘",
+    "*Why* *salt*? ↘ | *Salt* *helps* *ice* *melt*, | *even* when the *air* is *below* *freezing*. ↘",
+    "*Plain* *water* *freezes* | at *zero* *degrees* *Celsius*, | or *thirty-two* *degrees* *Fahrenheit*. ↘",
+    "But *salty* *water* | *needs* to get *much* *colder* | *before* it *freezes*. ↘",
+    "The *salt* *mixes* with the *thin* *layer* of *water* | on *top* of the *ice*. ↘ | It *makes* *salty* *water*. ↘",
+    "*Little* by *little*, | the *salty* *water* *melts* the *ice*. ↘ | *Soon* the *road* is *wet*, | *not* *slippery*. ↘",
+    "On *very* *cold* *days*, | *salt* does *not* *work* *well*. ↘ | *Then* *trucks* *spread* *sand* | to help *tires* *grip* the *road*. ↘",
+    "*Salt* can *hurt* *plants* | and make *cars* *rusty*, | so *towns* try to use | *only* the *salt* they *need*. ↘",
+    "*Next* *time* you *see* a *salt* *truck*, | you will *know* | *how* it *keeps* the *roads* *safe*! ↘"
+   ],
+   "targets": [
+    "icy",
+    "rumble",
+    "spread",
+    "melt",
+    "freezes",
+    "layer",
+    "slippery",
+    "grip",
+    "rusty"
+   ],
+   "vocab": [
+    [
+     "icy",
+     "얼음이 언, 꽁꽁 언"
+    ],
+    [
+     "slide",
+     "미끄러지다"
+    ],
+    [
+     "early in the morning",
+     "이른 아침에"
+    ],
+    [
+     "truck (trucks)",
+     "트럭"
+    ],
+    [
+     "rumble",
+     "우르릉 소리를 내며 가다"
+    ],
+    [
+     "spread",
+     "뿌리다, 펴 바르다"
+    ],
+    [
+     "salt",
+     "소금"
+    ],
+    [
+     "melt",
+     "녹다, 녹이다"
+    ],
+    [
+     "below freezing",
+     "영하의"
+    ],
+    [
+     "plain water",
+     "맹물, 그냥 물"
+    ],
+    [
+     "freeze (freezes)",
+     "얼다"
+    ],
+    [
+     "degrees Celsius / Fahrenheit",
+     "섭씨 / 화씨 ~도"
+    ],
+    [
+     "salty",
+     "짠, 소금기 있는"
+    ],
+    [
+     "much colder",
+     "훨씬 더 차가운"
+    ],
+    [
+     "mix (mixes) with",
+     "~와 섞이다"
+    ],
+    [
+     "thin layer",
+     "얇은 층"
+    ],
+    [
+     "little by little",
+     "조금씩"
+    ],
+    [
+     "slippery",
+     "미끄러운"
+    ],
+    [
+     "sand",
+     "모래"
+    ],
+    [
+     "tire (tires)",
+     "타이어 (UK tyre)"
+    ],
+    [
+     "grip",
+     "꽉 붙잡다"
+    ],
+    [
+     "hurt",
+     "해치다, 상하게 하다"
+    ],
+    [
+     "rusty",
+     "녹슨"
+    ],
+    [
+     "keep ... safe",
+     "~을 안전하게 지키다"
+    ]
+   ],
+   "sounds": [
+    [
+     "Long i (/aɪ/)",
+     "icy, ice, slide, tires, time",
+     "i가 이름 소리 '아이'로 나는 단어들이에요. '아'에서 '이'로 미끄러지듯 이어요. icy의 c는 /s/ 소리예요. IPA: icy /ˈaɪsi/; ice /aɪs/; slide /slaɪd/; tires US /taɪrz/ · UK tyres /taɪəz/; time /taɪm/."
+    ],
+    [
+     "Beginning blends (sl, gr, spr, str)",
+     "slide, slippery, grip, spread, street",
+     "첫 자음 두세 개를 모음 없이 한 번에 붙여 읽어요. '스프레드'처럼 사이에 '으'를 넣지 말고 빠르게 이어요. IPA: slippery /ˈslɪpəri/; grip /ɡrɪp/; spread /spred/; street /striːt/."
+    ],
+    [
+     "Wh- question (↘) + number words",
+     "Why salt? ↘ / thirty-two, Celsius, Fahrenheit",
+     "Why로 시작하는 짧은 질문은 끝을 내리고 why를 세게 읽어요. 숫자와 단위는 또박또박 끊어 읽어요. IPA: thirty-two US /ˌθɝtiˈtuː/ · UK /ˌθɜːtiˈtuː/; Celsius /ˈselsiəs/; Fahrenheit /ˈfærənhaɪt/."
+    ]
+   ],
+   "expression": "Open like a calm winter news reporter describing the icy roads, make “big trucks rumble down the street” low and rolling, ask “Why salt?” with real curiosity and a falling tone, read the freezing facts slowly and clearly with careful numbers, stress the contrast on “much colder,” sound pleased on “the road is wet, not slippery,” use a careful, thoughtful voice for the sand and rusty-car lines, and finish with a friendly, confident “how it keeps the roads safe!”",
+   "practice": [
+    "Cars can slide on ice.",
+    "They spread salt on the road.",
+    "Salt helps ice melt.",
+    "Little by little, the salty water melts the ice.",
+    "Then trucks spread sand to help tires grip the road."
+   ],
+   "events": []
+  },
+  "4": {
+   "title": "Mary Anderson's Wiper Idea",
+   "title_kr": "메리 앤더슨의 와이퍼 아이디어",
+   "genre": "Biography",
+   "topic": "the true story of Mary Anderson, who more than a hundred years ago rode a New York City streetcar on a snowy, sleety day and watched the driver keep opening the window or stopping to wipe the glass while passengers shivered; she sketched a rubber blade that would sweep across the outside of the glass, moved by a handle inside, received a patent for her invention, was told by a company that nobody would want it and never earned money from it, but years later almost every car had windshield wipers (inventors, history, problem-solving, winter)",
+   "lines": [
+    "More than a *hundred* *years* *ago*, | a *woman* named *Mary* *Anderson* | *visited* *New* *York* *City* in *winter*. ↘",
+    "*One* *snowy* *day*, | she *rode* a *streetcar* | through the *busy* *streets*. ↘",
+    "*Sleet* *kept* *piling* *up* | on the *front* *window*. ↘ | The *driver* could *hardly* *see*. ↘",
+    "*Again* and *again*, | he *opened* the *window* | or *stopped* to *wipe* the *glass*. ↘ | *Cold* *air* *rushed* *in*. ↘",
+    "The *passengers* *shivered* | and *waited*. ↘ | Mary *wondered*, | “*Why* *can't* the *driver* *clean* the *glass* | from *inside*?” ↘",
+    "*Back* at *home*, | she *grabbed* a *pencil* | and *began* to *sketch*. ↘",
+    "Her *idea* was *simple*. ↘ | A *rubber* *blade* would *sweep* | *across* the *outside* of the *glass*. ↘",
+    "The *driver* would *move* it | by *turning* a *handle* | *inside* the *streetcar*. ↘",
+    "*Soon*, | Mary *received* a *patent* | for her *invention*. ↘ | A *patent* *shows* that an *idea* | *belongs* to the *person* who *invented* it. ↘",
+    "*Then* she *tried* to *sell* her *idea* | to a *company*. ↘ | “*No*, *thank* you,” | they *said*. ↘ | “*Nobody* will *want* it.” ↘",
+    "Mary *never* *earned* *money* | from her *wiper*. ↘",
+    "But *years* *later*, | *cars* *filled* the *roads*, | and *drivers* *needed* to *see* | in *rain* and *snow*. ↘",
+    "Before *long*, | *almost* *every* *car* | had *windshield* *wipers*. ↘",
+    "*Today*, | *wipers* *swish* *back* and *forth* | on *cars*, *buses* and *trains* | *all* over the *world*. ↘",
+    "*All* *because* one *curious* *woman* | *noticed* a *problem* | and *imagined* a *better* *way*. ↘"
+   ],
+   "targets": [
+    "streetcar",
+    "sleet",
+    "hardly",
+    "shivered",
+    "sketch",
+    "blade",
+    "patent",
+    "invention",
+    "wipers"
+   ],
+   "vocab": [
+    [
+     "visit (visited)",
+     "방문하다"
+    ],
+    [
+     "ride (rode)",
+     "(탈것을) 타다"
+    ],
+    [
+     "streetcar",
+     "노면 전차"
+    ],
+    [
+     "sleet",
+     "진눈깨비"
+    ],
+    [
+     "pile (piling) up",
+     "쌓이다"
+    ],
+    [
+     "hardly",
+     "거의 ~하지 못하다"
+    ],
+    [
+     "wipe",
+     "닦다"
+    ],
+    [
+     "rush (rushed) in",
+     "확 밀려 들어오다"
+    ],
+    [
+     "passenger (passengers)",
+     "승객"
+    ],
+    [
+     "shiver (shivered)",
+     "덜덜 떨다"
+    ],
+    [
+     "wonder (wondered)",
+     "궁금해하다"
+    ],
+    [
+     "grab (grabbed)",
+     "움켜잡다"
+    ],
+    [
+     "sketch",
+     "스케치하다, 대충 그리다"
+    ],
+    [
+     "simple",
+     "간단한"
+    ],
+    [
+     "rubber blade",
+     "고무 날"
+    ],
+    [
+     "sweep across",
+     "~을 쓸며 지나가다"
+    ],
+    [
+     "handle",
+     "손잡이"
+    ],
+    [
+     "receive (received)",
+     "받다"
+    ],
+    [
+     "patent",
+     "특허"
+    ],
+    [
+     "invention",
+     "발명품"
+    ],
+    [
+     "belong to",
+     "~의 것이다"
+    ],
+    [
+     "earn (earned) money",
+     "돈을 벌다"
+    ],
+    [
+     "windshield wiper (UK windscreen wiper)",
+     "자동차 와이퍼"
+    ],
+    [
+     "swish back and forth",
+     "쓱쓱 왔다 갔다 하다"
+    ],
+    [
+     "curious",
+     "호기심 많은"
+    ],
+    [
+     "imagine (imagined)",
+     "상상하다, 떠올리다"
+    ]
+   ],
+   "sounds": [
+    [
+     "s-blends (sl, sk, sw, str)",
+     "sleet, sketch, sweep, swish, streetcar",
+     "s와 뒤의 자음을 모음 없이 붙여 읽어요. '슬리트', '스케치'처럼 s 뒤에 '으'를 넣지 말고 s를 짧게 흘려 바로 다음 소리로 이어요. IPA: sleet /sliːt/; sketch /sketʃ/; sweep /swiːp/; swish /swɪʃ/; streetcar US /ˈstriːtkɑr/ · UK /ˈstriːtkɑː/."
+    ],
+    [
+     "US vs. UK vowels (a)",
+     "can't, glass, patent",
+     "미국식은 /æ/로 '캔트, 글래스'처럼, 영국식은 입을 크게 벌린 긴 /ɑː/로 '칸트, 글라스'처럼 읽어요. patent는 영국식에서 '페이턴트'로도 읽어요. IPA: can't US /kænt/ · UK /kɑːnt/; glass US /ɡlæs/ · UK /ɡlɑːs/; patent US /ˈpætənt/ · UK /ˈpeɪtənt/ 또는 /ˈpætənt/."
+    ],
+    [
+     "Word stress in longer words",
+     "in-VEN-tion, PAS-sen-gers, i-MAG-ined, COM-pa-ny, WIND-shield",
+     "강세 음절 하나만 크고 길고 높게 읽고, 나머지는 약하게 /ə/로 줄여요. -tion 바로 앞 음절에 강세가 와요. IPA: invention /ɪnˈvenʃən/; passengers US /ˈpæsəndʒɚz/ · UK /ˈpæsɪndʒəz/; imagined /ɪˈmædʒɪnd/; company /ˈkʌmpəni/; windshield /ˈwɪndʃiːld/."
+    ]
+   ],
+   "expression": "Begin like a storyteller sharing a true story from long ago, make the snowy streetcar scene cold and slow, sound frustrated on “Again and again,” ask Mary's question “Why can't the driver clean the glass from inside?” with real curiosity, speed up with excitement as she sketches and explains her simple idea, read the patent sentence clearly like a fact, let the company's “Nobody will want it” sound flat and dismissive, pause sadly after “never earned money,” then build to a proud, hopeful tone as wipers spread around the world, and finish slowly and warmly on “imagined a better way.”",
+   "practice": [
+    "She rode a streetcar through the busy streets.",
+    "The driver could hardly see.",
+    "Why can't the driver clean the glass from inside?",
+    "Mary received a patent for her invention.",
+    "Almost every car had windshield wipers."
+   ],
+   "events": []
+  }
+ }
+}
