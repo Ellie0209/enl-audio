@@ -1272,5 +1272,31 @@
         "genre": "Biography"
       }
     }
+  },
+  {
+    "day": 50,
+    "date": "2026-12-21",
+    "levels": {
+      "1": {
+        "title": "Ham and Jam?",
+        "topic": "Jen has a big hot bun for a snack; she gets the ham and the jam, Dad looks up and says “Ham and jam? Yuck!”, Jen grins and puts both in her bun, says yum, cuts a bit for Dad, and Dad tests it and laughs that ham and jam is not bad (food, family, humor, trying new things)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "Bye-Bye, Balloon!",
+        "topic": "at the fair Grandpa buys Noah a shiny green balloon; a gust of wind tugs it and the string slips out of his hand, the balloon floats up and Noah jumps but misses, his lip starts to shake, Grandpa points at the sky and asks where it is going, Noah imagines it visiting the moon, and they watch the tiny green dot until it disappears while Noah waves and says “Have fun!” (feelings, family, losing something, imagination)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Sloths: Slow and Steady",
+        "topic": "how sloths live in the rainforest trees of Central and South America: they hang upside down from branches with long curved claws and even eat and sleep that way, they eat mainly leaves that give little energy so they move slowly and rest many hours to save energy, staying still helps them hide from jaguars and eagles that look for movement, tiny green algae can grow in their fur and help them blend in, about once a week they climb down to the ground to go to the bathroom, and surprisingly they are good swimmers that move faster in water than on land (animals, science, rainforest, adaptation)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Two Words a Day",
+        "topic": "Yuna has just moved from Busan, Korea, to a new school in the United States and understands almost nothing on her first day; at lunch a red-haired boy named Leo holds up his apple and says “apple”, she whispers “sagwa”, and they make a deal to trade two words every day, one English and one Korean, in a small blue notebook with her tiny drawings; by February she can answer questions in class and Leo can count to ten in Korean, and when their teacher asks Yuna to teach the class something new, she teaches “annyeong” and realizes she is not only learning but teaching too (school, friendship, languages, new places, courage)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
