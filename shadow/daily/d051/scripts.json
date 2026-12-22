@@ -1,0 +1,634 @@
+{
+ "day": 51,
+ "date": "2026-12-22",
+ "scripts": {
+  "1": {
+   "title": "Kim Steps Up!",
+   "title_kr": "킴이 올라서요!",
+   "genre": "Story",
+   "topic": "Kim wants the red cup but it is up on top of the shelf; she jumps and jumps but can't get it, big brother Ben runs in and asks if he can help, he gets a big box, Kim steps up on the box and gets the cup, and they sit and sip hot milk together (family, siblings, helping, problem solving)",
+   "lines": [
+    "*Kim* *wants* the *red* *cup*. ↘ | It is *up* on *top*. ↘",
+    "*Kim* *jumps* and *jumps*. ↘ | She *can't* *get* it! ↘",
+    "*Ben* *runs* *in*. ↘ | “Can I *help*?” ↗",
+    "*Ben* *gets* a *big* *box*. ↘ | “*Step* *up*, *Kim*!” ↘",
+    "*Kim* *steps* *up* on the *box*. ↘ | She *gets* the *cup*! ↘",
+    "*Kim* and *Ben* *sit*. ↘ | They *sip* *hot* *milk*. ↘ | *Yum*! ↘"
+   ],
+   "targets": [
+    "cup",
+    "top",
+    "jumps",
+    "get",
+    "help",
+    "box",
+    "step",
+    "sip",
+    "milk"
+   ],
+   "vocab": [
+    [
+     "want (wants)",
+     "원하다, 갖고 싶다"
+    ],
+    [
+     "cup",
+     "컵"
+    ],
+    [
+     "up on top",
+     "맨 위에"
+    ],
+    [
+     "jump (jumps)",
+     "점프하다, 뛰다"
+    ],
+    [
+     "can't",
+     "~할 수 없다"
+    ],
+    [
+     "get (gets)",
+     "가져오다, 잡다"
+    ],
+    [
+     "run (runs) in",
+     "뛰어 들어오다"
+    ],
+    [
+     "Can I help?",
+     "내가 도와줄까?"
+    ],
+    [
+     "box",
+     "상자"
+    ],
+    [
+     "step (steps) up",
+     "올라서다"
+    ],
+    [
+     "sit",
+     "앉다"
+    ],
+    [
+     "sip",
+     "홀짝홀짝 마시다"
+    ],
+    [
+     "hot milk",
+     "따뜻한 우유"
+    ],
+    [
+     "Yum!",
+     "냠! 맛있다!"
+    ]
+   ],
+   "sounds": [
+    [
+     "Short u (/ʌ/)",
+     "cup, up, jumps, runs, yum",
+     "입에 힘을 빼고 짧게 '어'라고 해요. cup은 '컵'처럼 짧게, 끝 p에서 입술을 꼭 닫아요. IPA: cup /kʌp/; up /ʌp/; jumps /dʒʌmps/; yum /jʌm/."
+    ],
+    [
+     "Short i (/ɪ/) and short o (/ɑ/)",
+     "Kim, big, sit, sip, milk / top, box, hot",
+     "i는 '이'보다 힘을 빼고 짧게, o는 입을 크게 벌리고 짧게 '아'라고 해요. box 끝 x는 /ks/예요. IPA: Kim /kɪm/; sip /sɪp/; top US /tɑp/ · UK /tɒp/; box US /bɑks/ · UK /bɒks/."
+    ],
+    [
+     "Ending blends + rising question ↗",
+     "jumps, steps, milk, help / Can I help? ↗",
+     "끝 자음 두세 개를 모음 없이 붙여 읽어요. '점프스'처럼 '으'를 넣지 마세요. “Can I help?”는 예/아니오 질문이라 끝을 올려요. IPA: steps /steps/; milk /mɪlk/; help /help/."
+    ]
+   ],
+   "expression": "Read the first line in a wishful voice, make “jumps and jumps” bouncy and “She can't get it!” a little frustrated, let Ben's “Can I help?” rise kindly, say “Step up, Kim!” with cheerful energy, read “She gets the cup!” with a proud smile, and finish with a cozy, happy “Yum!”",
+   "practice": [
+    "Kim wants the red cup.",
+    "Kim jumps and jumps.",
+    "Can I help?",
+    "Kim steps up on the box.",
+    "They sip hot milk."
+   ],
+   "events": []
+  },
+  "2": {
+   "title": "The Trumpet Next Door",
+   "title_kr": "옆집 트럼펫",
+   "genre": "Story",
+   "topic": "on Saturday morning Ruby hears loud toots from next door and covers her ears; Mom explains that their new neighbor Mr. Ellis plays the trumpet, Ruby frowns that it sounds like a honking goose, that afternoon they knock on his door, he laughs that he is still learning and lets Ruby try, her note squeaks like a mouse, they both laugh, and Ruby promises to bring her drum next Saturday (neighbors, music, community, new friends)",
+   "lines": [
+    "On *Saturday* *morning*, | *Ruby* *heard* a *loud* *sound* | from *next* *door*. ↘ | *Toot*! ↘ | *Toot*! ↘ | *Toot*! ↘",
+    "She *covered* her *ears*. ↘ | “*What* is *that*?” ↘ | she *asked*. ↘",
+    "*Mom* *smiled*. ↘ | “Our *new* *neighbor*, Mr. *Ellis*, | *plays* the *trumpet*.” ↘",
+    "*Ruby* *frowned*. ↘ | “It *sounds* like a *honking* *goose*!” ↘",
+    "That *afternoon*, | *Ruby* and *Mom* *knocked* on his *door*. ↘ | Mr. *Ellis* *opened* it | with a *shiny* *gold* *trumpet* in his *hand*. ↘",
+    "“*Sorry* about the *noise*!” ↘ | he *laughed*. ↘ | “I'm *still* *learning*. ↘ | Do you *want* to *try*?” ↗",
+    "*Ruby* *pressed* her *lips* to the *trumpet* | and *blew*. ↘ | It *squeaked* like a *mouse*! ↘",
+    "They *laughed* and *laughed*. ↘ | “*Next* *Saturday*,” ↘ | *Ruby* *said*, ↘ | “I'll *bring* my *drum*!” ↘"
+   ],
+   "targets": [
+    "covered",
+    "asked",
+    "smiled",
+    "frowned",
+    "knocked",
+    "opened",
+    "laughed",
+    "pressed",
+    "squeaked"
+   ],
+   "vocab": [
+    [
+     "hear (heard)",
+     "들었다 (듣다)"
+    ],
+    [
+     "loud",
+     "시끄러운, 큰 소리의"
+    ],
+    [
+     "next door",
+     "옆집"
+    ],
+    [
+     "Toot!",
+     "뿌! (나팔 소리)"
+    ],
+    [
+     "cover (covered)",
+     "덮다, 가리다"
+    ],
+    [
+     "ear (ears)",
+     "귀"
+    ],
+    [
+     "ask (asked)",
+     "묻다"
+    ],
+    [
+     "smile (smiled)",
+     "미소 짓다"
+    ],
+    [
+     "neighbor",
+     "이웃"
+    ],
+    [
+     "trumpet",
+     "트럼펫"
+    ],
+    [
+     "frown (frowned)",
+     "얼굴을 찡그리다"
+    ],
+    [
+     "honk (honking)",
+     "꽥꽥 울다"
+    ],
+    [
+     "goose",
+     "거위"
+    ],
+    [
+     "afternoon",
+     "오후"
+    ],
+    [
+     "knock (knocked) on",
+     "~을 똑똑 두드리다"
+    ],
+    [
+     "open (opened)",
+     "열다"
+    ],
+    [
+     "shiny",
+     "반짝이는"
+    ],
+    [
+     "noise",
+     "소음, 시끄러운 소리"
+    ],
+    [
+     "laugh (laughed)",
+     "웃다"
+    ],
+    [
+     "still",
+     "아직"
+    ],
+    [
+     "learn (learning)",
+     "배우다"
+    ],
+    [
+     "press (pressed)",
+     "대다, 누르다"
+    ],
+    [
+     "lip (lips)",
+     "입술"
+    ],
+    [
+     "blow (blew)",
+     "불다 (불었다)"
+    ],
+    [
+     "squeak (squeaked)",
+     "찍찍 소리 나다"
+    ],
+    [
+     "bring",
+     "가져오다"
+    ],
+    [
+     "drum",
+     "북, 드럼"
+    ]
+   ],
+   "sounds": [
+    [
+     "-ed endings (/t/, /d/, /ɪd/)",
+     "asked, knocked, laughed, pressed, squeaked / covered, smiled, frowned, opened",
+     "k, s, f(gh) 소리 뒤의 -ed는 짧은 /t/, 소리가 울리는 소리 뒤는 /d/예요. 오늘 단어는 '이드'로 늘어나는 것이 없어요. asked를 '애스키드'처럼 늘이지 마세요. IPA: asked US /æskt/ · UK /ɑːskt/; laughed US /læft/ · UK /lɑːft/; covered US /ˈkʌvərd/ · UK /ˈkʌvəd/; smiled /smaɪld/."
+    ],
+    [
+     "Long oo (/uː/) vs. ou (/aʊ/)",
+     "toot, goose, afternoon / loud, sound, mouse",
+     "oo는 입술을 둥글게 내밀고 길게 '우-', ou는 '아'에서 '우'로 미끄러지듯 '아우'라고 해요. IPA: toot /tuːt/; goose /ɡuːs/; loud /laʊd/; mouse /maʊs/."
+    ],
+    [
+     "Question intonation (↘ ↗)",
+     "What is that? ↘ / Do you want to try? ↗",
+     "What으로 시작하는 질문은 끝을 내리고, Do로 시작하는 예/아니오 질문은 끝을 올려요. IPA: trumpet /ˈtrʌmpɪt/; neighbor US /ˈneɪbər/ · UK neighbour /ˈneɪbə/."
+    ]
+   ],
+   "expression": "Make the three “Toot!” sounds loud and bouncy, read “What is that?” in a grumpy, surprised voice, let Mom sound calm and amused, make the goose line funny, slow down a little and sound curious at the door, read Mr. Ellis's lines in a warm, friendly voice with a rising “Do you want to try?”, make “It squeaked like a mouse!” small and silly, and end with Ruby's excited promise.",
+   "practice": [
+    "Ruby heard a loud sound from next door.",
+    "She covered her ears.",
+    "Ruby and Mom knocked on his door.",
+    "I'm still learning. Do you want to try?",
+    "It squeaked like a mouse!"
+   ],
+   "events": []
+  },
+  "3": {
+   "title": "Kangaroos: Big Hops and a Cozy Pouch",
+   "title_kr": "캥거루: 껑충껑충 큰 뜀과 아늑한 주머니",
+   "genre": "Nonfiction",
+   "topic": "how kangaroos live in Australia: strong back legs and long feet let them hop fast and far, a large kangaroo can jump farther than a car is long in one hop, hopping saves energy so they can travel far for grass and water, the thick tail works like an extra leg for balance, a mother's pouch holds a newborn joey about the size of a jelly bean that drinks milk, peeks out after about six months, explores and dives back in when scared, and kangaroos rest in the shade on hot days and eat in the cool evening and at night (animals, science, Australia, baby animals)",
+   "lines": [
+    "*What* *animal* can *hop* | *faster* than you can *ride* a *bike*? ↘ | It's a *kangaroo*! ↘",
+    "*Kangaroos* *live* in *Australia*. ↘ | They have *big*, *strong* *back* *legs* | and *long* *feet*. ↘",
+    "A *large* *kangaroo* can *jump* | *farther* than a *car* is *long* | in *just* *one* *hop*! ↘",
+    "*Hopping* is an *easy* *way* to *move*, | so *kangaroos* can *travel* *far* | to *find* *grass* and *water*. ↘",
+    "A *kangaroo's* *thick* *tail* | *works* like an *extra* *leg*. ↘ | It *helps* the *kangaroo* *balance* | when it *stands* or *moves* *slowly*. ↘",
+    "*Mother* *kangaroos* have a *pouch* | on their *bellies*. ↘ | A *baby* *kangaroo* is called a *joey*. ↘",
+    "A *newborn* *joey* is *tiny*, | about the *size* of a *jelly* *bean*! ↘ | It *crawls* into the *pouch* | and *drinks* its *mother's* *milk*. ↘",
+    "The *joey* *grows* *safe* and *warm* *inside*. ↘ | After about *six* *months*, | it *peeks* its *head* *out*. ↘",
+    "*Soon* the *joey* *hops* *out* to *explore*, | but it *dives* *back* into the *pouch* | when it *feels* *scared*. ↘",
+    "On *hot* *days*, | *kangaroos* *rest* in the *shade*. ↘ | They *eat* in the *cool* *evening* | and at *night*. ↘",
+    "*Big* *hops*, | a *strong* *tail*, | and a *cozy* *pouch*: | *kangaroos* are *amazing*! ↘"
+   ],
+   "targets": [
+    "kangaroo",
+    "travel",
+    "tail",
+    "balance",
+    "pouch",
+    "joey",
+    "tiny",
+    "peeks",
+    "explore"
+   ],
+   "vocab": [
+    [
+     "hop",
+     "깡충 뛰다; 한 번 뜀"
+    ],
+    [
+     "ride a bike",
+     "자전거를 타다"
+    ],
+    [
+     "kangaroo",
+     "캥거루"
+    ],
+    [
+     "Australia",
+     "호주"
+    ],
+    [
+     "back legs",
+     "뒷다리"
+    ],
+    [
+     "farther than",
+     "~보다 더 멀리"
+    ],
+    [
+     "travel",
+     "이동하다, 다니다"
+    ],
+    [
+     "grass",
+     "풀"
+    ],
+    [
+     "thick",
+     "두꺼운, 굵은"
+    ],
+    [
+     "tail",
+     "꼬리"
+    ],
+    [
+     "extra",
+     "하나 더 있는, 여분의"
+    ],
+    [
+     "balance",
+     "균형을 잡다"
+    ],
+    [
+     "pouch",
+     "(캥거루의) 주머니"
+    ],
+    [
+     "belly (bellies)",
+     "배"
+    ],
+    [
+     "joey",
+     "새끼 캥거루"
+    ],
+    [
+     "newborn",
+     "갓 태어난"
+    ],
+    [
+     "tiny",
+     "아주 작은"
+    ],
+    [
+     "jelly bean",
+     "젤리빈 (작은 젤리 사탕)"
+    ],
+    [
+     "crawl (crawls)",
+     "기어가다"
+    ],
+    [
+     "peek (peeks)",
+     "살짝 내다보다"
+    ],
+    [
+     "explore",
+     "탐험하다, 둘러보다"
+    ],
+    [
+     "dive (dives) back",
+     "다시 쏙 뛰어들다"
+    ],
+    [
+     "scared",
+     "무서운, 겁먹은"
+    ],
+    [
+     "shade",
+     "그늘"
+    ],
+    [
+     "evening",
+     "저녁"
+    ],
+    [
+     "cozy",
+     "아늑한, 포근한"
+    ],
+    [
+     "amazing",
+     "놀라운"
+    ]
+   ],
+   "sounds": [
+    [
+     "ou (/aʊ/) vs. oo (/uː/)",
+     "pouch, out, about / kangaroo, cool, soon",
+     "ou는 '아'에서 '우'로 미끄러지듯 '아우', oo는 입술을 둥글게 내밀고 길게 '우-'예요. kangaroo는 마지막 -ROO에 강세가 있어요. IPA: pouch /paʊtʃ/; out /aʊt/; kangaroo /ˌkæŋɡəˈruː/; cool /kuːl/."
+    ],
+    [
+     "Long e (/iː/): ee, ea, y",
+     "feet, peeks, joey, jelly bean, easy, tiny",
+     "ee·ea와 단어 끝의 y는 '이-' 소리가 나요. joey·tiny·easy의 끝 y는 짧고 가볍게 '이'예요. IPA: feet /fiːt/; peeks /piːks/; joey /ˈdʒoʊi/ (UK /ˈdʒəʊi/); bean /biːn/."
+    ],
+    [
+     "Comparing words: -er than",
+     "faster than, farther than",
+     "비교할 때 -er 뒤에 than을 붙여요. than은 약하게 /ðən/으로 빠르게 읽고, 앞 단어에 힘을 줘요. 미국식은 끝 r을 혀를 말아, 영국식은 r을 거의 소리 내지 않아요. IPA: faster US /ˈfæstər/ · UK /ˈfɑːstə/; farther US /ˈfɑrðər/ · UK /ˈfɑːðə/."
+    ]
+   ],
+   "expression": "Open with a playful riddle voice and a happy reveal on “It's a kangaroo!”, read the jumping facts with bouncy energy, slow down and sound steady for the balancing tail, soften your voice for the tiny newborn joey and sound amazed at “the size of a jelly bean!”, read the peeking and diving lines like a little adventure, use a calm, lazy voice for resting in the shade, and finish proudly on “kangaroos are amazing!”",
+   "practice": [
+    "Kangaroos live in Australia.",
+    "A kangaroo's thick tail works like an extra leg.",
+    "A baby kangaroo is called a joey.",
+    "After about six months, it peeks its head out.",
+    "On hot days, kangaroos rest in the shade."
+   ],
+   "events": []
+  },
+  "4": {
+   "title": "Finders, Keepers?",
+   "title_kr": "주운 사람이 임자?",
+   "genre": "Realistic fiction",
+   "topic": "on the way to the library Min-jun and his little sister Sora find a leather wallet under a park bench with two twenty-dollar bills and a baby photo; Sora sings “Finders, keepers!” and dreams of comic books, Min-jun imagines it for a second but thinks the owner may be worried, finds a business card for Rosa Moreno of Sunny Petals Flower Shop, Sora recognizes the shop with the yellow door, they return the wallet to the upset owner who gasps because the photo is her granddaughter's first and cannot be replaced, she gives each of them a yellow daisy, Sora decides it should be “Finders, returners,” and Min-jun feels richer even though the money stayed in the wallet (honesty, siblings, community, kindness, feelings)",
+   "lines": [
+    "On the *way* to the *library*, | *Min-jun* and his *little* *sister*, *Sora*, | *spotted* something *brown* | under a *park* *bench*. ↘",
+    "It was a *leather* *wallet*. ↘ | *Inside* were *two* *twenty-dollar* *bills* | and a *small* *photo* of a *smiling* *baby*. ↘",
+    "Sora's *eyes* went *wide*. ↘ | “*Finders*, *keepers*!” ↘ | she *sang*. ↘ | “We could *buy* *ten* *comic* *books*!” ↘",
+    "For *one* *second*, | *Min-jun* *imagined* it. ↘ | *Then* he *looked* at the *photo* *again*. ↘",
+    "“*Somebody* is *missing* this *right* *now*,” ↘ | he *said* *quietly*. ↘ | “*Maybe* they're *worried*.” ↘",
+    "*Sora* *frowned*. ↘ | “But *how* can we *find* them?” ↘",
+    "*Min-jun* *checked* the *wallet* *carefully*. ↘ | *Tucked* *behind* the *photo* | was a *business* *card*: | *Rosa* *Moreno*, | *Sunny* *Petals* *Flower* *Shop*. ↘",
+    "“I *know* that *shop*!” ↘ | *Sora* *shouted*. ↘ | “It's the *one* with the *yellow* *door*!” ↘",
+    "*Ten* *minutes* *later*, | a *bell* *jingled* | as they *pushed* *open* the *yellow* *door*. ↘",
+    "A *woman* in a *green* *apron* | was *searching* *under* the *counter*, | *looking* *upset*. ↘",
+    "“*Excuse* me,” ↘ | *Min-jun* *said*. ↘ | “Is this *yours*?” ↗",
+    "Ms. *Moreno* *gasped*. ↘ | She *pressed* the *wallet* to her *heart*. ↘ | “That's my *granddaughter's* *first* *photo*,” ↘ | she *whispered*. ↘ | “I could *never* *replace* it.” ↘",
+    "She *thanked* them *again* and *again* | and *gave* each of them | a *bright* *yellow* *daisy*. ↘",
+    "On the *walk* *home*, | *Sora* *held* her *flower* *high*. ↘ | “*Finders*, *keepers* is *wrong*,” ↘ | she *decided*. ↘ | “It should be *finders*, *returners*!” ↘",
+    "*Min-jun* *laughed*. ↘ | The *money* had *stayed* in the *wallet*, | but he *felt* *richer* *anyway*. ↘"
+   ],
+   "targets": [
+    "spotted",
+    "wallet",
+    "imagined",
+    "worried",
+    "carefully",
+    "searching",
+    "gasped",
+    "replace",
+    "richer"
+   ],
+   "vocab": [
+    [
+     "on the way to",
+     "~에 가는 길에"
+    ],
+    [
+     "spot (spotted)",
+     "발견하다, 알아보다"
+    ],
+    [
+     "park bench",
+     "공원 벤치"
+    ],
+    [
+     "leather",
+     "가죽"
+    ],
+    [
+     "wallet",
+     "지갑"
+    ],
+    [
+     "twenty-dollar bill",
+     "20달러짜리 지폐"
+    ],
+    [
+     "eyes went wide",
+     "눈이 휘둥그레졌다"
+    ],
+    [
+     "Finders, keepers!",
+     "주운 사람이 임자!"
+    ],
+    [
+     "comic book",
+     "만화책"
+    ],
+    [
+     "imagine (imagined)",
+     "상상하다"
+    ],
+    [
+     "miss (missing)",
+     "없어져서 찾다, 그리워하다"
+    ],
+    [
+     "quietly",
+     "조용히"
+    ],
+    [
+     "worried",
+     "걱정하는"
+    ],
+    [
+     "frown (frowned)",
+     "얼굴을 찡그리다"
+    ],
+    [
+     "carefully",
+     "조심스럽게, 꼼꼼히"
+    ],
+    [
+     "tucked behind",
+     "~ 뒤에 끼워진"
+    ],
+    [
+     "business card",
+     "명함"
+    ],
+    [
+     "petal (petals)",
+     "꽃잎"
+    ],
+    [
+     "jingle (jingled)",
+     "딸랑거리다"
+    ],
+    [
+     "apron",
+     "앞치마"
+    ],
+    [
+     "search (searching)",
+     "샅샅이 찾다"
+    ],
+    [
+     "counter",
+     "계산대"
+    ],
+    [
+     "upset",
+     "속상한"
+    ],
+    [
+     "Excuse me.",
+     "실례합니다."
+    ],
+    [
+     "gasp (gasped)",
+     "헉 하고 숨을 들이쉬다"
+    ],
+    [
+     "granddaughter",
+     "손녀"
+    ],
+    [
+     "replace",
+     "대신할 것을 구하다, 바꾸다"
+    ],
+    [
+     "daisy",
+     "데이지 꽃"
+    ],
+    [
+     "decide (decided)",
+     "결정하다, 생각을 정하다"
+    ],
+    [
+     "returner",
+     "돌려주는 사람 (아이가 만든 말)"
+    ],
+    [
+     "richer",
+     "더 부자인, 더 풍요로운"
+    ],
+    [
+     "anyway",
+     "그래도, 어쨌든"
+    ]
+   ],
+   "sounds": [
+    [
+     "Short e (/e/) vs. short i (/ɪ/)",
+     "bench, leather, yellow, upset / sister, missing, minutes, little",
+     "e는 입을 조금 더 벌려 '에', i는 힘을 빼고 짧게 '이'에 가까운 소리예요. 두 소리를 구분하면 bench와 'binch'가 헷갈리지 않아요. IPA: bench /bentʃ/; leather US /ˈleðər/ · UK /ˈleðə/; missing /ˈmɪsɪŋ/."
+    ],
+    [
+     "Word stress in long words",
+     "LI-brar-y, i-MAG-ined, CARE-ful-ly, GRAND-daugh-ter, re-PLACE",
+     "긴 단어는 강세 음절 하나만 크고 길게, 나머지는 약하게 읽어요. granddaughter는 첫 음절 GRAND에 강세가 있고 가운데 d는 거의 들리지 않아요. IPA: library US /ˈlaɪbreri/ · UK /ˈlaɪbrəri/; imagined /ɪˈmædʒɪnd/; carefully US /ˈkerfəli/ · UK /ˈkeəfəli/; replace /rɪˈpleɪs/."
+    ],
+    [
+     "Question intonation (↘ ↗)",
+     "But how can we find them? ↘ / Is this yours? ↗",
+     "How로 시작하는 질문은 끝을 내리고, Is로 시작하는 예/아니오 질문은 끝을 올려요. Is this yours?는 yours에 힘을 주고 부드럽게 올려 읽어요. IPA: yours US /jʊrz/ · UK /jɔːz/; worried US /ˈwɜːrid/ · UK /ˈwʌrid/."
+    ]
+   ],
+   "expression": "Begin in a calm storytelling voice, let Sora's “Finders, keepers!” sound sing-song and excited, pause on “For one second” to show Min-jun's choice, read his lines quietly and thoughtfully, make Sora's “I know that shop!” bright and quick, slow down for the worried woman searching under the counter, read “Is this yours?” gently with a rising tone, let Ms. Moreno's whisper sound shaky and grateful, make Sora's “finders, returners!” proud and funny, and end softly and warmly on “he felt richer anyway.”",
+   "practice": [
+    "Min-jun and his little sister spotted something brown under a park bench.",
+    "Somebody is missing this right now.",
+    "Min-jun checked the wallet carefully.",
+    "A woman in a green apron was searching under the counter.",
+    "The money had stayed in the wallet, but he felt richer anyway."
+   ],
+   "events": []
+  }
+ }
+}
