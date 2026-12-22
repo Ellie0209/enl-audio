@@ -1298,5 +1298,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 51,
+    "date": "2026-12-22",
+    "levels": {
+      "1": {
+        "title": "Kim Steps Up!",
+        "topic": "Kim wants the red cup but it is up on top of the shelf; she jumps and jumps but can't get it, big brother Ben runs in and asks if he can help, he gets a big box, Kim steps up on the box and gets the cup, and they sit and sip hot milk together (family, siblings, helping, problem solving)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "The Trumpet Next Door",
+        "topic": "on Saturday morning Ruby hears loud toots from next door and covers her ears; Mom explains that their new neighbor Mr. Ellis plays the trumpet, Ruby frowns that it sounds like a honking goose, that afternoon they knock on his door, he laughs that he is still learning and lets Ruby try, her note squeaks like a mouse, they both laugh, and Ruby promises to bring her drum next Saturday (neighbors, music, community, new friends)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Kangaroos: Big Hops and a Cozy Pouch",
+        "topic": "how kangaroos live in Australia: strong back legs and long feet let them hop fast and far, a large kangaroo can jump farther than a car is long in one hop, hopping saves energy so they can travel far for grass and water, the thick tail works like an extra leg for balance, a mother's pouch holds a newborn joey about the size of a jelly bean that drinks milk, peeks out after about six months, explores and dives back in when scared, and kangaroos rest in the shade on hot days and eat in the cool evening and at night (animals, science, Australia, baby animals)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Finders, Keepers?",
+        "topic": "on the way to the library Min-jun and his little sister Sora find a leather wallet under a park bench with two twenty-dollar bills and a baby photo; Sora sings “Finders, keepers!” and dreams of comic books, Min-jun imagines it for a second but thinks the owner may be worried, finds a business card for Rosa Moreno of Sunny Petals Flower Shop, Sora recognizes the shop with the yellow door, they return the wallet to the upset owner who gasps because the photo is her granddaughter's first and cannot be replaced, she gives each of them a yellow daisy, Sora decides it should be “Finders, returners,” and Min-jun feels richer even though the money stayed in the wallet (honesty, siblings, community, kindness, feelings)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
