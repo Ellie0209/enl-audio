@@ -1,0 +1,669 @@
+{
+ "day": 52,
+ "date": "2026-12-23",
+ "scripts": {
+  "1": {
+   "title": "Mud Pies for Sale!",
+   "title_kr": "진흙 파이 팔아요!",
+   "genre": "Story",
+   "topic": "Liz and Max dig in the mud, pat it flat and add a red bud on top, Max holds up a sign that says “Mud Pies for Sale!”, Dad stops and asks to get a pie, it costs one leaf so Dad hands Max a leaf, Dad lifts the pie up as if to eat it and the kids shout “Stop, Dad! Do not eat it!” (pretend play, outdoor play, family, humor)",
+   "lines": [
+    "*Liz* and *Max* *dig* in the *mud*. ↘ | *Dig*, *dig*, *dig*! ↘",
+    "They *pat* the *mud* *flat*. ↘ | They *add* a *red* *bud* on *top*. ↘",
+    "*Max* *holds* *up* a *sign*: | “*Mud* *Pies* for *Sale*!” ↘",
+    "*Dad* *stops*. ↘ | “Can I *get* a *pie*?” ↗",
+    "“*Yes*! ↘ | It is *one* *leaf*.” ↘ | *Dad* *hands* *Max* a *leaf*. ↘",
+    "*Dad* *lifts* the *pie* *up*. ↘ | “*Stop*, *Dad*! ↘ | Do *not* *eat* it!” ↘"
+   ],
+   "targets": [
+    "dig",
+    "mud",
+    "pat",
+    "flat",
+    "bud",
+    "top",
+    "pie",
+    "leaf",
+    "stop"
+   ],
+   "vocab": [
+    [
+     "dig",
+     "파다"
+    ],
+    [
+     "mud",
+     "진흙"
+    ],
+    [
+     "pat",
+     "토닥토닥 두드리다"
+    ],
+    [
+     "flat",
+     "납작한"
+    ],
+    [
+     "add",
+     "더하다, 올려놓다"
+    ],
+    [
+     "bud",
+     "꽃봉오리"
+    ],
+    [
+     "on top",
+     "맨 위에"
+    ],
+    [
+     "hold (holds) up",
+     "들어 올려 보여 주다"
+    ],
+    [
+     "sign",
+     "안내판, 표지판"
+    ],
+    [
+     "mud pie",
+     "진흙 파이 (소꿉놀이)"
+    ],
+    [
+     "for sale",
+     "팝니다, 판매 중"
+    ],
+    [
+     "stop (stops)",
+     "멈추다, 멈춰 서다"
+    ],
+    [
+     "Can I get ~?",
+     "~ 주실래요?"
+    ],
+    [
+     "leaf",
+     "나뭇잎"
+    ],
+    [
+     "hand (hands)",
+     "건네주다"
+    ],
+    [
+     "lift (lifts)",
+     "들어 올리다"
+    ],
+    [
+     "eat",
+     "먹다"
+    ]
+   ],
+   "sounds": [
+    [
+     "Short u (/ʌ/)",
+     "mud, bud, up",
+     "입에 힘을 빼고 짧게 '어'라고 해요. mud와 bud는 끝 d에서 혀끝을 윗니 뒤에 살짝 댔다 떼요. IPA: mud /mʌd/; bud /bʌd/; up /ʌp/."
+    ],
+    [
+     "Short a (/æ/)",
+     "Max, pat, flat, Dad, hands",
+     "입을 옆으로 크게 벌리고 '애'라고 해요. '에'보다 입을 더 크게 벌려요. IPA: Max /mæks/; pat /pæt/; flat /flæt/; Dad /dæd/; hands /hændz/."
+    ],
+    [
+     "Blends + rising question ↗",
+     "flat, stop, lifts, hands / Can I get a pie? ↗",
+     "fl, st처럼 붙은 자음은 사이에 '으'를 넣지 말고 한 번에 읽어요. “Can I get a pie?”는 예/아니오 질문이라 끝을 올려요. IPA: stop US /stɑp/ · UK /stɒp/; lifts /lɪfts/."
+    ]
+   ],
+   "expression": "Read the digging line with busy, happy energy, pat the mud slowly and proudly, hold up the sign with a shop-keeper's shout, let Dad's “Can I get a pie?” rise politely, say “It is one leaf” like a serious seller, and finish with a loud, laughing “Stop, Dad! Do not eat it!”",
+   "practice": [
+    "Liz and Max dig in the mud.",
+    "They pat the mud flat.",
+    "Can I get a pie?",
+    "Dad hands Max a leaf.",
+    "Stop, Dad! Do not eat it!"
+   ],
+   "events": []
+  },
+  "2": {
+   "title": "Biscuit's Sunny Spot",
+   "title_kr": "비스킷의 햇살 자리",
+   "genre": "Story",
+   "topic": "after school Nora hurries to her favorite spot by the warm window but Biscuit the cat is already curled up there; Nora tells her to move, Biscuit opens one eye and closes it again, Nora gently pushes her, Biscuit stretches and rolls over but does not move, Nora sighs and asks to share, she squeezes in next to Biscuit with her book, Biscuit purrs, and the sun warms them both in “our spot” (pets, home, sharing, feelings)",
+   "lines": [
+    "After *school*, | *Nora* *hurried* to her *favorite* *spot* | by the *warm* *window*. ↘",
+    "But *someone* was *already* *there*. ↘ | *Biscuit* the *cat* was *curled* *up* | in a *fuzzy* *ball*. ↘",
+    "“*Move*, *Biscuit*!” ↘ | *Nora* *said*. ↘ | “That's my *spot*!” ↘",
+    "*Biscuit* *opened* *one* *eye*. ↘ | *Then* she *closed* it *again*. ↘",
+    "*Nora* *gently* *pushed* her. ↘ | *Biscuit* *stretched* | and *rolled* *over*, | but she did *not* *move*. ↘",
+    "*Nora* *sighed*. ↘ | “*Okay*. ↘ | Can we *share*?” ↗",
+    "She *squeezed* in *next* to *Biscuit* | and *opened* her *book*. ↘ | *Biscuit* *purred* and *purred*. ↘",
+    "The *sun* *warmed* them *both*. ↘ | “*Our* *spot*,” ↘ | *Nora* *whispered* *happily*. ↘"
+   ],
+   "targets": [
+    "hurried",
+    "curled",
+    "closed",
+    "pushed",
+    "stretched",
+    "rolled",
+    "sighed",
+    "squeezed",
+    "purred"
+   ],
+   "vocab": [
+    [
+     "hurry (hurried)",
+     "서두르다, 서둘러 가다"
+    ],
+    [
+     "favorite",
+     "가장 좋아하는"
+    ],
+    [
+     "spot",
+     "자리, 장소"
+    ],
+    [
+     "warm",
+     "따뜻한"
+    ],
+    [
+     "window",
+     "창문"
+    ],
+    [
+     "someone",
+     "누군가"
+    ],
+    [
+     "already",
+     "이미, 벌써"
+    ],
+    [
+     "curl (curled) up",
+     "몸을 동그랗게 말다"
+    ],
+    [
+     "fuzzy",
+     "보송보송한, 털이 복슬복슬한"
+    ],
+    [
+     "move",
+     "움직이다, 비키다"
+    ],
+    [
+     "open (opened)",
+     "열다, (눈을) 뜨다"
+    ],
+    [
+     "close (closed)",
+     "닫다, (눈을) 감다"
+    ],
+    [
+     "gently",
+     "살살, 부드럽게"
+    ],
+    [
+     "push (pushed)",
+     "밀다"
+    ],
+    [
+     "stretch (stretched)",
+     "기지개를 켜다"
+    ],
+    [
+     "roll (rolled) over",
+     "몸을 굴려 뒤집다"
+    ],
+    [
+     "sigh (sighed)",
+     "한숨 쉬다"
+    ],
+    [
+     "share",
+     "함께 쓰다, 나누다"
+    ],
+    [
+     "squeeze (squeezed) in",
+     "비집고 들어가다"
+    ],
+    [
+     "next to",
+     "~ 바로 옆에"
+    ],
+    [
+     "purr (purred)",
+     "(고양이가) 가르랑거리다"
+    ],
+    [
+     "warm (warmed)",
+     "따뜻하게 하다"
+    ],
+    [
+     "both",
+     "둘 다"
+    ],
+    [
+     "whisper (whispered)",
+     "속삭이다"
+    ],
+    [
+     "happily",
+     "행복하게"
+    ]
+   ],
+   "sounds": [
+    [
+     "-ed endings (/t/, /d/)",
+     "pushed, stretched / hurried, curled, closed, rolled, sighed, squeezed, purred",
+     "sh, ch 소리 뒤의 -ed는 짧은 /t/, 소리가 울리는 소리 뒤는 /d/예요. 오늘 단어는 '이드'로 늘어나는 것이 없어요. pushed를 '푸쉬드'처럼 늘이지 말고 '푸쉿'처럼 짧게 끝내요. IPA: pushed /pʊʃt/; stretched /stretʃt/; closed US /kloʊzd/ · UK /kləʊzd/; squeezed /skwiːzd/."
+    ],
+    [
+     "ur / er (/ɜːr/)",
+     "curled, purred, her",
+     "입술을 살짝 둥글게 하고 혀를 뒤로 말아 '얼'처럼 소리 내요. 영국식은 r을 거의 소리 내지 않고 '어-'로 길게 읽어요. IPA: curled US /kɝːld/ · UK /kɜːld/; purred US /pɝːd/ · UK /pɜːd/; her US /hɝː/ · UK /hɜː/."
+    ],
+    [
+     "Commands ↘ vs. yes/no questions ↗",
+     "Move, Biscuit! ↘ / Can we share? ↗",
+     "명령하는 말은 끝을 단호하게 내리고, Can으로 시작하는 예/아니오 질문은 끝을 올려요. IPA: hurried US /ˈhɝːid/ · UK /ˈhʌrid/; favorite US /ˈfeɪvərɪt/ · UK favourite /ˈfeɪvərɪt/."
+    ]
+   ],
+   "expression": "Start with quick, eager energy as Nora hurries home, sound surprised and a little cross at “But someone was already there,” make “Move, Biscuit!” bossy, read Biscuit's one-eye moment slowly and lazily, let Nora's sigh sound tired, make “Can we share?” rise softly, slow down and sound cozy for the purring, and end with a warm, happy whisper on “Our spot.”",
+   "practice": [
+    "Nora hurried to her favorite spot by the warm window.",
+    "Biscuit the cat was curled up in a fuzzy ball.",
+    "Then she closed it again.",
+    "Can we share?",
+    "Biscuit purred and purred."
+   ],
+   "events": []
+  },
+  "3": {
+   "title": "The Lost-and-Found Rescue",
+   "title_kr": "분실물 상자 구출 작전",
+   "genre": "Realistic fiction",
+   "topic": "the lost-and-found box at Maple School gets fuller every week with mittens, hats, water bottles and one lonely sneaker; Jada and Omar decide to sort it, ask the school custodian Mr. Brooks to help at recess, get three empty bins, make labels (Clothes, Bottles, Other Stuff), fold sweaters and match mittens like a giant puzzle, find a mitten with Mateo's name tag, and the next morning kids crowd around and find their lunchbox, scarf and the other sneaker; Mr. Brooks praises their teamwork and they plan to do it again next month (school, community, helping, teamwork, organizing)",
+   "lines": [
+    "*Week* after *week*, | the *lost-and-found* *box* at *Maple* *School* | *got* *fuller* and *fuller*. ↘",
+    "*Inside* were *mittens*, *hats*, *water* *bottles*, | and *one* *lonely* *sneaker*. ↘",
+    "“*Nobody* can *find* *anything* in there,” ↘ | *Jada* *said* to her *friend* *Omar*. ↘",
+    "“*What* if we *sort* it?” ↘ | *Omar* *asked*. ↘",
+    "At *recess*, | they *asked* Mr. *Brooks*, | the *school* *custodian*, | if they could *help*. ↘",
+    "He *smiled* and *handed* them | *three* *empty* *bins*. ↘",
+    "*Jada* and *Omar* *made* *labels*: | *Clothes*, | *Bottles*, | and *Other* *Stuff*. ↘",
+    "They *folded* *sweaters* | and *matched* *mittens* into *pairs*. ↘ | It *felt* like a *giant* *puzzle*! ↘",
+    "*Omar* *held* *up* a *blue* *mitten* | with a *name* *tag*. ↘ | “*Look*! ↘ | This *one* *belongs* to *Mateo*!” ↘",
+    "The *next* *morning*, | *kids* *crowded* around the *neat* *bins*. ↘ | “My *lunchbox*!” ↘ | “My *scarf*!” ↘ | “My *other* *sneaker*!” ↘",
+    "Mr. *Brooks* *gave* them a *thumbs-up*. ↘ | “*Great* *teamwork*!” ↘",
+    "*Jada* *grinned* at *Omar*. ↘ | “*Next* *month*, | *let's* do it *again*!” ↘"
+   ],
+   "targets": [
+    "lonely",
+    "sort",
+    "recess",
+    "empty",
+    "labels",
+    "folded",
+    "matched",
+    "belongs",
+    "crowded"
+   ],
+   "vocab": [
+    [
+     "week after week",
+     "매주, 한 주 한 주 지날수록"
+    ],
+    [
+     "lost-and-found box",
+     "분실물 상자"
+    ],
+    [
+     "fuller and fuller",
+     "점점 더 꽉 차는"
+    ],
+    [
+     "mitten (mittens)",
+     "벙어리장갑"
+    ],
+    [
+     "water bottle",
+     "물병"
+    ],
+    [
+     "lonely",
+     "외로운, 혼자 남은"
+    ],
+    [
+     "sneaker",
+     "운동화"
+    ],
+    [
+     "nobody",
+     "아무도 ~않다"
+    ],
+    [
+     "What if ~?",
+     "~하면 어때?"
+    ],
+    [
+     "sort",
+     "분류하다, 정리하다"
+    ],
+    [
+     "recess",
+     "쉬는 시간"
+    ],
+    [
+     "custodian",
+     "학교 관리인"
+    ],
+    [
+     "hand (handed)",
+     "건네주다"
+    ],
+    [
+     "empty",
+     "텅 빈"
+    ],
+    [
+     "bin (bins)",
+     "통, 상자"
+    ],
+    [
+     "label (labels)",
+     "이름표, 라벨"
+    ],
+    [
+     "clothes",
+     "옷"
+    ],
+    [
+     "stuff",
+     "물건들"
+    ],
+    [
+     "fold (folded)",
+     "개다, 접다"
+    ],
+    [
+     "sweater (sweaters)",
+     "스웨터"
+    ],
+    [
+     "match (matched)",
+     "짝을 맞추다"
+    ],
+    [
+     "pair (pairs)",
+     "한 쌍, 짝"
+    ],
+    [
+     "giant",
+     "거대한"
+    ],
+    [
+     "puzzle",
+     "퍼즐"
+    ],
+    [
+     "name tag",
+     "이름표"
+    ],
+    [
+     "belong to",
+     "~의 것이다"
+    ],
+    [
+     "crowd (crowded) around",
+     "~ 주위로 몰려들다"
+    ],
+    [
+     "neat",
+     "깔끔한, 정돈된"
+    ],
+    [
+     "scarf",
+     "목도리"
+    ],
+    [
+     "thumbs-up",
+     "엄지 척 (잘했다는 표시)"
+    ],
+    [
+     "teamwork",
+     "협동, 팀워크"
+    ],
+    [
+     "grin (grinned)",
+     "활짝 웃다"
+    ]
+   ],
+   "sounds": [
+    [
+     "-er endings (/ər/)",
+     "fuller, sneaker, sweaters, other, after",
+     "단어 끝 -er은 힘을 빼고 약하게 읽어요. 미국식은 혀를 살짝 말아 '얼', 영국식은 r을 소리 내지 않고 '어'로 짧게 끝내요. IPA: sneaker US /ˈsniːkər/ · UK /ˈsniːkə/; sweater US /ˈswetər/ · UK /ˈswetə/; other US /ˈʌðər/ · UK /ˈʌðə/."
+    ],
+    [
+     "Compound words",
+     "lost-and-found, lunchbox, teamwork, thumbs-up, nobody",
+     "두 단어가 합쳐진 말은 보통 앞부분에 강세를 줘요: LUNCH-box, TEAM-work, NO-body. lost-and-found는 and를 /ən/으로 약하게 이어 읽어요. IPA: lunchbox US /ˈlʌntʃbɑks/ · UK /ˈlʌntʃbɒks/; teamwork US /ˈtiːmwɝːk/ · UK /ˈtiːmwɜːk/."
+    ],
+    [
+     "Lists and suggestions ↘",
+     "mittens, hats, water bottles, and one lonely sneaker / What if we sort it? ↘",
+     "목록을 읽을 때는 각 항목 뒤를 살짝 올리고 마지막 항목에서 내려요. What if로 시작하는 제안 질문은 끝을 부드럽게 내려요. IPA: custodian US /kʌˈstoʊdiən/ · UK /kʌˈstəʊdiən/; recess /ˈriːses/."
+    ]
+   ],
+   "expression": "Read the opening like a funny problem, make “one lonely sneaker” sound a little sad, let Jada sound fed up and Omar sound bright with his idea, read the sorting lines in a busy, organized rhythm, sound excited at “This one belongs to Mateo!”, make the three “My …!” shouts quick and happy like different kids, use a proud voice for “Great teamwork!”, and end with Jada's cheerful plan.",
+   "practice": [
+    "Inside were mittens, hats, water bottles, and one lonely sneaker.",
+    "What if we sort it?",
+    "He smiled and handed them three empty bins.",
+    "They folded sweaters and matched mittens into pairs.",
+    "The next morning, kids crowded around the neat bins."
+   ],
+   "events": []
+  },
+  "4": {
+   "title": "A Pencil's Long Journey",
+   "title_kr": "연필의 긴 여행",
+   "genre": "Nonfiction",
+   "topic": "how a wooden pencil is made: the dark center is graphite, a soft gray mineral dug from the ground; at a factory it is ground into powder, mixed with clay and water, pressed into thin rods and baked hard; more clay gives a harder pencil with lighter lines and more graphite a softer one with darker lines; cedar wood is cut into slats with long grooves, a graphite rod is laid in each groove and a second slat is glued on top like a sandwich, saws cut separate pencils that are shaped, smoothed and painted, and a metal band holds the eraser; factories make thousands of pencils a day and one pencil is said to draw a line about thirty-five miles long (science, technology, how things are made, school supplies)",
+   "lines": [
+    "*Pick* up a *pencil* | and *look* at it *closely*. ↘ | This *simple* *tool* | *goes* on a *long* *journey* | *before* it *reaches* your *hand*. ↘",
+    "The *dark* *center* of a *pencil* | is *made* of *graphite*, | a *soft*, *gray* *mineral* | that is *dug* out of the *ground*. ↘",
+    "At a *pencil* *factory*, | *workers* *grind* the *graphite* into *powder* | and *mix* it with *clay* and *water*. ↘",
+    "The *mixture* is *pressed* into *thin* *rods* | and *baked* in a *very* *hot* *oven* | until the *rods* are *hard*. ↘",
+    "*More* *clay* *makes* a *harder* *pencil* | with *lighter* *lines*. ↘ | *More* *graphite* *makes* a *softer* *pencil* | with *darker* *lines*. ↘",
+    "*Next* *come* the *wooden* *parts*. ↘ | *Many* *pencils* are *made* from *cedar*, | a *wood* that is *soft* *enough* | to *sharpen* *easily*. ↘",
+    "*Machines* *cut* the *wood* into *flat* *boards* | *called* *slats* | and *carve* *long* *grooves* into them. ↘",
+    "A *graphite* *rod* is *laid* in *each* *groove*. ↘ | *Then* a *second* *slat* is *glued* on *top*, | like the *bread* in a *sandwich*. ↘",
+    "*Saws* *cut* the *sandwich* | into *separate* *pencils*. ↘ | *Each* *one* is *shaped*, | *smoothed*, | and *painted*. ↘",
+    "*Last*, | a *small* *metal* *band* | *holds* a *pink* *eraser* on the *end*. ↘",
+    "*Factories* can *make* *thousands* of *pencils* | *every* *day*. ↘ | *Each* *one* can *last* a *long* *time*. ↘",
+    "*Some* *people* *say* | *one* *pencil* could *draw* a *line* | about *thirty-five* *miles* *long*! ↘",
+    "So the *next* *time* you *write* your *name*, | *remember* the *graphite*, *clay*, and *cedar* | *working* *together* in your *hand*. ↘"
+   ],
+   "targets": [
+    "journey",
+    "graphite",
+    "mineral",
+    "mixture",
+    "baked",
+    "cedar",
+    "grooves",
+    "separate",
+    "eraser"
+   ],
+   "vocab": [
+    [
+     "closely",
+     "자세히, 가까이"
+    ],
+    [
+     "simple",
+     "간단한, 단순한"
+    ],
+    [
+     "tool",
+     "도구"
+    ],
+    [
+     "journey",
+     "여행, 긴 여정"
+    ],
+    [
+     "reach (reaches)",
+     "~에 이르다, 도착하다"
+    ],
+    [
+     "center",
+     "가운데, 중심"
+    ],
+    [
+     "graphite",
+     "흑연"
+    ],
+    [
+     "mineral",
+     "광물"
+    ],
+    [
+     "dig (dug)",
+     "파다 (팠다)"
+    ],
+    [
+     "factory",
+     "공장"
+    ],
+    [
+     "grind",
+     "곱게 갈다"
+    ],
+    [
+     "powder",
+     "가루"
+    ],
+    [
+     "clay",
+     "점토, 찰흙"
+    ],
+    [
+     "mixture",
+     "혼합물, 섞은 것"
+    ],
+    [
+     "press (pressed)",
+     "눌러서 모양을 만들다"
+    ],
+    [
+     "rod (rods)",
+     "가는 막대"
+    ],
+    [
+     "bake (baked)",
+     "굽다"
+    ],
+    [
+     "oven",
+     "오븐, 가마"
+    ],
+    [
+     "harder / softer",
+     "더 단단한 / 더 무른"
+    ],
+    [
+     "lighter / darker",
+     "더 연한 / 더 진한"
+    ],
+    [
+     "wooden",
+     "나무로 된"
+    ],
+    [
+     "cedar",
+     "삼나무 (향나무류)"
+    ],
+    [
+     "sharpen",
+     "깎다, 뾰족하게 하다"
+    ],
+    [
+     "slat (slats)",
+     "얇고 납작한 나무판"
+    ],
+    [
+     "carve",
+     "새기다, 깎아 내다"
+    ],
+    [
+     "groove (grooves)",
+     "길게 파인 홈"
+    ],
+    [
+     "glue (glued)",
+     "풀로 붙이다"
+    ],
+    [
+     "saw (saws)",
+     "톱"
+    ],
+    [
+     "separate",
+     "따로따로의, 각각의"
+    ],
+    [
+     "smooth (smoothed)",
+     "매끄럽게 다듬다"
+    ],
+    [
+     "metal band",
+     "금속 테"
+    ],
+    [
+     "eraser",
+     "지우개"
+    ],
+    [
+     "thousands of",
+     "수천 개의"
+    ],
+    [
+     "thirty-five miles",
+     "35마일 (약 56킬로미터)"
+    ],
+    [
+     "remember",
+     "기억하다"
+    ]
+   ],
+   "sounds": [
+    [
+     "Word stress in long words",
+     "GRAPH-ite, MIN-er-al, MIX-ture, SEP-a-rate, e-RA-ser, re-MEM-ber",
+     "긴 단어는 강세 음절 하나만 크고 길게, 나머지는 약하게 읽어요. eraser는 가운데 RA, remember는 가운데 MEM에 힘을 줘요. IPA: graphite /ˈɡræfaɪt/; mineral /ˈmɪnərəl/; separate /ˈsepərət/; eraser US /ɪˈreɪsər/ · UK /ɪˈreɪzə/."
+    ],
+    [
+     "-er comparisons",
+     "harder, softer, lighter, darker",
+     "비교하는 -er은 앞 음절에 강세를 두고 -er은 약하게 읽어요. 두 문장을 짝지어 harder ↔ softer, lighter ↔ darker를 또렷이 대비해요. IPA: harder US /ˈhɑrdər/ · UK /ˈhɑːdə/; softer US /ˈsɔftər/ · UK /ˈsɒftə/; darker US /ˈdɑrkər/ · UK /ˈdɑːkə/."
+    ],
+    [
+     "Passive voice: is + past participle",
+     "is pressed, is baked, is laid, is glued, is shaped",
+     "공장에서 '무엇이 되는지'를 설명할 때 is + -ed 형태를 써요. is는 약하게, 뒤의 동사에 힘을 줘서 읽어요. laid는 lay의 과거분사예요. IPA: laid /leɪd/; glued /ɡluːd/; shaped /ʃeɪpt/."
+    ]
+   ],
+   "expression": "Open with a curious, inviting voice as if handing the listener a pencil, read the factory steps in a clear, steady order (first, next, then, last), contrast “harder … lighter” and “softer … darker” with careful stress, smile on the sandwich comparison, sound amazed at “thirty-five miles long!”, and end slowly and thoughtfully on “working together in your hand.”",
+   "practice": [
+    "The dark center of a pencil is made of graphite.",
+    "The mixture is pressed into thin rods.",
+    "Many pencils are made from cedar.",
+    "A graphite rod is laid in each groove.",
+    "A small metal band holds a pink eraser on the end."
+   ],
+   "events": []
+  }
+ }
+}
