@@ -1324,5 +1324,31 @@
         "genre": "Realistic fiction"
       }
     }
+  },
+  {
+    "day": 52,
+    "date": "2026-12-23",
+    "levels": {
+      "1": {
+        "title": "Mud Pies for Sale!",
+        "topic": "Liz and Max dig in the mud, pat it flat and add a red bud on top, Max holds up a sign that says “Mud Pies for Sale!”, Dad stops and asks to get a pie, it costs one leaf so Dad hands Max a leaf, Dad lifts the pie up as if to eat it and the kids shout “Stop, Dad! Do not eat it!” (pretend play, outdoor play, family, humor)",
+        "genre": "Story"
+      },
+      "2": {
+        "title": "Biscuit's Sunny Spot",
+        "topic": "after school Nora hurries to her favorite spot by the warm window but Biscuit the cat is already curled up there; Nora tells her to move, Biscuit opens one eye and closes it again, Nora gently pushes her, Biscuit stretches and rolls over but does not move, Nora sighs and asks to share, she squeezes in next to Biscuit with her book, Biscuit purrs, and the sun warms them both in “our spot” (pets, home, sharing, feelings)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "The Lost-and-Found Rescue",
+        "topic": "the lost-and-found box at Maple School gets fuller every week with mittens, hats, water bottles and one lonely sneaker; Jada and Omar decide to sort it, ask the school custodian Mr. Brooks to help at recess, get three empty bins, make labels (Clothes, Bottles, Other Stuff), fold sweaters and match mittens like a giant puzzle, find a mitten with Mateo's name tag, and the next morning kids crowd around and find their lunchbox, scarf and the other sneaker; Mr. Brooks praises their teamwork and they plan to do it again next month (school, community, helping, teamwork, organizing)",
+        "genre": "Realistic fiction"
+      },
+      "4": {
+        "title": "A Pencil's Long Journey",
+        "topic": "how a wooden pencil is made: the dark center is graphite, a soft gray mineral dug from the ground; at a factory it is ground into powder, mixed with clay and water, pressed into thin rods and baked hard; more clay gives a harder pencil with lighter lines and more graphite a softer one with darker lines; cedar wood is cut into slats with long grooves, a graphite rod is laid in each groove and a second slat is glued on top like a sandwich, saws cut separate pencils that are shaped, smoothed and painted, and a metal band holds the eraser; factories make thousands of pencils a day and one pencil is said to draw a line about thirty-five miles long (science, technology, how things are made, school supplies)",
+        "genre": "Nonfiction"
+      }
+    }
   }
 ]
