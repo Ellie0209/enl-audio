@@ -1,0 +1,655 @@
+{
+ "day": 53,
+ "date": "2026-12-24",
+ "scripts": {
+  "1": {
+   "title": "Who Is at the Door?",
+   "title_kr": "문 앞에 누가 왔을까?",
+   "genre": "Pattern text",
+   "topic": "on a snowy evening someone taps at the door; a child asks if it is the cat (no, the cat is on the mat), the pup (no, the pup is in the tub) or Dad (no, Dad is in the den), runs to the door and finds Gran with snow on her hat and a big red bag of gifts for all, and everyone hugs Gran (family, visitors, winter, question-and-answer pattern)",
+   "lines": [
+    "*Tap*, *tap*, *tap*! ↘ | *Who* is at the *door*? ↘",
+    "Is it the *cat*? ↗ | *No*! ↘ | The *cat* is on the *mat*. ↘",
+    "Is it the *pup*? ↗ | *No*! ↘ | The *pup* is in the *tub*. ↘",
+    "Is it *Dad*? ↗ | *No*! ↘ | *Dad* is in the *den*. ↘",
+    "I *run* to the *door*. ↘ | It is *Gran*, | with *snow* on her *hat*! ↘",
+    "*Gran* has a *big* *red* *bag*. ↘ | “*Gifts* for *all*!” ↘ | We *hug* *Gran*. ↘"
+   ],
+   "targets": [
+    "tap",
+    "cat",
+    "mat",
+    "pup",
+    "tub",
+    "den",
+    "hat",
+    "bag",
+    "hug"
+   ],
+   "vocab": [
+    [
+     "tap",
+     "톡톡 두드리다"
+    ],
+    [
+     "Who is ~?",
+     "~는 누구예요?"
+    ],
+    [
+     "door",
+     "문"
+    ],
+    [
+     "cat",
+     "고양이"
+    ],
+    [
+     "mat",
+     "매트, 깔개"
+    ],
+    [
+     "pup",
+     "강아지"
+    ],
+    [
+     "tub",
+     "욕조"
+    ],
+    [
+     "den",
+     "거실, 서재 (가족 방)"
+    ],
+    [
+     "run",
+     "달려가다"
+    ],
+    [
+     "Gran",
+     "할머니 (다정한 말)"
+    ],
+    [
+     "snow",
+     "눈"
+    ],
+    [
+     "hat",
+     "모자"
+    ],
+    [
+     "bag",
+     "가방, 자루"
+    ],
+    [
+     "gift (gifts)",
+     "선물"
+    ],
+    [
+     "for all",
+     "모두를 위한"
+    ],
+    [
+     "hug",
+     "안아 주다"
+    ]
+   ],
+   "sounds": [
+    [
+     "Short a (/æ/)",
+     "tap, cat, mat, Dad, hat, bag, Gran",
+     "입을 옆으로 크게 벌리고 '애'라고 해요. '에'보다 입을 더 크게 벌려요. IPA: tap /tæp/; cat /kæt/; bag /bæɡ/; Gran /ɡræn/."
+    ],
+    [
+     "Short u (/ʌ/) and short e (/e/)",
+     "pup, tub, run, hug / den, red",
+     "u는 힘을 빼고 짧게 '어', e는 짧게 '에'라고 해요. pup과 tub의 끝소리 p, b는 입술을 꼭 다물었다 떼요. IPA: pup /pʌp/; tub /tʌb/; hug /hʌɡ/; den /den/."
+    ],
+    [
+     "Yes/no questions ↗ vs. Who questions ↘",
+     "Is it the cat? ↗ / Who is at the door? ↘",
+     "Is it ~?처럼 예/아니오로 답하는 질문은 끝을 올리고, Who로 시작하는 질문은 끝을 내려요. 대답 No!는 짧고 힘 있게 내려요. IPA: who /huː/; door US /dɔr/ · UK /dɔː/."
+    ]
+   ],
+   "expression": "Make the three taps crisp like knocking, ask “Who is at the door?” with curious eyes, let each “Is it …?” rise and each “No!” drop with a playful shake of the head, speed up excitedly at “I run to the door,” sound delighted at “It is Gran,” and finish with a big, warm “Gifts for all!” and a happy hug.",
+   "practice": [
+    "Who is at the door?",
+    "Is it the cat?",
+    "The pup is in the tub.",
+    "It is Gran, with snow on her hat!",
+    "Gran has a big red bag."
+   ],
+   "events": []
+  },
+  "2": {
+   "title": "Hot, Sweet Hotteok!",
+   "title_kr": "뜨겁고 달콤한 호떡!",
+   "genre": "Story",
+   "topic": "on a snowy evening Grandma and Ji-ho make hotteok (Korean sweet filled pancakes): they roll soft dough into balls, tuck brown sugar inside, place them in a hot pan; Ji-ho asks to press one flat but presses too hard and sweet syrup squirts out, Grandma laughs and says it will still taste good, and they blow on the hot hotteok and enjoy a sweet, warm bite (family, food, culture, cooking, mistakes)",
+   "lines": [
+    "On a *snowy* *evening*, | *Grandma* *pulled* out a *big* *bowl*. ↘ | “*Let's* make *hotteok*!” ↘",
+    "*Ji-ho* *helped* her *roll* the *soft* *dough* | into *little* *balls*. ↘",
+    "*Grandma* *tucked* *brown* *sugar* | into *each* *ball*. ↘",
+    "She *placed* them in a *hot* *pan*. ↘ | *Sizzle*, *sizzle*! ↘",
+    "*Ji-ho* *watched* *Grandma* *press* them *flat*. ↘ | “Can I *try*?” ↗ | he *asked*. ↘",
+    "He *pressed* too *hard*. ↘ | *Oops*! ↘ | *Sweet* *syrup* *squirted* *out*. ↘",
+    "*Grandma* *laughed*. ↘ | “That's *okay*. ↘ | It will *still* *taste* *good*!” ↘",
+    "They *blew* on the *hot* *hotteok* | and *took* a *big* *bite*. ↘ | *Ji-ho* *smiled*. ↘ | “*Sweet* and *warm*!” ↘"
+   ],
+   "targets": [
+    "pulled",
+    "helped",
+    "tucked",
+    "placed",
+    "watched",
+    "asked",
+    "pressed",
+    "laughed",
+    "smiled"
+   ],
+   "vocab": [
+    [
+     "snowy",
+     "눈 오는"
+    ],
+    [
+     "evening",
+     "저녁"
+    ],
+    [
+     "pull (pulled) out",
+     "꺼내다"
+    ],
+    [
+     "bowl",
+     "그릇, 볼"
+    ],
+    [
+     "hotteok",
+     "호떡 (속에 설탕을 넣은 한국식 팬케이크)"
+    ],
+    [
+     "help (helped)",
+     "돕다"
+    ],
+    [
+     "roll",
+     "굴려서 동그랗게 만들다"
+    ],
+    [
+     "dough",
+     "반죽"
+    ],
+    [
+     "ball (balls)",
+     "공 모양, 동그란 덩어리"
+    ],
+    [
+     "tuck (tucked)",
+     "쏙 집어넣다"
+    ],
+    [
+     "brown sugar",
+     "흑설탕"
+    ],
+    [
+     "place (placed)",
+     "놓다"
+    ],
+    [
+     "pan",
+     "프라이팬"
+    ],
+    [
+     "sizzle",
+     "지글지글"
+    ],
+    [
+     "press (pressed)",
+     "누르다"
+    ],
+    [
+     "flat",
+     "납작하게"
+    ],
+    [
+     "Can I try?",
+     "저도 해 봐도 돼요?"
+    ],
+    [
+     "too hard",
+     "너무 세게"
+    ],
+    [
+     "syrup",
+     "시럽, 꿀물"
+    ],
+    [
+     "squirt (squirted) out",
+     "찍 뿜어져 나오다"
+    ],
+    [
+     "laugh (laughed)",
+     "웃다"
+    ],
+    [
+     "taste",
+     "맛이 나다"
+    ],
+    [
+     "blow (blew) on",
+     "입김을 불다 (불었다)"
+    ],
+    [
+     "take (took) a bite",
+     "한 입 먹다 (먹었다)"
+    ]
+   ],
+   "sounds": [
+    [
+     "-ed endings (/t/, /d/)",
+     "helped, tucked, placed, watched, asked, pressed, laughed / pulled, smiled",
+     "p, k, s, ch, f 소리 뒤의 -ed는 짧은 /t/, 울리는 소리 뒤는 /d/예요. squirted처럼 t로 끝나는 말만 '이드'(/ɪd/)로 한 음절이 늘어나요. IPA: helped /helpt/; asked US /æskt/ · UK /ɑːskt/; laughed US /læft/ · UK /lɑːft/; squirted US /ˈskwɝːtɪd/ · UK /ˈskwɜːtɪd/."
+    ],
+    [
+     "Sound words",
+     "Sizzle, sizzle! / Oops! / Mmm",
+     "sizzle의 s와 z는 혀끝을 윗니 뒤에 두고 바람 소리를 길게 내요. z는 목이 울려요. Oops!는 짧고 놀란 목소리로 읽어요. IPA: sizzle /ˈsɪzəl/; oops /ʊps/."
+    ],
+    [
+     "Yes/no questions ↗ and commands ↘",
+     "Can I try? ↗ / Let's make hotteok! ↘",
+     "Can으로 시작하는 예/아니오 질문은 끝을 올리고, Let's ~! 같은 신나는 제안은 끝을 내려요. IPA: dough US /doʊ/ · UK /dəʊ/; bowl US /boʊl/ · UK /bəʊl/."
+    ]
+   ],
+   "expression": "Start cozy and excited with Grandma's “Let's make hotteok!”, read the rolling and tucking lines slowly and carefully, make “Sizzle, sizzle!” crackle, let Ji-ho's “Can I try?” rise eagerly, sound startled at “Oops!”, give Grandma a kind, laughing voice, and end with a happy, munching “Sweet and warm!”",
+   "practice": [
+    "Grandma pulled out a big bowl.",
+    "Ji-ho helped her roll the soft dough into little balls.",
+    "She placed them in a hot pan.",
+    "He pressed too hard.",
+    "They blew on the hot hotteok and took a big bite."
+   ],
+   "events": []
+  },
+  "3": {
+   "title": "Owls: Quiet Hunters of the Night",
+   "title_kr": "부엉이: 밤의 조용한 사냥꾼",
+   "genre": "Nonfiction",
+   "topic": "how owls hunt at night: owls are birds of prey that eat mice, insects and other small animals; their big eyes gather light in the dark but cannot roll from side to side, so an owl turns its whole head about three-quarters of the way around; the flat, round face works like a dish that sends sounds to the ears, and some owls have one ear higher than the other to find exactly where a sound comes from; soft, comb-like feather edges let them fly almost silently; they often swallow small prey whole and later cough up pellets of fur and bones, which scientists open to learn what owls eat (animals, birds, science, night)",
+   "lines": [
+    "When the *sun* *goes* *down*, | *most* *birds* *settle* in for the *night*. ↘ | But *owls* are *just* *waking* *up*. ↘",
+    "*Owls* are *birds* of *prey*. ↘ | They *hunt* *mice*, *insects*, | and *other* *small* *animals*. ↘",
+    "An *owl's* *eyes* are *very* *large*, | so they *gather* *lots* of *light* in the *dark*. ↘",
+    "But an *owl* *cannot* *roll* its *eyes* | from *side* to *side*. ↘ | *Instead*, | it *turns* its *whole* *head*. ↘",
+    "An *owl* can *turn* its *head* | about *three-quarters* of the *way* *around*! ↘",
+    "*Owls* also have *amazing* *hearing*. ↘ | An *owl's* *flat*, *round* *face* *works* like a *dish*, | *sending* *sounds* to its *ears*. ↘",
+    "*Some* *owls* have *one* *ear* | a *little* *higher* than the *other*. ↘ | This *helps* them *tell* *exactly* | *where* a *sound* is *coming* *from*. ↘",
+    "*Owls* can *fly* *almost* *silently*. ↘ | The *edges* of their *feathers* are *soft* and *fringed* | like a *comb*, | so *air* *slips* *quietly* *over* their *wings*. ↘",
+    "A *mouse* in the *grass* *hears* *nothing* | until the *owl* *swoops* *down*. ↘",
+    "*Owls* *often* *swallow* *small* *prey* *whole*. ↘ | *Later*, | they *cough* *up* a *pellet*, | a *little* *bundle* of *fur* and *bones*. ↘",
+    "*Scientists* *open* *owl* *pellets* | to *learn* *what* *owls* *eat*. ↘",
+    "So the *next* *time* you *hear* “*Hoo*, *hoo*” at *night*, | *listen* *closely*. ↘ | An *owl* might be *hunting* *nearby*! ↘"
+   ],
+   "targets": [
+    "prey",
+    "insects",
+    "gather",
+    "instead",
+    "amazing",
+    "exactly",
+    "silently",
+    "feathers",
+    "pellet"
+   ],
+   "vocab": [
+    [
+     "settle in",
+     "자리를 잡고 쉬다"
+    ],
+    [
+     "wake (waking) up",
+     "잠에서 깨다"
+    ],
+    [
+     "bird of prey",
+     "맹금류 (사냥하는 새)"
+    ],
+    [
+     "hunt",
+     "사냥하다"
+    ],
+    [
+     "mice (mouse)",
+     "생쥐들 (생쥐)"
+    ],
+    [
+     "insect (insects)",
+     "곤충"
+    ],
+    [
+     "large",
+     "큰"
+    ],
+    [
+     "gather",
+     "모으다"
+    ],
+    [
+     "roll",
+     "굴리다"
+    ],
+    [
+     "from side to side",
+     "이쪽저쪽으로"
+    ],
+    [
+     "instead",
+     "대신에"
+    ],
+    [
+     "whole",
+     "전체의, 통째로"
+    ],
+    [
+     "three-quarters",
+     "4분의 3"
+    ],
+    [
+     "amazing",
+     "놀라운"
+    ],
+    [
+     "hearing",
+     "청력, 듣는 능력"
+    ],
+    [
+     "dish",
+     "접시 (소리를 모으는 접시 모양)"
+    ],
+    [
+     "higher",
+     "더 높은"
+    ],
+    [
+     "exactly",
+     "정확히"
+    ],
+    [
+     "silently",
+     "소리 없이"
+    ],
+    [
+     "edge (edges)",
+     "가장자리"
+    ],
+    [
+     "feather (feathers)",
+     "깃털"
+    ],
+    [
+     "fringed",
+     "술처럼 갈라진"
+    ],
+    [
+     "comb",
+     "빗"
+    ],
+    [
+     "slip",
+     "미끄러지듯 지나가다"
+    ],
+    [
+     "swoop down",
+     "휙 내려오다"
+    ],
+    [
+     "swallow",
+     "삼키다"
+    ],
+    [
+     "cough up",
+     "토해 내다, 뱉어 내다"
+    ],
+    [
+     "pellet",
+     "펠릿 (소화되지 않은 털과 뼈 뭉치)"
+    ],
+    [
+     "bundle",
+     "뭉치, 꾸러미"
+    ],
+    [
+     "scientist (scientists)",
+     "과학자"
+    ],
+    [
+     "nearby",
+     "근처에서"
+    ]
+   ],
+   "sounds": [
+    [
+     "Long words: stress the strong syllable",
+     "IN-sects, a-MA-zing, EX-act-ly, SI-lent-ly, FEATH-ers, SCI-en-tists",
+     "긴 단어는 강세 음절 하나만 크고 길게, 나머지는 약하게 읽어요. amazing은 가운데 MA, exactly는 가운데 ACT에 힘을 줘요 (ex-ACT-ly). IPA: amazing /əˈmeɪzɪŋ/; exactly /ɪɡˈzæktli/; silently /ˈsaɪləntli/."
+    ],
+    [
+     "Voiced th (/ð/) and the ‘ow’ sound",
+     "feathers, other, the / owl, down, around, sounds",
+     "feathers, other의 th는 혀끝을 윗니와 아랫니 사이에 살짝 내밀고 목을 울려요 (/d/가 아니에요). owl, down의 ow는 '아우'처럼 입을 벌렸다 오므려요. IPA: feathers US /ˈfeðərz/ · UK /ˈfeðəz/; owl /aʊl/; around /əˈraʊnd/."
+    ],
+    [
+     "Lists and amazing facts ↘",
+     "mice, insects, and other small animals / about three-quarters of the way around! ↘",
+     "목록은 각 항목 뒤를 살짝 올리고 마지막 항목에서 내려요. 놀라운 사실을 말할 때는 핵심 단어(three-quarters)에 힘을 주고 끝을 또렷하게 내려요. IPA: prey /preɪ/; pellet /ˈpelɪt/."
+    ]
+   ],
+   "expression": "Begin softly as if the sun is setting, sound like a nature guide explaining each fact clearly, add wonder to “about three-quarters of the way around!”, slow down and almost whisper for “Owls can fly almost silently” and the mouse that hears nothing, read the pellet facts with a curious scientist's voice, and end with a hushed, mysterious “Hoo, hoo … An owl might be hunting nearby!”",
+   "practice": [
+    "Owls are birds of prey.",
+    "Instead, it turns its whole head.",
+    "Owls can fly almost silently.",
+    "Owls often swallow small prey whole.",
+    "Scientists open owl pellets to learn what owls eat."
+   ],
+   "events": []
+  },
+  "4": {
+   "title": "Mom's Holiday Night Shift",
+   "title_kr": "엄마의 크리스마스이브 야간 근무",
+   "genre": "Realistic fiction",
+   "topic": "Daniel's family always spends Christmas Eve together eating dumplings and watching the same funny movie, but this year Mom, a hospital nurse, has to work the night shift; Daniel frowns and asks why someone else can't work, and Mom explains that people still get sick on holidays; on Christmas Eve the house feels quiet until Dad suggests bringing the party to her; they pack warm dumplings, paper plates and a string of tiny lights, Daniel makes a thank-you card, Mom is surprised during her break, they share dumplings with tired nurses and a doctor in the break room, and on the drive home Daniel realizes holidays are about sharing what you have (family, community helpers, holidays, feelings, kindness)",
+   "lines": [
+    "*Every* *year*, | *Daniel's* *family* *spent* *Christmas* *Eve* *together*, | *eating* *dumplings* and *watching* the *same* *funny* *movie*. ↘",
+    "But *this* *year*, | *Mom* *had* to *work* the *night* *shift* | at the *hospital*. ↘",
+    "When *Mom* *told* him, | *Daniel* *frowned*. ↘ | “*Why* can't *someone* *else* *work*?” ↘",
+    "*Mom* *knelt* *down* *beside* him. ↘ | “*People* still get *sick* on *holidays*, | and *somebody* *has* to *take* *care* of them,” ↘ | she *said* *gently*.",
+    "On *Christmas* *Eve*, | the *house* *felt* *strangely* *quiet*. ↘ | *Daniel* *stared* at *Mom's* *empty* *chair*. ↘",
+    "*Then* *Dad* *had* an *idea*. ↘ | “*What* if we *bring* the *party* to *Mom*?” ↘",
+    "*Together*, | they *packed* a *box* of *warm* *dumplings*, | *paper* *plates*, | and a *string* of *tiny* *lights*. ↘",
+    "*Daniel* *made* a *card* that *said*, | “*Thank* *you* for *helping* *people*, *Mom*!” ↘",
+    "At the *hospital*, | a *nurse* at the *front* *desk* *smiled* | and *called* *Mom* *down* for her *break*. ↘",
+    "*Mom's* *eyes* *went* *wide*. ↘ | “*What* are you *doing* here?” ↘ | she *laughed*, | *hugging* them *both*. ↘",
+    "They *hung* the *lights* in the *small* *break* *room* | and *shared* the *dumplings* | with *two* *tired* *nurses* and a *doctor*. ↘",
+    "*Someone* *turned* on *soft* *music*. ↘ | For *twenty* *minutes*, | the *room* *felt* *just* like *home*. ↘",
+    "Too *soon*, | *Mom's* *phone* *buzzed*. ↘ | She *kissed* *Daniel's* *forehead*. ↘ | “*Best* *break* *ever*,” ↘ | she *whispered*.",
+    "On the *drive* *home*, | *Daniel* *watched* the *snow* *drift* *past* the *window*. ↘",
+    "“*Holidays* *aren't* *only* about *staying* *home*,” ↘ | he *told* *Dad*. ↘ | “They're about *sharing* *what* you *have*.” ↘"
+   ],
+   "targets": [
+    "shift",
+    "hospital",
+    "frowned",
+    "knelt",
+    "strangely",
+    "packed",
+    "nurse",
+    "shared",
+    "forehead"
+   ],
+   "vocab": [
+    [
+     "spend (spent)",
+     "(시간을) 보내다"
+    ],
+    [
+     "Christmas Eve",
+     "크리스마스이브"
+    ],
+    [
+     "dumpling (dumplings)",
+     "만두"
+    ],
+    [
+     "the same",
+     "똑같은"
+    ],
+    [
+     "night shift",
+     "야간 근무"
+    ],
+    [
+     "hospital",
+     "병원"
+    ],
+    [
+     "frown (frowned)",
+     "얼굴을 찌푸리다"
+    ],
+    [
+     "someone else",
+     "다른 누군가"
+    ],
+    [
+     "kneel (knelt) down",
+     "무릎을 꿇고 앉다"
+    ],
+    [
+     "beside",
+     "~ 옆에"
+    ],
+    [
+     "holiday (holidays)",
+     "휴일, 명절"
+    ],
+    [
+     "take care of",
+     "돌보다"
+    ],
+    [
+     "gently",
+     "부드럽게"
+    ],
+    [
+     "strangely",
+     "이상하게"
+    ],
+    [
+     "quiet",
+     "조용한"
+    ],
+    [
+     "stare (stared) at",
+     "빤히 쳐다보다"
+    ],
+    [
+     "empty",
+     "텅 빈"
+    ],
+    [
+     "What if ~?",
+     "~하면 어때?"
+    ],
+    [
+     "pack (packed)",
+     "싸다, 챙기다"
+    ],
+    [
+     "paper plate (plates)",
+     "종이 접시"
+    ],
+    [
+     "a string of lights",
+     "줄 전구"
+    ],
+    [
+     "tiny",
+     "아주 작은"
+    ],
+    [
+     "nurse (nurses)",
+     "간호사"
+    ],
+    [
+     "front desk",
+     "안내 데스크"
+    ],
+    [
+     "break",
+     "쉬는 시간"
+    ],
+    [
+     "(eyes) go (went) wide",
+     "눈이 휘둥그레지다"
+    ],
+    [
+     "hug (hugging)",
+     "안다"
+    ],
+    [
+     "hang (hung)",
+     "걸다 (걸었다)"
+    ],
+    [
+     "share (shared)",
+     "나누다"
+    ],
+    [
+     "tired",
+     "피곤한"
+    ],
+    [
+     "buzz (buzzed)",
+     "(전화기가) 지잉 울리다"
+    ],
+    [
+     "forehead",
+     "이마"
+    ],
+    [
+     "drift",
+     "(눈이) 흩날리다"
+    ],
+    [
+     "not only ~",
+     "~만은 아닌"
+    ]
+   ],
+   "sounds": [
+    [
+     "-ed endings (/t/, /d/) and irregular past",
+     "packed, kissed, watched / frowned, stared, called, shared, buzzed / spent, knelt, hung",
+     "k, s, ch 뒤의 -ed는 짧은 /t/, 울리는 소리 뒤는 /d/예요. spent, knelt, hung은 -ed 없이 모양이 바뀌는 과거형이에요. knelt의 k는 소리 내지 않아요. IPA: packed /pækt/; frowned /fraʊnd/; knelt /nelt/; buzzed /bʌzd/."
+    ],
+    [
+     "Silent letters and tricky words",
+     "knelt, Christmas, hospital, forehead, someone",
+     "knelt의 k, Christmas의 t는 소리 내지 않아요 ('크리스머스'). forehead는 미국식 /ˈfɔrhed/, 영국식 /ˈfɒrɪd/ 또는 /ˈfɔːhed/처럼 읽어요. IPA: Christmas /ˈkrɪsməs/; hospital US /ˈhɑspɪtəl/ · UK /ˈhɒspɪtəl/."
+    ],
+    [
+     "Questions with Why/What ↘ and contrast stress",
+     "Why can't someone else work? ↘ / What if we bring the party to Mom? ↘ / aren't only about staying home … about sharing",
+     "Why, What으로 시작하는 질문과 What if 제안은 끝을 내려요. 마지막 문장은 staying home ↔ sharing을 대비해 두 곳에 힘을 줘요. IPA: shift /ʃɪft/; nurse US /nɝːs/ · UK /nɜːs/."
+    ]
+   ],
+   "expression": "Open warmly as if remembering happy family traditions, let Daniel's “Why can't someone else work?” sound disappointed and grumpy, give Mom a calm, kind voice, slow down for the strangely quiet house, brighten with Dad's idea, read the packing list in a busy, hopeful rhythm, sound truly surprised and joyful at “What are you doing here?”, soften for the twenty minutes that felt like home, whisper “Best break ever,” and end slowly and thoughtfully on “sharing what you have.”",
+   "practice": [
+    "Mom had to work the night shift at the hospital.",
+    "People still get sick on holidays.",
+    "What if we bring the party to Mom?",
+    "They hung the lights in the small break room.",
+    "Holidays aren't only about staying home."
+   ],
+   "events": []
+  }
+ }
+}
