@@ -1350,5 +1350,31 @@
         "genre": "Nonfiction"
       }
     }
+  },
+  {
+    "day": 53,
+    "date": "2026-12-24",
+    "levels": {
+      "1": {
+        "title": "Who Is at the Door?",
+        "topic": "on a snowy evening someone taps at the door; a child asks if it is the cat (no, the cat is on the mat), the pup (no, the pup is in the tub) or Dad (no, Dad is in the den), runs to the door and finds Gran with snow on her hat and a big red bag of gifts for all, and everyone hugs Gran (family, visitors, winter, question-and-answer pattern)",
+        "genre": "Pattern text"
+      },
+      "2": {
+        "title": "Hot, Sweet Hotteok!",
+        "topic": "on a snowy evening Grandma and Ji-ho make hotteok (Korean sweet filled pancakes): they roll soft dough into balls, tuck brown sugar inside, place them in a hot pan; Ji-ho asks to press one flat but presses too hard and sweet syrup squirts out, Grandma laughs and says it will still taste good, and they blow on the hot hotteok and enjoy a sweet, warm bite (family, food, culture, cooking, mistakes)",
+        "genre": "Story"
+      },
+      "3": {
+        "title": "Owls: Quiet Hunters of the Night",
+        "topic": "how owls hunt at night: owls are birds of prey that eat mice, insects and other small animals; their big eyes gather light in the dark but cannot roll from side to side, so an owl turns its whole head about three-quarters of the way around; the flat, round face works like a dish that sends sounds to the ears, and some owls have one ear higher than the other to find exactly where a sound comes from; soft, comb-like feather edges let them fly almost silently; they often swallow small prey whole and later cough up pellets of fur and bones, which scientists open to learn what owls eat (animals, birds, science, night)",
+        "genre": "Nonfiction"
+      },
+      "4": {
+        "title": "Mom's Holiday Night Shift",
+        "topic": "Daniel's family always spends Christmas Eve together eating dumplings and watching the same funny movie, but this year Mom, a hospital nurse, has to work the night shift; Daniel frowns and asks why someone else can't work, and Mom explains that people still get sick on holidays; on Christmas Eve the house feels quiet until Dad suggests bringing the party to her; they pack warm dumplings, paper plates and a string of tiny lights, Daniel makes a thank-you card, Mom is surprised during her break, they share dumplings with tired nurses and a doctor in the break room, and on the drive home Daniel realizes holidays are about sharing what you have (family, community helpers, holidays, feelings, kindness)",
+        "genre": "Realistic fiction"
+      }
+    }
   }
 ]
